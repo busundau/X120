@@ -1,6 +1,6 @@
 #line 1 "Source\\PtsPta_Motor.c"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
  
  
  
@@ -39,7 +39,7 @@
 
 
 
-#line 47 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 47 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
   
@@ -111,13 +111,13 @@ typedef struct __FILE FILE;
 
  
 
-#line 136 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 136 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 extern FILE __stdin, __stdout, __stderr;
 extern FILE *__aeabi_stdin, *__aeabi_stdout, *__aeabi_stderr;
 
-#line 166 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 166 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
     
 
     
@@ -893,7 +893,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
 
-#line 1021 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1021 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 
@@ -1121,7 +1121,7 @@ typedef enum IRQn
 
 #line 114 ".\\Include\\core_cm0.h"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
  
  
 
@@ -1140,7 +1140,7 @@ typedef enum IRQn
 
 
      
-#line 27 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 27 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
      
 
 
@@ -1153,7 +1153,7 @@ typedef enum IRQn
 
 
 
-#line 46 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 46 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -1317,7 +1317,7 @@ typedef unsigned     long long uintmax_t;
      
 
      
-#line 216 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 216 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1336,7 +1336,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 241 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 241 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1369,7 +1369,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 305 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 305 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -11568,7 +11568,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 #line 4 "Source\\PtsPta_Motor.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
  
  
  
@@ -11599,7 +11599,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 
-#line 38 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 38 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
   
@@ -11607,7 +11607,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
     typedef unsigned int size_t;    
-#line 54 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 54 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -11741,7 +11741,7 @@ extern __declspec(__nothrow) size_t strxfrm(char * __restrict  , const char * __
  
 
 
-#line 193 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 193 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __attribute__((__nonnull__(1)));
 
    
@@ -11752,7 +11752,7 @@ extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __att
 
  
 
-#line 209 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 209 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11770,7 +11770,7 @@ extern __declspec(__nothrow) size_t strcspn(const char *  , const char *  ) __at
 
  
 
-#line 232 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 232 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11780,7 +11780,7 @@ extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __att
 
  
 
-#line 247 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 247 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strrchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11798,7 +11798,7 @@ extern __declspec(__nothrow) size_t strspn(const char *  , const char *  ) __att
 
  
 
-#line 270 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 270 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strstr(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11984,7 +11984,7 @@ extern __declspec(__nothrow) void _membitmovewb(void *  , const void *  , int  ,
 
 
 
-#line 502 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 502 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -12670,10 +12670,9 @@ extern Bool     	G_3STimeOut;
 
 void SetPWMCMR(unsigned int PwmCMR)
 {
-
-
 	
 
+	
 
 
 
@@ -12692,246 +12691,214 @@ void SetPWMCMR(unsigned int PwmCMR)
 
  
 
-		((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CMR0 = PwmCMR;
-		((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CMR2 = PwmCMR;
-		((PWM_T *) ((( uint32_t)0x40100000) + 0x40000))->CMR0 = PwmCMR;
-	
-
+	((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CMR0 = PwmCMR;
+	((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CMR2 = PwmCMR;
+	((PWM_T *) ((( uint32_t)0x40100000) + 0x40000))->CMR0 = PwmCMR;
 }
-void Motor(unsigned char Enable_Motor,unsigned char Direction)
+void Motor(unsigned char Enable_Motor, unsigned char Direction)
 {
-  
 
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0);
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0);
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0);
 
-	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));	
-	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));	
-	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));	
-	
-	if(Enable_Motor == 0)
+	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));
+	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));
+	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));
+
+	if (Enable_Motor == 0)
 	{
 		SetPWMCMR(0);
-				NVIC_DisableIRQ(GPIO_P0P1_IRQn);
-				G_ScrewRPM = 0;
-				G_MotorRPM = 0;
+		NVIC_DisableIRQ(GPIO_P0P1_IRQn);
+		G_ScrewRPM = 0;
+		G_MotorRPM = 0;
+		
+		((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));
+		((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));
+		((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));
 
-			((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));	
-			((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));	
+		
+
+		CLK_SysTickLongDelay(900);
+		
+
+		if ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP) != 0)
+		{
+			printf("&_\n");
+			((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));
+			((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));
 			((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));
+		}
 
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1);
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);
 
-
-			CLK_SysTickLongDelay(900);
-
-
-
-
-			if((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP) != 0)
-			{
-				printf("&_\n");			
-					((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));	
-					((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));	
-					((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));
-			}
-
-
-		
-			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);
-			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1);
-			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);
-
-
-
-
-			(TMR_ReStart300ms . u8_OnOFF= 1);
-			G_ReStar = 0;
-			
-			
-		
+		(TMR_ReStart300ms . u8_OnOFF= 1);
+		G_ReStar = 0;
 
 		
 		
 
+		
+		
 	}
-
-
-
-
-
 }
 
-void MotorStart(unsigned char Enable_Motor,unsigned char Direction)
+void MotorStart(unsigned char Enable_Motor, unsigned char Direction)
 {
 
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0);
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0);
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0);
 
-	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));	
-	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));	
-	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));	
+	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));
+	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));
+	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));
 
 
 
 
-	 if(Enable_Motor == 1 && Direction != 1 && StartButton == 1 && G_ReStar == 1 && (TMR_MotorRuning_1Min . u32_Count) < (3000*1000))
+	if (Enable_Motor == 1 && Direction != 1 && StartButton == 1 && G_ReStar == 1 && (TMR_MotorRuning_1Min . u32_Count) < (3000*1000))
 
 	{
-		switch(((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))))
+		switch (((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))))
+		{
+		case 1:
+			
+
+			if (Direction == 0)
 			{
-				case 1:	
-				
-				
-						if(Direction == 0)
-						{
-									(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000100UL);  						
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1);																							
-						}
-						else								
-						{
-
-
-
-
-										(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00001000UL);		
-										((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);  
-
-
-
-
-						}										
-					break;
-				case 3:			
-				
-
-						 if(Direction == 0)
-						{
-										(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & ~ 0x00000404UL) | 0x00000400UL);						
-										((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1);
-								
-						}
-						else
-						{	
-
-
-
-
-										(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00001000UL);	
-										((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);	
-
-
-
-
-						}	
-					break;					
-				case 2:		
-				
-
-
-	  				 	 if(Direction == 0)
-						{
-									(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & ~ 0x00000404UL) | 0x00000400UL);
-							 		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);																	
-						}
-						else
-						{
-
-
-
-
-
-										(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000100UL);	
-										((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);
-
-
-
-
-						}				
-					break;					
-				case 6:
-				
-
-				
-					 	if(Direction == 0)
-						{
-										(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00001000UL);
-										((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);						
-						}
-						else
-						{
-
-
-
-
-										(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000100UL);	
-										((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1);																
-
-
-
-
-		
-						}			
-					break;								
-				case 4:	
-				
-				
-						if(Direction == 0)
-						{										
-									(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00001000UL);
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);																				
-
-						}
-						else
-						{
-
-
-
-
-									(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & ~ 0x00000404UL) | 0x00000400UL);	
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1); 
-
-
-
-
-						}
-					break;					
-				case 5:	
-				
-				
-						if(Direction == 0)
-						{
-								(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000100UL);	
-								((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);
-						}
-						else
-						{
-
-
-
-
-
-										(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & ~ 0x00000404UL) | 0x00000400UL);	
-										((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);								
-
-
-
-
-
-						}
-					break;
-		
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000100UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1);
 			}
+			else
+			{
 
+
+
+
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00001000UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1); 
+
+
+
+
+			}
+			break;
+		case 3:
+			
+
+			if (Direction == 0)
+			{
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & ~ 0x00000404UL) | 0x00000400UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1);
+			}
+			else
+			{
+
+
+
+
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00001000UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);
+
+
+
+
+			}
+			break;
+		case 2:
+			
+
+			if (Direction == 0)
+			{
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & ~ 0x00000404UL) | 0x00000400UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);
+			}
+			else
+			{
+
+
+
+
+
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000100UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);
+
+
+
+
+			}
+			break;
+		case 6:
+			
+
+			if (Direction == 0)
+			{
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00001000UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);
+			}
+			else
+			{
+
+
+
+
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000100UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1);
+
+
+
+
+			}
+			break;
+		case 4:
+			
+
+			if (Direction == 0)
+			{
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00001000UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);
+			}
+			else
+			{
+
+
+
+
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & ~ 0x00000404UL) | 0x00000400UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1); 
+
+
+
+
+			}
+			break;
+		case 5:
+			
+
+			if (Direction == 0)
+			{
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000100UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);
+			}
+			else
+			{
+
+
+
+
+
+				(((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & ~ 0x00000404UL) | 0x00000400UL);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);
+
+
+
+
+
+			}
+			break;
+		}
 	}
-
-
-
-
-
-
-
 }
-
-

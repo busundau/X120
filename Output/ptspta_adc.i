@@ -1,6 +1,6 @@
 #line 1 "Source\\PtsPta_ADC.c"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
  
  
  
@@ -39,7 +39,7 @@
 
 
 
-#line 47 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 47 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
   
@@ -111,13 +111,13 @@ typedef struct __FILE FILE;
 
  
 
-#line 136 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 136 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 extern FILE __stdin, __stdout, __stderr;
 extern FILE *__aeabi_stdin, *__aeabi_stdout, *__aeabi_stderr;
 
-#line 166 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 166 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
     
 
     
@@ -893,7 +893,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
 
-#line 1021 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1021 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 
@@ -1121,7 +1121,7 @@ typedef enum IRQn
 
 #line 114 ".\\Include\\core_cm0.h"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
  
  
 
@@ -1140,7 +1140,7 @@ typedef enum IRQn
 
 
      
-#line 27 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 27 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
      
 
 
@@ -1153,7 +1153,7 @@ typedef enum IRQn
 
 
 
-#line 46 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 46 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -1317,7 +1317,7 @@ typedef unsigned     long long uintmax_t;
      
 
      
-#line 216 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 216 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1336,7 +1336,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 241 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 241 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1369,7 +1369,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 305 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 305 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -11568,7 +11568,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 #line 4 "Source\\PtsPta_ADC.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
  
  
  
@@ -11599,7 +11599,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 
-#line 38 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 38 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
   
@@ -11607,7 +11607,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
     typedef unsigned int size_t;    
-#line 54 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 54 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -11741,7 +11741,7 @@ extern __declspec(__nothrow) size_t strxfrm(char * __restrict  , const char * __
  
 
 
-#line 193 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 193 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __attribute__((__nonnull__(1)));
 
    
@@ -11752,7 +11752,7 @@ extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __att
 
  
 
-#line 209 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 209 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11770,7 +11770,7 @@ extern __declspec(__nothrow) size_t strcspn(const char *  , const char *  ) __at
 
  
 
-#line 232 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 232 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11780,7 +11780,7 @@ extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __att
 
  
 
-#line 247 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 247 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strrchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11798,7 +11798,7 @@ extern __declspec(__nothrow) size_t strspn(const char *  , const char *  ) __att
 
  
 
-#line 270 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 270 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strstr(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11984,7 +11984,7 @@ extern __declspec(__nothrow) void _membitmovewb(void *  , const void *  , int  ,
 
 
 
-#line 502 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 502 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -12668,169 +12668,145 @@ extern Bool     	G_3STimeOut;
 
 #line 6 "Source\\PtsPta_ADC.c"
 
-
 unsigned int ADC2Voltage(unsigned int data)
 {
 
-	unsigned int  Value;
+	unsigned int Value;
 
-	Value = ((500 * data )/4095);
+	Value = ((500 * data) / 4095);
 
 	return Value;
-
 }
-
-
 
 void GetADCValue(void)
 {
-static unsigned int  S_u32VoltageTemp[30];   
-static unsigned char i_Arry = 0 , ArryFull = 0;
+	static unsigned int S_u32VoltageTemp[30];
+	static unsigned char i_Arry = 0, ArryFull = 0;
 
-unsigned char i = 0 ;
-unsigned int Sum=0, L_StarInAdc_Tmp = 0;
+	unsigned char i = 0;
+	unsigned int Sum = 0, L_StarInAdc_Tmp = 0;
 
+	unsigned int u32ChannelCount;
+	unsigned int u32ConversionData;
+	((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADSR = (((1ul << 0))));
 
-    unsigned int u32ChannelCount ;
-    unsigned int   u32ConversionData;
-    	     ((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADSR = (((1ul << 0))));
+	 
+	((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADCR |= (1ul << 11));
 
-             
-            ((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADCR |= (1ul << 11));
+	 
+	while (!((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADSR & (((1ul << 0)))))
+		;
 
-             
-            while(!((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADSR & (((1ul << 0)))));
+	 
+	((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADSR = (((1ul << 0))));
 
-             
-            ((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADSR = (((1ul << 0))));
+	for (u32ChannelCount = 0; u32ChannelCount < 8; u32ChannelCount++)
+	{
+		u32ConversionData = (((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADDR[(u32ChannelCount)] & (0xFFFFul << 0))>>0);
 
-            for(u32ChannelCount = 0; u32ChannelCount < 8; u32ChannelCount++)
-            {
-               	 u32ConversionData = (((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADDR[(u32ChannelCount)] & (0xFFFFul << 0))>>0);
+		if (u32ChannelCount == 0)
+		{
+			G_Current = u32ConversionData;
+			gu32Current = (u32ConversionData * 32105) / 1000;
 
-			if(u32ChannelCount == 0)
+			if (gu32MaxCurrent < G_Current)
+				gu32MaxCurrent = G_Current;
+		}
+		else if (u32ChannelCount == 1)
+		{
+			
+			
+			L_StarInAdc_Tmp = ADC2Voltage(u32ConversionData);
+			
+			if (((L_StarInAdc_Tmp > G_StartInAdc) && L_StarInAdc_Tmp - G_StartInAdc > 2) || ((G_StartInAdc > L_StarInAdc_Tmp) && G_StartInAdc - L_StarInAdc_Tmp > 2))
 			{
-				G_Current = u32ConversionData;
-				gu32Current =  (u32ConversionData * 32105)/1000;
-
-				if(gu32MaxCurrent < G_Current)
-					gu32MaxCurrent = G_Current;
-				
-			}				 
-			else if(u32ChannelCount == 1)
-			{
-				
-				
-					L_StarInAdc_Tmp = ADC2Voltage(u32ConversionData);
-					
-					if   (      ((L_StarInAdc_Tmp > G_StartInAdc) && L_StarInAdc_Tmp - G_StartInAdc >2) ||  ((G_StartInAdc > L_StarInAdc_Tmp) && G_StartInAdc - L_StarInAdc_Tmp >2))
-					{
-						G_StartInAdc = L_StarInAdc_Tmp;
-					}
-
+				G_StartInAdc = L_StarInAdc_Tmp;
+			}
 
 			
-			}				 
-			else if(u32ChannelCount == 6)
-			{
-
-
-
-			}
-			else if(u32ChannelCount == 3)
-			{
-				G_NTC_PCB = u32ConversionData;
-			 	
-			}
-			else if(u32ChannelCount == 5)
-			{	
+		}
+		else if (u32ChannelCount == 6)
+		{
+			
+			
+			
+		}
+		else if (u32ChannelCount == 3)
+		{
+			G_NTC_PCB = u32ConversionData;
+		}
+		else if (u32ChannelCount == 5)
+		{ 
 
 
 
  
 
+			G_NTC_Motor = u32ConversionData;
+		}
+		else if (u32ChannelCount == 2)
+		{
 			
-				G_NTC_Motor = u32ConversionData;
+
+			
+			
+			
+			
+
+			if (ArryFull == 0)
+			{
 
 
+
+
+
+				 
+				S_u32VoltageTemp[i_Arry] = (((ADC2Voltage(u32ConversionData)) * 1000) / 190);
+
+
+				i_Arry++;
+
+				if (i_Arry == 30)
+					ArryFull = 1;
+ 
+
+
+
+				 
+				G_Voltage_Battery = (((ADC2Voltage(u32ConversionData)) * 1000) / 190);
+				G_Voltage_Battery = G_Voltage_Battery + 70;
 
 			}
-			else if(u32ChannelCount == 2)
-			{					
-			
-			
-	
- 	
- 	
-       
+			else
+			{
+				 
+				for (i = 1; i < 30; i++)
+					S_u32VoltageTemp[i - 1] = S_u32VoltageTemp[i];
 
-				if(ArryFull == 0)
-				{
-		
+ 
 
 
 
-
-						 								
-						S_u32VoltageTemp[i_Arry] = (((ADC2Voltage(u32ConversionData))*1000)/190);
-
-
-					i_Arry++;
-
-					if(i_Arry == 30)					
-						ArryFull = 1;
-					  
+				 
+				S_u32VoltageTemp[29] = (((ADC2Voltage(u32ConversionData)) * 1000) / 190);
 
 
+				for (i = 0; i < 30; i++)
+					Sum = Sum + S_u32VoltageTemp[i + 1];
 
-						 
-						G_Voltage_Battery = (((ADC2Voltage(u32ConversionData))*1000)/190);
-						G_Voltage_Battery = G_Voltage_Battery +70;	
+				G_Voltage_Battery = Sum / 30;
 
-
-	
-
-				}
-				else
-				{
-					  	
-					for(i = 1 ; i <30  ; i++)
-						S_u32VoltageTemp[i-1] = S_u32VoltageTemp[i];		
-
-					  	
-
-
-
-   						 
-						S_u32VoltageTemp[29] = (((ADC2Voltage(u32ConversionData))*1000)/190);
-
-					
-
-
-					for(i = 0 ; i < 30 ; i++)
-					 	Sum =  Sum +  S_u32VoltageTemp[i+1];
-
-					G_Voltage_Battery = Sum / 30;
-					
-					G_Voltage_Battery = G_Voltage_Battery + 140;							
-				}
-
-
-			
+				G_Voltage_Battery = G_Voltage_Battery + 140;
 			}
-            }
 
+			
+		}
+	}
 
-             
-            while(!((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADSR & (((1ul << 0)))));
+	 
+	while (!((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADSR & (((1ul << 0)))))
+		;
 
-             
-            ((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADCR &= ~(1ul << 11));
-	
-
-
-
-
-
+	 
+	((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADCR &= ~(1ul << 11));
 }
-

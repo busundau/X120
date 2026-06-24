@@ -1,8 +1,8 @@
 .\output\uart.o: Library\uart.c
-.\output\uart.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\uart.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 .\output\uart.o: .\Include\M051Series.h
 .\output\uart.o: .\Include\core_cm0.h
-.\output\uart.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\uart.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\uart.o: .\Include\core_cmInstr.h
 .\output\uart.o: .\Include\core_cmFunc.h
 .\output\uart.o: .\Include\system_M051Series.h

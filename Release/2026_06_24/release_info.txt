@@ -1,0 +1,10 @@
+---------------------------------
+Product Model : X120
+Firmware Version : V100A
+Release Date : 2026-06-24
+Checksum : DAC5
+MCU : (Generic) M051 Series
+HEX File : 20260624_1443_X120_V100A_STD_DAC5_修正過流機制.hex
+
+Change Log
+001 修正過流機制

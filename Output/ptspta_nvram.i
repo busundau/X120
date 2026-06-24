@@ -10,7 +10,7 @@
 
 
  
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
  
  
  
@@ -49,7 +49,7 @@
 
 
 
-#line 47 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 47 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
   
@@ -121,13 +121,13 @@ typedef struct __FILE FILE;
 
  
 
-#line 136 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 136 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 extern FILE __stdin, __stdout, __stderr;
 extern FILE *__aeabi_stdin, *__aeabi_stdout, *__aeabi_stderr;
 
-#line 166 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 166 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
     
 
     
@@ -903,14 +903,14 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
 
-#line 1021 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1021 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 
  
 
 #line 13 "Source\\PtsPta_NVRAM.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
  
  
  
@@ -957,7 +957,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
 
-#line 54 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 54 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
 
 
   
@@ -965,7 +965,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
     typedef unsigned int size_t;    
-#line 70 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 70 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
 
 
 
@@ -977,7 +977,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
     typedef unsigned short wchar_t;  
-#line 91 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 91 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
 
 typedef struct div_t { int quot, rem; } div_t;
     
@@ -988,7 +988,7 @@ typedef struct lldiv_t { long long quot, rem; } lldiv_t;
     
 
 
-#line 112 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 112 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
    
 
 
@@ -1001,7 +1001,7 @@ typedef struct lldiv_t { long long quot, rem; } lldiv_t;
 
 
  
-#line 131 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 131 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
    
 
 
@@ -1294,7 +1294,7 @@ extern __declspec(__nothrow) int atexit(void (*  )(void)) __attribute__((__nonnu
 
 
  
-#line 436 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 436 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
 
 
 extern __declspec(__nothrow) __declspec(__noreturn) void exit(int  );
@@ -1367,7 +1367,7 @@ extern  void *bsearch(const void *  , const void *  ,
 
 
  
-#line 524 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 524 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
 
 
 extern  void qsort(void *  , size_t  , size_t  ,
@@ -1384,7 +1384,7 @@ extern  void qsort(void *  , size_t  , size_t  ,
 
  
 
-#line 553 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 553 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
 
 extern __declspec(__nothrow) __attribute__((const)) int abs(int  );
    
@@ -1460,7 +1460,7 @@ extern __declspec(__nothrow) __attribute__((const)) lldiv_t lldiv(long long  , l
 
 
  
-#line 634 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 634 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
 
 
 
@@ -1640,7 +1640,7 @@ extern __declspec(__nothrow) int __C_library_version_number(void);
 
 
 
-#line 892 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
+#line 892 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdlib.h"
 
 
 
@@ -1648,7 +1648,7 @@ extern __declspec(__nothrow) int __C_library_version_number(void);
 
  
 #line 14 "Source\\PtsPta_NVRAM.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
  
  
 
@@ -1667,7 +1667,7 @@ extern __declspec(__nothrow) int __C_library_version_number(void);
 
 
      
-#line 27 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 27 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
      
 
 
@@ -1680,7 +1680,7 @@ extern __declspec(__nothrow) int __C_library_version_number(void);
 
 
 
-#line 46 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 46 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -1844,7 +1844,7 @@ typedef unsigned     long long uintmax_t;
      
 
      
-#line 216 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 216 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1863,7 +1863,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 241 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 241 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1896,7 +1896,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 305 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 305 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -12995,313 +12995,259 @@ extern Bool     	G_3STimeOut;
 
 #line 18 "Source\\PtsPta_NVRAM.c"
 
-
-#line 593 "Source\\PtsPta_NVRAM.c"
+#line 582 "Source\\PtsPta_NVRAM.c"
 
  
-void Write_24LC02( unsigned char address, unsigned char data, unsigned char *EEPROM_STATUS )
+void Write_24LC02(unsigned char address, unsigned char data, unsigned char *EEPROM_STATUS)
 {
-	unsigned int ii =0;
+	unsigned int ii = 0;
 	unsigned char L_back = 0;
-	unsigned int	L_Count = 0;
-	
-	while(1)
+	unsigned int L_Count = 0;
+
+	while (1)
 	{
-	
-		SystemCoreClock = CLK_GetHCLKFreq(); 
+
+		SystemCoreClock = CLK_GetHCLKFreq();
 		
-	
+		
 		I2C_Open(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 100000);
+
 		
-		
-		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 1, 0, 0, 0);	
-		while ( ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3))  == 0)			
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 1, 0, 0, 0);					
+		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
 		{
-				++L_Count;
-				if( L_Count >= 10000 )
-				{
-						L_back = 1;
-						break;
-				}		
-		}	
+			++L_Count;
+			if (L_Count >= 10000)
+			{
+				L_back = 1;
+				break;
+			}
+		}
 		L_Count = 0;
 
 		
-		((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = 0XA0;					
-		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 0); 
-		while( ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0 )		    
+		((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = 0XA0;							
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 0);					
+		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
 		{
-				++L_Count;
-				if( L_Count >= 10000 )
-				{						
-						L_back = 1;
-						break;
-				}		
-		}		
+			++L_Count;
+			if (L_Count >= 10000)
+			{
+				L_back = 1;
+				break;
+			}
+		}
 
 		L_Count = 0;
 
-
-	
 		
-		if((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS)==0x20)
+		
+		if ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS) == 0x20)
 			*EEPROM_STATUS = 0x20; 
 		else
 			*EEPROM_STATUS = 0xff;
 
-
-
-
-
-
-
 		
-	
-		
-		((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = address&0XFF;	
-		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 1); 
-		while( ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0 )			
+		((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = address & 0XFF;
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 1);					
+		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
 		{
-				++L_Count;
-				if( L_Count >= 10000 )
-				{
-						L_back = 1;
-						break;
-				}		
-		}		
-		L_Count = 0;
-
-
-	
-		if((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS)==0x30)
-			*EEPROM_STATUS = 0x30; 
-		else
-			*EEPROM_STATUS = 0xff;
-
-
-
-
-
-	
-		
-		
-		
-		((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = data;					
-		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 1); 
-		while( ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0 )			
-		{
-				++L_Count;
-				if( L_Count >= 10000 )
-				{
-						L_back = 1;
-						break;
-				}		
+			++L_Count;
+			if (L_Count >= 10000)
+			{
+				L_back = 1;
+				break;
+			}
 		}
 		L_Count = 0;
 
-
-	
-		if((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS)==0x30)
+		
+		if ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS) == 0x30)
 			*EEPROM_STATUS = 0x30; 
 		else
 			*EEPROM_STATUS = 0xff;
 
-
-
-
-
-
-
+		
+		((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = data;							
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 1);					
+		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
+		{
+			++L_Count;
+			if (L_Count >= 10000)
+			{
+				L_back = 1;
+				break;
+			}
+		}
+		L_Count = 0;
 
 		
+		if ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS) == 0x30)
+			*EEPROM_STATUS = 0x30; 
+		else
+			*EEPROM_STATUS = 0xff;
+
 		
 		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 1, 1, 0); 
-		while( ((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON &  (1ul << 4) )
+		while (((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON & (1ul << 4))
 		{
-				++L_Count;
-				if( L_Count >= 10000 )
-				{
-						L_back = 1;
-						break;
-				}
+			++L_Count;
+			if (L_Count >= 10000)
+			{
+				L_back = 1;
+				break;
+			}
 		}
 		L_Count = 0;
 
 		
-		for(ii=0;ii<60;ii++);
+		for (ii = 0; ii < 60; ii++)
+			;
 		I2C_Close(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)));
-			
-		for(ii=0;ii<6000;ii++);
-		for(ii=0;ii<6000;ii++);
+
+		for (ii = 0; ii < 6000; ii++)
+			;
+		for (ii = 0; ii < 6000; ii++)
+			;
+
 		
-	
-		
-		if( L_back )	
+
+		if (L_back)
 		{
-				L_back = 0;
-				continue;
+			L_back = 0;
+			continue;
 		}
 		else
-				break;
+			break;
 	}
 }
 
-unsigned char Read_24LC02( unsigned char  address, unsigned char *EEPROM_STATUS )
+unsigned char Read_24LC02(unsigned char address, unsigned char *EEPROM_STATUS)
 {
 	unsigned char TEMP;
 	unsigned char L_back = 0;
-	unsigned int	L_Count = 0;	
+	unsigned int L_Count = 0;
 
-	while(1)
+	while (1)
 	{
-			
-			
-			SystemCoreClock = CLK_GetHCLKFreq(); 
 
-			I2C_Open(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 100000);
-			
-			
-			I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 1, 0, 1, 0);      
-			while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0)             
+		
+		SystemCoreClock = CLK_GetHCLKFreq();
+
+		I2C_Open(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 100000);
+
+		
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 1, 0, 1, 0);					
+		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
+		{
+			++L_Count;
+			if (L_Count >= 10000)
 			{
-					++L_Count;
-					if( L_Count >= 10000 )
-					{
-							L_back = 1;
-							break;
-					}
+				L_back = 1;
+				break;
 			}
-			L_Count = 0;		
+		}
+		L_Count = 0;
 
-
-			
-			((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = 0XA0;
-			I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 0);	   
-			while( ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0 )			   
+		
+		((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = 0XA0;
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 0);					
+		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
+		{
+			++L_Count;
+			if (L_Count >= 10000)
 			{
-					++L_Count;
-					if( L_Count >= 10000 )
-					{
-							L_back = 1;
-							break;
-					}
+				L_back = 1;
+				break;
 			}
-			L_Count = 0;		
+		}
+		L_Count = 0;
 
+		
 
-
-
-
-
-		if((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS)==0x20)
+		if ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS) == 0x20)
 			*EEPROM_STATUS = 0x20; 
 		else
 			*EEPROM_STATUS = 0xff;
 
 
 
-
-
-
-
-
-			
-			((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = address&0XFF;	
-			I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 0);    
-			while( ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3))== 0 )			   
+		
+		((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = address & 0XFF;
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 0);					
+		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
+		{
+			++L_Count;
+			if (L_Count >= 10000)
 			{
-					++L_Count;
-					if( L_Count >= 10000 )
-					{
-							L_back = 1;
-							break;
-					}
+				L_back = 1;
+				break;
 			}
-			L_Count = 0;		
+		}
+		L_Count = 0;
 
+		
 
-
-
-
-		if((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS)==0x30)
+		if ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS) == 0x30)
 			*EEPROM_STATUS = 0x30; 
 		else
 			*EEPROM_STATUS = 0xff;
 
-
-
-			
-			
-			I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 1, 0, 1, 0);    
-			while(((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0 )			   
+		
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 1, 0, 1, 0);					
+		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
+		{
+			++L_Count;
+			if (L_Count >= 10000)
 			{
-					++L_Count;
-					if( L_Count >= 10000 )
-					{
-							L_back = 1;
-							break;
-					}
+				L_back = 1;
+				break;
 			}
-			L_Count = 0;		
-
-
-
-
-
-
-
-
-			
-			
-			((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = 0XA1;
-			I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 1);    
-			while( ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0 )			   
-			{
-					++L_Count;
-					if( L_Count >= 10000 )
-					{
-							L_back = 1;
-							break;
-					}
-			}
-			L_Count = 0;		
-
-
-
-
+		}
+		L_Count = 0;
 
 		
-		if((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS)==0x48)
+
+		
+		((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = 0XA1;
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 1);					
+		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
+		{
+			++L_Count;
+			if (L_Count >= 10000)
+			{
+				L_back = 1;
+				break;
+			}
+		}
+		L_Count = 0;
+
+		
+
+		if ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS) == 0x48)
 			*EEPROM_STATUS = 0x48; 
 		else
 			*EEPROM_STATUS = 0xff;
 
-			
-			
-			((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = 0XFF;
-			I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 0);    
-			while( ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0 )			   
+		
+		((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = 0XFF;
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 0);					
+		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
+		{
+			++L_Count;
+			if (L_Count >= 10000)
 			{
-					++L_Count;
-					if( L_Count >= 10000 )
-					{
-							L_back = 1;
-							break;
-					}
+				L_back = 1;
+				break;
 			}
-			L_Count = 0;
+		}
+		L_Count = 0;
 
+		TEMP = ((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT;
 
+		
 
-
-	
-			TEMP= ((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT;
-
-
-
-
-
-
+		
 
 
 
@@ -13309,168 +13255,136 @@ unsigned char Read_24LC02( unsigned char  address, unsigned char *EEPROM_STATUS 
 
  
 
-
-			
-			
-			
-			I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 1, 1, 0);    
-			while(( ((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON )& (1ul << 4))
+		
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 1, 1, 0); 
+		while ((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 4))
+		{
+			++L_Count;
+			if (L_Count >= 10000)
 			{
-					++L_Count;
-					if( L_Count >= 10000 )
-					{
-							L_back = 1;
-							break;
-					}
+				L_back = 1;
+				break;
 			}
-			L_Count = 0;
-
-			I2C_Close(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)));
-			
-			if( L_back )	
-			{
-					L_back = 0;
-					continue;
-			}
-			else
-					break;
 		}
-  return TEMP;
+		L_Count = 0;
+
+		I2C_Close(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)));
+
+		if (L_back)
+		{
+			L_back = 0;
+			continue;
+		}
+		else
+			break;
+	}
+	return TEMP;
 }
-
-
-
-
-
-
-
-
-
-
-
 
 unsigned char CHECK_ID(void)
 {
-		                                                                                 	    
+	 
 
-
-
-
-
-
-
-
-
-
-
-
-		if( (Read_24LC02(NVRM_Addr_RICO, &G_Error_EEPROM) == 0xC1)   &&  (Read_24LC02(NVRM_Addr_TYPE, &G_Error_EEPROM) == 0x40)  )
-
-
-		
-		{
-			
-				return 0x01;
-		}		
-		else
-		{
 	
-				return 0x00;
-		}
+	
+	
+	
+	
 
 
 
 
-		
+	if ((Read_24LC02(NVRM_Addr_RICO, &G_Error_EEPROM) == 0xC1) && (Read_24LC02(NVRM_Addr_TYPE, &G_Error_EEPROM) == 0x40))
+
+
+	{
+
+		return 0x01;
+	}
+	else
+	{
+
+		return 0x00;
+	}
 }
-
 
 uint8_t CheckBatteryType(uint8_t DevAddr)
 {
 	uint8_t L_EepromType = eEEPROM_Type_NONE;
-	unsigned int	L_Count = 0;	
+	unsigned int L_Count = 0;
 
-	SystemCoreClock = CLK_GetHCLKFreq(); 	
+	SystemCoreClock = CLK_GetHCLKFreq();
 
-		I2C_Open(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 100000);			
-		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 1, 0, 1, 0);      
+	I2C_Open(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 100000);
+	I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 1, 0, 1, 0); 
 	
-		
-		while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0)             
+	
+	while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0) 
+	{
+
+		++L_Count;
+		if (L_Count >= 10000)
 		{
-			
-				++L_Count;
-				if( L_Count >= 10000 )
-				{				
-						break;
-				}
+			break;
 		}
-		
-		L_Count = 0;		
+	}
+	
+	L_Count = 0;
+	
 
+	((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = DevAddr;
+	I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 0);
 
-((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CDAT = DevAddr;
-		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 0, 1, 0);	   
-		
-		while(((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0 )			
+	while (((((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CON) & (1ul << 3)) == 0)
+	{
+		++L_Count;
+		if (L_Count >= 10000)
 		{
-				++L_Count;
-				if( L_Count >= 10000 )
-				{
-						break;
-				}
+			break;
 		}
+	}
+	
+	L_Count = 0;
+	CLK_SysTickLongDelay(300);
 
-		L_Count = 0;
-CLK_SysTickLongDelay(300);
+	
+	if (((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS == 0xF8)
+	{
+		printf("IIC error Bus Release\n");
+		CLK_SysTickLongDelay(600);
+
+		SYS_ResetModule(((0x4<<24) | 8 ));
+
+		L_EepromType = eEEPROM_Type_IICBusError;
+		return L_EepromType;
+	}
+	else if (((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS == 0x20)
+	{
 		
+		CLK_SysTickLongDelay(600);
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 1, 1, 0); 
+		L_EepromType = eEEPROM_Type_NONE;
+		
+		return L_EepromType;
+	}
+	else if (((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS == 0x18)
+	{
+		printf("Nvram tyep OK \n");
 
-		if( ((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS == 0xF8 )			
+		CLK_SysTickLongDelay(600);
+		I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 1, 1, 0); 
+
+		if (DevAddr == eIICType_Nvram)
 		{
-			printf("IIC error Bus Release\n");
-			CLK_SysTickLongDelay(600);
-			
-			SYS_ResetModule(((0x4<<24) | 8 ));
-			
-			L_EepromType = eEEPROM_Type_IICBusError;
+			L_EepromType = eEEPROM_Type_24LC64;
 			return L_EepromType;
-
 		}
-		else if(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS == 0x20)
+		else if (DevAddr == eIICType_MCU)
 		{
-
-			CLK_SysTickLongDelay(600);
-			I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 1, 1, 0);      
-			L_EepromType = eEEPROM_Type_NONE;
-			
+			L_EepromType = eEEPROM_Type_MCU;
 			return L_EepromType;
 		}
-		else if(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000))->I2CSTATUS == 0x18 )	
-		{
-			printf("Nvram tyep OK \n");
-			
-			CLK_SysTickLongDelay(600);
-			I2C_Trigger(((I2C_T *) ((( uint32_t)0x40000000) + 0x20000)), 0, 1, 1, 0);      
-
-			if(DevAddr == eIICType_Nvram)
-			{				
-				L_EepromType = eEEPROM_Type_24LC64;
-				return L_EepromType;
-			}
-			else if(DevAddr == eIICType_MCU)
-			{
-				L_EepromType = eEEPROM_Type_MCU;
-				return L_EepromType;
-
-			}
-
-		}
+	}
 	L_EepromType = eEEPROM_Type_NONE;
 	return L_EepromType;
-
-
 }
-
-
-
-

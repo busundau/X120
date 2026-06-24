@@ -1,8 +1,8 @@
 .\output\ptspta_main.o: Source\PtsPta_main.c
-.\output\ptspta_main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\ptspta_main.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 .\output\ptspta_main.o: .\Include\M051Series.h
 .\output\ptspta_main.o: .\Include\core_cm0.h
-.\output\ptspta_main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\ptspta_main.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\ptspta_main.o: .\Include\core_cmInstr.h
 .\output\ptspta_main.o: .\Include\core_cmFunc.h
 .\output\ptspta_main.o: .\Include\system_M051Series.h
@@ -17,7 +17,7 @@
 .\output\ptspta_main.o: .\Include\timer.h
 .\output\ptspta_main.o: .\Include\wdt.h
 .\output\ptspta_main.o: .\Include\uart.h
-.\output\ptspta_main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\output\ptspta_main.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\ptspta_main.o: .\Include\PtsPta_Value.h
 .\output\ptspta_main.o: .\Include\PtsPta_TypeDef.h
 .\output\ptspta_main.o: .\Include\PtsPta_Motor.h
@@ -28,5 +28,7 @@
 .\output\ptspta_main.o: .\Include\PtsPta_FMC.h
 .\output\ptspta_main.o: .\Include\PtsPta_ADC.h
 .\output\ptspta_main.o: .\Include\pid.h
-.\output\ptspta_main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
-.\output\ptspta_main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\ptspta_main.o: .\Include\MotorLog.h
+.\output\ptspta_main.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\output\ptspta_main.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\ptspta_main.o: .\version.h

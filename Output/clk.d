@@ -1,7 +1,7 @@
 .\output\clk.o: Library\clk.c
 .\output\clk.o: .\Include\M051Series.h
 .\output\clk.o: .\Include\core_cm0.h
-.\output\clk.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\clk.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\clk.o: .\Include\core_cmInstr.h
 .\output\clk.o: .\Include\core_cmFunc.h
 .\output\clk.o: .\Include\system_M051Series.h

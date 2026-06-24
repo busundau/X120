@@ -10,7 +10,7 @@
 
 
  
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
  
  
  
@@ -49,7 +49,7 @@
 
 
 
-#line 47 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 47 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
   
@@ -121,13 +121,13 @@ typedef struct __FILE FILE;
 
  
 
-#line 136 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 136 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 extern FILE __stdin, __stdout, __stderr;
 extern FILE *__aeabi_stdin, *__aeabi_stdout, *__aeabi_stderr;
 
-#line 166 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 166 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
     
 
     
@@ -903,7 +903,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
 
-#line 1021 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1021 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 
@@ -1131,7 +1131,7 @@ typedef enum IRQn
 
 #line 114 ".\\Include\\core_cm0.h"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
  
  
 
@@ -1150,7 +1150,7 @@ typedef enum IRQn
 
 
      
-#line 27 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 27 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
      
 
 
@@ -1163,7 +1163,7 @@ typedef enum IRQn
 
 
 
-#line 46 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 46 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -1327,7 +1327,7 @@ typedef unsigned     long long uintmax_t;
      
 
      
-#line 216 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 216 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1346,7 +1346,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 241 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 241 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1379,7 +1379,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 305 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 305 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -11578,7 +11578,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 #line 14 "Source\\PtsPta_Protection.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
  
  
  
@@ -11609,7 +11609,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 
-#line 38 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 38 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
   
@@ -11617,7 +11617,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
     typedef unsigned int size_t;    
-#line 54 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 54 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -11751,7 +11751,7 @@ extern __declspec(__nothrow) size_t strxfrm(char * __restrict  , const char * __
  
 
 
-#line 193 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 193 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __attribute__((__nonnull__(1)));
 
    
@@ -11762,7 +11762,7 @@ extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __att
 
  
 
-#line 209 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 209 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11780,7 +11780,7 @@ extern __declspec(__nothrow) size_t strcspn(const char *  , const char *  ) __at
 
  
 
-#line 232 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 232 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11790,7 +11790,7 @@ extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __att
 
  
 
-#line 247 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 247 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strrchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11808,7 +11808,7 @@ extern __declspec(__nothrow) size_t strspn(const char *  , const char *  ) __att
 
  
 
-#line 270 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 270 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strstr(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11994,7 +11994,7 @@ extern __declspec(__nothrow) void _membitmovewb(void *  , const void *  , int  ,
 
 
 
-#line 502 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 502 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -12681,117 +12681,116 @@ extern Bool     	G_3STimeOut;
 #line 18 "Source\\PtsPta_Protection.c"
 
 
-
 void PCB_Temperature_Check(void)
 {
 	static unsigned int S_TempOver_80_Cnt = 0;
 	static unsigned int S_TempUnder_70_Cnt = 0;
 
-	if(G_PCBStatus == ePCBStatus_Normal) 
+	if (G_PCBStatus == ePCBStatus_Normal) 
 	{
-		if(G_NTC_PCB > 3510)
-		{				
+		if (G_NTC_PCB > 3510)
+		{
 			S_TempOver_80_Cnt++;
-			
-			if(S_TempOver_80_Cnt >= (400))
+
+			if (S_TempOver_80_Cnt >= (400))
 			{
-				S_TempOver_80_Cnt = 0;	S_TempUnder_70_Cnt =0;
-				printf("*PCB_T>80'C*\n");	
+				S_TempOver_80_Cnt = 0;
+				S_TempUnder_70_Cnt = 0;
+				printf("*PCB_T>80'C*\n");
 				G_ScrewRPM = 1;
 				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
 				G_BuzzerLED = eBehaving_TempOverHeat;
 				Motor(0, G_Direction);
 				G_PCBStatus = ePCBStatus_Over80;
-
 			}
 		}
-		else S_TempOver_80_Cnt =0;
+		else
+			S_TempOver_80_Cnt = 0;
 	}
-	else if(G_PCBStatus == ePCBStatus_Over80 )
+	else if (G_PCBStatus == ePCBStatus_Over80)
 	{
-		if(G_NTC_PCB < 3348)
+		if (G_NTC_PCB < 3348)
 		{
 			S_TempUnder_70_Cnt++;
-			if(S_TempUnder_70_Cnt > (400))
+			if (S_TempUnder_70_Cnt > (400))
 			{
-				S_TempOver_80_Cnt = 0;	S_TempUnder_70_Cnt =0;
-				printf("*PCB_T<70'C*\n");	
+				S_TempOver_80_Cnt = 0;
+				S_TempUnder_70_Cnt = 0;
+				printf("*PCB_T<70'C*\n");
 				G_BuzzerLED = eBehaving_OFF;
-				G_PCBStatus = ePCBStatus_Normal;	
-			}						
+				G_PCBStatus = ePCBStatus_Normal;
+			}
 		}
-		else S_TempUnder_70_Cnt = 0;
+		else
+			S_TempUnder_70_Cnt = 0;
 	}
-
 }
 
 void Motor_Temperature_Check(void)
 {
 
 	static unsigned int S_TempOver_100_Cnt = 0;
-
+	
 	static unsigned int S_TempUnder_90_Cnt = 0;
 
-	if(G_MotorStatus == eMotorStatus_Normal) 
+	if (G_MotorStatus == eMotorStatus_Normal) 
 	{
-		if(G_NTC_Motor >= 3734)
-		{			
-			printf("Motor Temp=%d,\n",S_TempOver_100_Cnt);
+		if (G_NTC_Motor >= 3734)
+		{
+			printf("Motor Temp=%d,\n", S_TempOver_100_Cnt);
 			S_TempOver_100_Cnt++;
 
-			if(S_TempOver_100_Cnt >= (400))
-			{		
-				printf("*Motor_T>100'C*\n");	
-			
+			if (S_TempOver_100_Cnt >= (400))
+			{
+				printf("*Motor_T>100'C*\n");
+
 				G_ScrewRPM = 1;
 				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
 				G_BuzzerLED = eBehaving_TempOverHeat;
 				Motor(0, G_Direction);
 				G_MotorStatus = eMotorStatus_Over100;
-
 			}
 		}
 	}
-	else if(G_MotorStatus == eMotorStatus_Over100)
+	else if (G_MotorStatus == eMotorStatus_Over100) 
 	{
 
-		if(G_NTC_Motor > 3638 && G_NTC_Motor < 3734 && G_BuzzerLED == eBehaving_OFF)
+		if (G_NTC_Motor > 3638 && G_NTC_Motor < 3734 && G_BuzzerLED == eBehaving_OFF)
 		{
-	
-	
+			
+			
 
-	
+			
 			{
 
 				G_BuzzerLED = eBehaving_MotorTemp_90_100;
-
+				
 			}
 		}
-		else if(G_NTC_Motor < 3638)
+		else if (G_NTC_Motor < 3638)
 		{
 			G_BuzzerLED = eBehaving_OFF;
 			S_TempOver_100_Cnt = 0;
-		
-			S_TempUnder_90_Cnt = 0;			
+			
+			S_TempUnder_90_Cnt = 0;
 			G_MotorStatus = eMotorStatus_Normal;
 		}
 	}
-	else if(G_MotorStatus == eMotorStatus_Over90_100) 
-	{		
-		if(G_NTC_Motor < 3638)
-			S_TempUnder_90_Cnt ++;
-	
-		if(S_TempUnder_90_Cnt >= (600))			
+	else if (G_MotorStatus == eMotorStatus_Over90_100) 
+	{
+		if (G_NTC_Motor < 3638)
+			S_TempUnder_90_Cnt++;
+
+		if (S_TempUnder_90_Cnt >= (600))
 		{
 			G_MotorStatus = eMotorStatus_Normal;
 			G_BuzzerLED = eBehaving_OFF;
 
 			S_TempOver_100_Cnt = 0;
-		
+			
 			S_TempUnder_90_Cnt = 0;
 		}
-	}	
-
+	}
 }
 
 
@@ -12800,56 +12799,55 @@ void OverCurrent_Check(void)
 	static unsigned int S_OverCurrentShortCnt = 0;
 	static unsigned int S_OverCurrentOverLoadCnt = 0;
 	static unsigned int S_OverCurrentProtectCnt = 0;
-	
+
 	S_OverCurrentShortCnt++;
 	S_OverCurrentOverLoadCnt++;
 	S_OverCurrentProtectCnt++;
+
 	
 	
-	
-	
-	if(G_Current >= 3800) 
+
+	if (G_Current >= 3800) 
 	{
-		if(S_OverCurrentShortCnt > (96/5)) 
+		if (S_OverCurrentShortCnt > (160/5)) 
 		{
 			Motor(0, G_Direction);
 			printf("I1\n");
-			G_BuzzerLED = eBehaving_CurrentOver;   
+			G_BuzzerLED = eBehaving_CurrentOver;
 			G_MotorStatus = eMotorStatus_OverCurrent;
-			S_OverCurrentShortCnt = (96/5);
+			S_OverCurrentShortCnt = (160/5);
 		}
 	}
 	else
 	{
 		S_OverCurrentShortCnt = 0;
-	}	
-		
-	if(G_Current >= 2300) 
+	}
+
+	if (G_Current >= 2300) 
 	{
-		if(S_OverCurrentOverLoadCnt > (240/5)) 
+		if (S_OverCurrentOverLoadCnt > (400/5)) 
 		{
 			Motor(0, G_Direction);
 			printf("I2\n");
-			G_BuzzerLED = eBehaving_CurrentOver;  
+			G_BuzzerLED = eBehaving_CurrentOver;
 			G_MotorStatus = eMotorStatus_OverCurrent;
-			S_OverCurrentOverLoadCnt = (240/5);
-			
+			S_OverCurrentOverLoadCnt = (400/5);
 		}
 	}
 	else
 	{
 		S_OverCurrentOverLoadCnt = 0;
 	}
-	
-	if(G_Current >= 1400) 
+
+	if (G_Current >= 2060) 
 	{
-		if(S_OverCurrentProtectCnt > (3600/5)) 
+		if (S_OverCurrentProtectCnt > (600/5)) 
 		{
 			Motor(0, G_Direction);
 			printf("I3\n");
-			G_BuzzerLED = eBehaving_CurrentOver;  	
+			G_BuzzerLED = eBehaving_CurrentOver;
 			G_MotorStatus = eMotorStatus_OverCurrent;
-			S_OverCurrentProtectCnt = (3600/5);
+			S_OverCurrentProtectCnt = (600/5);
 		}
 	}
 	else
@@ -12858,66 +12856,50 @@ void OverCurrent_Check(void)
 	}
 }
 
-
-
-
 void BatteryNTC_Check(void)
 {
 	static unsigned int S_BatteryNormalCnt = 0;
 	static unsigned int S_BatteryErrorCnt = 0;
-	
 
-	if(G_BatteryStatus == eBatteryStatus_Normal)
+	if (G_BatteryStatus == eBatteryStatus_Normal)
 	{
-		
-		if(G_NTC_Battery <  110 || G_NTC_Battery >  360) 
+
+		if (G_NTC_Battery < 110 || G_NTC_Battery > 360)
 		{
-			S_BatteryErrorCnt ++;
-			
-			if(S_BatteryErrorCnt > (500/5)) 
+			S_BatteryErrorCnt++;
+
+			if (S_BatteryErrorCnt > (500/5)) 
 			{
 				G_BuzzerLED = eBehaving_BatteryNTCErr;
 				G_BatteryStatus = eBatteryStatus_Error;
 				Motor(0, G_Direction);
-				printf("B-NTC Err = %d\n",G_NTC_Battery);
+				printf("B-NTC Err = %d\n", G_NTC_Battery);
 				S_BatteryErrorCnt = (500/5);
 			}
 		}
 		else
 		{
 			S_BatteryErrorCnt = 0;
-		}	
+		}
 	}
-	else if(G_BatteryStatus == eBatteryStatus_Error)
-	{
-		if(G_NTC_Battery > 110 && G_NTC_Battery < 360)
+	else if (G_BatteryStatus == eBatteryStatus_Error)
+	{ 
+		if (G_NTC_Battery > 110 && G_NTC_Battery < 360)
 		{
-			S_BatteryNormalCnt ++;	
-			if(S_BatteryNormalCnt > (500/5))
+			S_BatteryNormalCnt++;
+			if (S_BatteryNormalCnt > (500/5))
 			{
 				G_BatteryStatus = eBatteryStatus_Normal;
 
 				printf("B-NTC OK\n");
 				S_BatteryNormalCnt = (500/5);
 			}
-
-
 		}
 		else
 		{
 
 			S_BatteryNormalCnt = 0;
-		
 		}
-
-
-
 	}
-
-
 }
-
-
-
-
 

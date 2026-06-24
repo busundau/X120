@@ -1,6 +1,6 @@
 #line 1 "Source\\PtsPta_ISR.c"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
  
  
  
@@ -39,7 +39,7 @@
 
 
 
-#line 47 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 47 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
   
@@ -111,13 +111,13 @@ typedef struct __FILE FILE;
 
  
 
-#line 136 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 136 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 extern FILE __stdin, __stdout, __stderr;
 extern FILE *__aeabi_stdin, *__aeabi_stdout, *__aeabi_stderr;
 
-#line 166 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 166 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
     
 
     
@@ -893,7 +893,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
 
-#line 1021 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1021 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 
@@ -1121,7 +1121,7 @@ typedef enum IRQn
 
 #line 114 ".\\Include\\core_cm0.h"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
  
  
 
@@ -1140,7 +1140,7 @@ typedef enum IRQn
 
 
      
-#line 27 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 27 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
      
 
 
@@ -1153,7 +1153,7 @@ typedef enum IRQn
 
 
 
-#line 46 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 46 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -1317,7 +1317,7 @@ typedef unsigned     long long uintmax_t;
      
 
      
-#line 216 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 216 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1336,7 +1336,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 241 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 241 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1369,7 +1369,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 305 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 305 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -11568,7 +11568,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 #line 4 "Source\\PtsPta_ISR.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
  
  
  
@@ -11599,7 +11599,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 
-#line 38 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 38 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
   
@@ -11607,7 +11607,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
     typedef unsigned int size_t;    
-#line 54 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 54 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -11741,7 +11741,7 @@ extern __declspec(__nothrow) size_t strxfrm(char * __restrict  , const char * __
  
 
 
-#line 193 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 193 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __attribute__((__nonnull__(1)));
 
    
@@ -11752,7 +11752,7 @@ extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __att
 
  
 
-#line 209 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 209 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11770,7 +11770,7 @@ extern __declspec(__nothrow) size_t strcspn(const char *  , const char *  ) __at
 
  
 
-#line 232 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 232 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11780,7 +11780,7 @@ extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __att
 
  
 
-#line 247 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 247 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strrchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11798,7 +11798,7 @@ extern __declspec(__nothrow) size_t strspn(const char *  , const char *  ) __att
 
  
 
-#line 270 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 270 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strstr(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11984,7 +11984,7 @@ extern __declspec(__nothrow) void _membitmovewb(void *  , const void *  , int  ,
 
 
 
-#line 502 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 502 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -12794,111 +12794,114 @@ void WDT_Init(void);
 
 
 #line 15 "Source\\PtsPta_ISR.c"
+#line 1 ".\\Include\\MotorLog.h"
+
+
+
+#line 5 ".\\Include\\MotorLog.h"
 
 
 
 
 
+ 
+
+
+#line 23 ".\\Include\\MotorLog.h"
+
+
+
+
+ 
+#line 34 ".\\Include\\MotorLog.h"
+
+
+
+#line 16 "Source\\PtsPta_ISR.c"
 
 void PowerDownFunction(void)
 {
-     
-   
+	 
+	
 
-    ((SCB_Type *) ((0xE000E000UL) + 0x0D00UL) )->SCR = 4;
+	((SCB_Type *) ((0xE000E000UL) + 0x0D00UL) )->SCR = 4;
 
+	((CLK_T *) ((( uint32_t)0x50000000) + 0x00200))->PWRCON = (((CLK_T *) ((( uint32_t)0x50000000) + 0x00200))->PWRCON & ~((1ul << 7) | (1ul << 8))) |
+				  (1ul << 8) | (1ul << 5);
+	((CLK_T *) ((( uint32_t)0x50000000) + 0x00200))->PWRCON |= (1ul << 7);
 
-    ((CLK_T *) ((( uint32_t)0x50000000) + 0x00200))->PWRCON = (((CLK_T *) ((( uint32_t)0x50000000) + 0x00200))->PWRCON & ~((1ul << 7) | (1ul << 8))) |
-                  (1ul << 8) | (1ul << 5);
-    ((CLK_T *) ((( uint32_t)0x50000000) + 0x00200))->PWRCON |= (1ul << 7);
-
-
-
-    __wfi();
+	__wfi();
 }
 
 void LED_Flicker_B(unsigned char Value)
 {
 	static unsigned int Count = 0;
-	static unsigned int	Times = 0;
-	static unsigned char 	TurnOffLed = 1;
+	static unsigned int Times = 0;
+	static unsigned char TurnOffLed = 1;
 
 	
 
-	
-	if(Value == 1)
+	if (Value == 1)
 	{
-			Count++;
+		Count++;
 
-			if(Count < 200 )
+		if (Count < 200)
+		{
+			if (TurnOffLed == 1)
 			{
-					if(TurnOffLed == 1)
-					{
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 0);
-					}
-				
-					if(Count == 50)
-						Times++;
-				
-					if(Times == 5)
-					{
-						Times = 10;
-						TurnOffLed = 0;
-
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-						TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 
-						CLK_SysTickLongDelay((300*1000));
-						TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 			
-						CLK_SysTickLongDelay((50*1000));
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-
-
-						
-						
-						printf("Change Speed Mode\n");
-						if(ReadFlashData(eAddrSpeed_Page0) == 0xA0A0A0A0)
-						{
-							printf("* Slow Mode *\n");	
-							SaveData2Flash(eAddrSpeed_Page0,0x0A0A0A0A);
-							G_Status_Item = eSlowMode;
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 0);	
-							
-						}
-						else
-						{
-							printf("* Fast Mode *\n");							
-							SaveData2Flash(eAddrSpeed_Page0,0xA0A0A0A0);
-							G_Status_Item = eFastMode;
-						}
-
-
-
-					
-					}
-			}	
-			else if(Count > 200 &&  Count < 400 )
-			{
-				
-				
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 1);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 0);
 			}
+
+			if (Count == 50)
+				Times++;
+
+			if (Times == 5)
+			{
+				Times = 10;
+				TurnOffLed = 0;
+
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+				TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+				CLK_SysTickLongDelay((300*1000));
+				TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+				CLK_SysTickLongDelay((50*1000));
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+
+				printf("Change Speed Mode\n");
+				if (ReadFlashData(eAddrSpeed_Page0) == 0xA0A0A0A0)
+				{
+					printf("* Slow Mode *\n");
+					SaveData2Flash(eAddrSpeed_Page0, 0x0A0A0A0A);
+					G_Status_Item = eSlowMode;
+					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 0);
+				}
+				else
+				{
+					printf("* Fast Mode *\n");
+					SaveData2Flash(eAddrSpeed_Page0, 0xA0A0A0A0);
+					G_Status_Item = eFastMode;
+				}
+			}
+		}
+		else if (Count > 200 && Count < 400)
+		{
 			
-			if(Count > 400)
-			{
-				Count =0;
-			}
+			
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 1);
+		}
+
+		if (Count > 400)
+		{
+			Count = 0;
+		}
 	}
 	else
 	{
 		Count = 0;
 		Times = 0;
 		TurnOffLed = 1;
-	}	
+	}
 }
-
-
-
-
 
 
 
@@ -12917,260 +12920,216 @@ uint8_t stall_flag = 0;
 extern volatile uint32_t t2;
 void GPIOP0P1_IRQHandler(void)
 {
-	static unsigned char S_HallSensorCount  = 0  ;
-	static  unsigned char  BefHallSensor;
+	static unsigned char S_HallSensorCount = 0;
+	static unsigned char BefHallSensor;
 
 
 
 	 
-	if(((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC & (0x00000001)))
+	if (((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC & (0x00000001)))
 	{
-	    ((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC = (0x00000001));
+		((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC = (0x00000001));
 	}
-	else if(((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC & (0x00000002)))		
+	else if (((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC & (0x00000002)))
 	{
-	    ((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC = (0x00000002));
+		((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC = (0x00000002));
 	}
-	else if(((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC & (0x00000004)))		
+	else if (((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC & (0x00000004)))
 	{
-	    ((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC = (0x00000004));
+		((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->ISRC = (0x00000004));
 	}
-#line 162 "Source\\PtsPta_ISR.c"
+#line 142 "Source\\PtsPta_ISR.c"
 
+#line 149 "Source\\PtsPta_ISR.c"
 
-#line 170 "Source\\PtsPta_ISR.c"
-
-#line 190 "Source\\PtsPta_ISR.c"
-
+#line 172 "Source\\PtsPta_ISR.c"
+	
  
-	if(((((BefHallSensor == 3 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 1) || 
-		(BefHallSensor == 2 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 3) || 
-		(BefHallSensor == 6 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 2) || 
-		(BefHallSensor == 4 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 6) || 
-		(BefHallSensor == 5 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 4) || 
-		(BefHallSensor == 1 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 5) ) && G_Direction == 2 )||
-		(((BefHallSensor == 1&& ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 3) || 
-		(BefHallSensor == 3 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 2) || 
-		(BefHallSensor == 2 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 6) || 
-		(BefHallSensor == 6 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 4) || 
-		(BefHallSensor == 4 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 5) || 
-		(BefHallSensor == 5 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 1) ) && G_Direction == 0 )) &&   G_MotorStatus == eMotorStatus_Normal)		
+	if (((((BefHallSensor == 3 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 1) ||
+		   (BefHallSensor == 2 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 3) ||
+		   (BefHallSensor == 6 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 2) ||
+		   (BefHallSensor == 4 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 6) ||
+		   (BefHallSensor == 5 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 4) ||
+		   (BefHallSensor == 1 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 5)) &&
+		  G_Direction == 2) ||
+		 (((BefHallSensor == 1 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 3) ||
+		   (BefHallSensor == 3 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 2) ||
+		   (BefHallSensor == 2 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 6) ||
+		   (BefHallSensor == 6 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 4) ||
+		   (BefHallSensor == 4 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 5) ||
+		   (BefHallSensor == 5 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))) == 1)) &&
+		  G_Direction == 0)) &&
+		G_MotorStatus == eMotorStatus_Normal)
 
 
 
-	
-		{
-	
+	{
+
 		
-			(TMR_MotorStall . u8_OnOFF= 0);
-			(TMR_MotorStall . u32_Count = 0);
+		(TMR_MotorStall . u8_OnOFF= 0);
+		(TMR_MotorStall . u32_Count = 0);
 
-			S_HallSensorCount ++;
-			(TMR_CalcRPM . u8_OnOFF= 1);
-
-
+		S_HallSensorCount++;
+		(TMR_CalcRPM . u8_OnOFF= 1);
 
 
 
 
+		if (StartButton == 1 && ((TMR_MotorRuning_1Min . u32_Count) * 20 > 100) && ((TMR_MotorRuning_1Min . u32_Count) < ((3000*1000) - 1000)))
 
-			if(StartButton == 1 && ((TMR_MotorRuning_1Min . u32_Count)*20 > 100) && ((TMR_MotorRuning_1Min . u32_Count) < ((3000*1000) - 1000)))			
+		{
+			(TMR_MotorStall . u8_OnOFF= 1);
+		}
+	}
+	else
+	{
 
+
+
+
+		
+		if (G_MotorStatus == eMotorStatus_Normal && StartButton == 1 && ((TMR_MotorRuning_1Min . u32_Count) < ((3000*1000) - 1000)) && ((TMR_MotorRuning_1Min . u32_Count) * 20 > 3000))
+
+			G_StallCnt++;
+		
+
+
+
+
+		if (G_StallCnt > 25 && G_MotorStatus == eMotorStatus_Normal && StartButton == 1)
+
+		{
+			if ((TMR_MotorRuning_1Min . u32_Count) * 20 > 70000)
 			{
+				printf("Force x%d\n", ((TMR_MotorRuning_1Min . u32_Count) * 20) / 1000);
+
+				G_MotorStatus = eMotorStatus_Stop;
+				Motor(0, G_Direction);
+				G_BuzzerLED = eBehaving_MotorStall;
+			}
+			else
+			{
+
+				G_MotorStatus = eMotorStatus_Stall;
 				(TMR_MotorStall . u8_OnOFF= 1);
+				printf("x%d\n", ((TMR_MotorRuning_1Min . u32_Count) * 20) / 1000);
 			}
-
-
-
-			
-	
 		}
-		else
+	}
+
+
+
+
+	if (S_HallSensorCount > 5)
+
+
+
+	{
+		
+
+		
+
+
+		G_MotorRPM = (60000000 / ((TMR_CalcRPM . u32_Count) * 20));
+
+
+
+		
+ 
+		
+		
+		if (StartButton == 0)
 		{
-
-
-
-
-
-	
-			if(G_MotorStatus == eMotorStatus_Normal && StartButton == 1  && ((TMR_MotorRuning_1Min . u32_Count) < ((3000*1000) - 1000)) &&( (TMR_MotorRuning_1Min . u32_Count) * 20  > 3000)  )
-
-			G_StallCnt ++;
+			G_ScrewRPM = 0;
+			G_MotorRPM = 0;
+		}
+		else if (G_ReStar == 1 && StartButton == 1)
+		{
 			
-			
-	
-
-
-
-			if( G_StallCnt > 25 && G_MotorStatus == eMotorStatus_Normal && StartButton == 1)
-
-			{
-				if((TMR_MotorRuning_1Min . u32_Count)*20 > 70000)
-				{
-						printf("Force x%d\n",((TMR_MotorRuning_1Min . u32_Count)*20)/1000);
-				
-						G_MotorStatus = eMotorStatus_Stop;
-						Motor(0, G_Direction);
-						G_BuzzerLED = eBehaving_MotorStall;  
-				}
-				else
-				{
-				
-					G_MotorStatus = eMotorStatus_Stall;
-					(TMR_MotorStall . u8_OnOFF= 1);
-					printf("x%d\n",((TMR_MotorRuning_1Min . u32_Count)*20)/1000);
-				}	
-				
-				
-
-			}
-
+			G_ScrewRPM = (G_MotorRPM * 351) / 10000;
 		}
 
 
-	
 
-
-	
-
-	
-
-
-
-		
-
-
-
-
-
-	if(S_HallSensorCount >5 )			
-
-
-
-	{
-		
-
-
-
-
-		G_MotorRPM= (60000000/((TMR_CalcRPM . u32_Count) * 20));		
-
-
-
-
-#line 321 "Source\\PtsPta_ISR.c"
-
-
-
-
- 	
-					 
-					 
-	if(StartButton == 0)
-	{
-		G_ScrewRPM = 0;
-		G_MotorRPM = 0;
-		
-	}
-	else if(G_ReStar == 1 && StartButton == 1)
-	{
-		
-		G_ScrewRPM = (G_MotorRPM * 351) /10000 ;
-	}
-	
-
-
-
-	
-
-
-#line 374 "Source\\PtsPta_ISR.c"
-
-	
 
 		(TMR_CalcRPM . u8_OnOFF= 0);
 		(TMR_CalcRPM . u32_Count = 0);
 		(TMR_CalcRPM . u8_OnOFF= 1);
 
-		S_HallSensorCount =0;	
+		S_HallSensorCount = 0;
 	}
 
-	
-		
-
-	if( (G_ClutchBrakFlow == eClutchBrake_None ||  G_ClutchBrakFlow == eClutchBrake_Hi ) && G_MotorStatus == eMotorStatus_Normal && G_ReStar == 1)
+	if ((G_ClutchBrakFlow == eClutchBrake_None || G_ClutchBrakFlow == eClutchBrake_Hi) && G_MotorStatus == eMotorStatus_Normal && G_ReStar == 1)
 	{
-	
-	
-		 {
+
+		
+		{ 
 			MotorStart(1, G_Direction);
-		 }
+		}
 	}
-
-
 
 	BefHallSensor = ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 )));
-	
 }
 extern unsigned char T_1ms;
 extern unsigned char T_1ms222;
 
 unsigned int L_TargetCount, StartCMR, S_MaxADC, S_MinADC;
-
-
-
 volatile uint32_t wait_5S = 0;
 volatile uint8_t wait_5S_flag = 0;
-
-
- 
-
 
 
 static uint8_t btnStable = 0;
 static uint8_t btnLast = 0;
 static uint32_t debounceCnt = 0;
-
 extern volatile uint8_t g_FoolProof;
 extern uint8_t copy_StartButton;
 uint32_t gpio_debunce_10ms = 0;
 extern uint8_t g_u8DebounceFlag;
+volatile uint8_t stall_LED_flag = 0;
+uint8_t jump_motor_stop_flag = 0;
+volatile uint32_t Press_Tool_Count = 0;
+volatile uint32_t  us20_c=0;
 void TMR0_IRQHandler(void)
 {
 	static unsigned int S_Count, S_1ms, S_StartBtnDnCnt, S_StartBtnUpCnt;
 	static unsigned char U_Phase, V_Phase, W_Phase;
 	uint8_t btnNow;
 
-	btnNow = (G_StartInAdc > (270 + 10)) ? 1, copy_StartButton = 1 : 0, copy_StartButton = 0;
+	btnNow = G_StartInAdc > 300 ? 1 : 0;
 
-	 ;
-	
-	 
 	TIMER_ClearIntFlag(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000)));
-#line 442 "Source\\PtsPta_ISR.c"
-
+	Press_Tool_Count++;
 	S_1ms++;
+us20_c++;
 
-	
-	
+if ( (G_Current > 4500)) 
 
-
-
-
-
-
- 
-	if (S_1ms >= 50) 
 	{
-		
+		Motor(0, G_Direction);
+		G_PwmCMR = 0;
+		stall_flag = 1;
 
+		jump_motor_stop_flag++;
+
+		
+		stall_LED_flag = 1;
+	}
 	
+
+	else
+	{
+		jump_motor_stop_flag = 0;
+	}
+	
+	if (S_1ms >= 50)
+	{
+
 		T_1ms222++;
 		S_1ms = 0;
 
 		if (btnNow != btnLast)
 		{
-			debounceCnt = 0; 
+			debounceCnt = 0;
 			btnLast = btnNow;
 		}
 		else
@@ -13179,253 +13138,144 @@ void TMR0_IRQHandler(void)
 				debounceCnt++;
 			if (debounceCnt >= 50)
 			{
-				btnStable = btnNow; 
+				btnStable = btnNow;
 				StartButton = btnStable;
 			}
 		}
-
-		
-		
-		
-		
-		
-		
-		
-		
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-		
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-		
-		
 	}
 	S_Count++;
 
-
-	if(TMR_Double_Enalbe.u8_OnOFF == 1)
+	if (TMR_Double_Enalbe.u8_OnOFF == 1)
 		TMR_Double_Enalbe.u32_Count++;
 	else
-		TMR_Double_Enalbe.u32_Count= 0;
+		TMR_Double_Enalbe.u32_Count = 0;
 
-
-
-	if(TMR_ID_OK.u8_OnOFF == 1)
+	if (TMR_ID_OK.u8_OnOFF == 1)
 		TMR_ID_OK.u32_Count++;
 	else
-		TMR_ID_OK.u32_Count= 0;
+		TMR_ID_OK.u32_Count = 0;
 
-
-	if(TMR_CalcRPM.u8_OnOFF == 1)
+	if (TMR_CalcRPM.u8_OnOFF == 1)
 		TMR_CalcRPM.u32_Count++;
 	else
-		TMR_CalcRPM.u32_Count= 0;
+		TMR_CalcRPM.u32_Count = 0;
 
-	if(TMR_PWROff_24S.u8_OnOFF == 1)
+	if (TMR_PWROff_24S.u8_OnOFF == 1)
 		TMR_PWROff_24S.u32_Count++;
 	else
-		TMR_PWROff_24S.u32_Count= 0;
+		TMR_PWROff_24S.u32_Count = 0;
 
-	if(TMR_Stop_10S.u8_OnOFF == 1)
+	if (TMR_Stop_10S.u8_OnOFF == 1)
 		TMR_Stop_10S.u32_Count++;
 	else
-		TMR_Stop_10S.u32_Count= 0;
+		TMR_Stop_10S.u32_Count = 0;
 
-	if(TMR_PWROff_3S.u8_OnOFF == 1)
+	if (TMR_PWROff_3S.u8_OnOFF == 1)
 		TMR_PWROff_3S.u32_Count++;
 	else
-		TMR_PWROff_3S.u32_Count= 0;
+		TMR_PWROff_3S.u32_Count = 0;
 
-	if(TMR_MotorRuning_1Min.u8_OnOFF == 1)
+	if (TMR_MotorRuning_1Min.u8_OnOFF == 1)
 		TMR_MotorRuning_1Min.u32_Count++;
 	else
-		TMR_MotorRuning_1Min.u32_Count= 0;
+		TMR_MotorRuning_1Min.u32_Count = 0;
 
-
-	if(TMR_MotorTempOverHeat_3S.u8_OnOFF == 1)
+	if (TMR_MotorTempOverHeat_3S.u8_OnOFF == 1)
 		TMR_MotorTempOverHeat_3S.u32_Count++;
 	else
-		TMR_MotorTempOverHeat_3S.u32_Count= 0;
+		TMR_MotorTempOverHeat_3S.u32_Count = 0;
 
-	if(TMR_PCBTempOverHeat_3S.u8_OnOFF == 1)
+	if (TMR_PCBTempOverHeat_3S.u8_OnOFF == 1)
 		TMR_PCBTempOverHeat_3S.u32_Count++;
 	else
-		TMR_PCBTempOverHeat_3S.u32_Count= 0;
+		TMR_PCBTempOverHeat_3S.u32_Count = 0;
 
-	if(TMR_MotorStall.u8_OnOFF == 1)
+	if (TMR_MotorStall.u8_OnOFF == 1)
 	{
 		TMR_MotorStall.u32_Count++;
 
+		if (((TMR_MotorStall . u32_Count) * 20) >= 200000 && G_ClutchBrakFlow == eClutchBrake_None && StartButton == 1 && G_MotorStatus != eMotorStatus_Stop && G_ReStar == 1) 
 
-
-
-		if(((TMR_MotorStall . u32_Count)*20) >= 200000 && G_ClutchBrakFlow == eClutchBrake_None && StartButton == 1 && G_MotorStatus != eMotorStatus_Stop && G_ReStar == 1)
-
-
-
-		
 		{
-		
-		
 
-
-
-
-
-
-
-
-
-
- 
-
+			G_MotorStatus = eMotorStatus_Stop;
+			Motor(0, G_Direction);
+			G_BuzzerLED = eBehaving_MotorStall;
+			printf("Stl\n");
+						
 			
-		G_MotorStatus = eMotorStatus_Stop;
-		Motor(0, G_Direction);
-		G_BuzzerLED = eBehaving_MotorStall;  
-		printf("Stl\n" );			
-
-
-		}
-		
-	}	
-	else
-		TMR_MotorStall.u32_Count= 0;
-
-
-	if(TMR_ReStart300ms.u8_OnOFF == 1)
-		TMR_ReStart300ms.u32_Count++;
-	else
-		TMR_ReStart300ms.u32_Count= 0;
-
-	
- 	
-
-
-
-
-
-
-
-
-
-
-
-
-		if(G_PwmCMR > gu32MAXPWM ){	G_PwmCMR  = gu32MAXPWM ;	}
-		
-		SetPWMCMR(G_PwmCMR);
-
-
-
- 	
-
- 
-
-	if((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) == 1 && ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00000400UL ) == 0x00000400UL) && G_Direction != 1 && StartButton == 1 && G_ReStar == 1)
-	{
-		W_Phase ++;
-
-		if(W_Phase >= 2)
-		{
-			Motor(0, G_Direction);	
-			printf("~%d\n",G_Direction);
 		}
 	}
 	else
-		W_Phase =0; 
-	
-	if((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) == 1 && ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00000100UL ) == 0x00000100UL) && G_Direction != 1 && StartButton == 1 && G_ReStar == 1)
+		TMR_MotorStall.u32_Count = 0;
+
+	if (TMR_ReStart300ms.u8_OnOFF == 1)
+		TMR_ReStart300ms.u32_Count++;
+	else
+		TMR_ReStart300ms.u32_Count = 0;
+
+	if (G_PwmCMR > gu32MAXPWM)
+	{
+		G_PwmCMR = gu32MAXPWM;
+	}
+
+	SetPWMCMR(G_PwmCMR);
+
+ 
+
+	if ((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) == 1 && ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00000400UL) == 0x00000400UL) && G_Direction != 1 && StartButton == 1 && G_ReStar == 1)
+	{
+		W_Phase++;
+
+		if (W_Phase >= 2)
+		{
+			Motor(0, G_Direction);
+			printf("~%d\n", G_Direction);
+		}
+	}
+	else
+		W_Phase = 0;
+
+	if ((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) == 1 && ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00000100UL) == 0x00000100UL) && G_Direction != 1 && StartButton == 1 && G_ReStar == 1)
 	{
 		V_Phase++;
-		if(V_Phase >= 2)
+		if (V_Phase >= 2)
 		{
-			Motor(0, G_Direction);		
-			printf("!%d\n",G_Direction);
+			Motor(0, G_Direction);
+			printf("!%d\n", G_Direction);
 		}
 	}
 	else
 		V_Phase = 0;
-	if((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) == 1 && ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00001000UL ) == 0x00001000UL) && G_Direction != 1 && StartButton == 1 && G_ReStar == 1)
+	if ((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) == 1 && ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00001000UL) == 0x00001000UL) && G_Direction != 1 && StartButton == 1 && G_ReStar == 1)
 	{
-		U_Phase ++;
-		if(U_Phase >= 2)
+		U_Phase++;
+		if (U_Phase >= 2)
 		{
-			Motor(0, G_Direction);		
-			printf("@%d\n",G_Direction);
-		}	
+			Motor(0, G_Direction);
+			printf("@%d\n", G_Direction);
+		}
 	}
 	else
 		U_Phase = 0;
-
-
- 	
-
 
 }
 
 static u8 mu8DoubleCount;
 unsigned char S_10ms = 0;
-extern unsigned int Temp_var[3][200];
+
+uint8_t enter_TMR1_IRQHandler_flag = 0;
+static unsigned char S_1s = 0; 
  
 void TMR1_IRQHandler(void)
 {
-	int i;
-	static unsigned char		S_1s = 0 ;
-	static unsigned int		S_Debounce10V5 = 0 ;
-	static unsigned char		S_Debounce10V5_11V = False;
+
+	TIMER_ClearIntFlag(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
 
 
-	static unsigned char 		S_Flg_LowBattery = 0;
-	static unsigned char 		S_Flg_DirIsBrakeOf10V5_11V = 0;
-
-	static unsigned char		S_Flag;
-
-	static unsigned int 		S_MiddleBrakeCnt = 0; 
-
-	TIMER_ClearIntFlag(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));  	
-
-
-
- 
-		(((WDT_T *) ((( uint32_t)0x40000000) + 0x4000))->WTCR = (((WDT_T *) ((( uint32_t)0x40000000) + 0x4000))->WTCR & ~((1ul << 3) | (1ul << 5) | (1ul << 2))) | (1ul << 0));  
-
-
+	
+	
+	(((WDT_T *) ((( uint32_t)0x40000000) + 0x4000))->WTCR = (((WDT_T *) ((( uint32_t)0x40000000) + 0x4000))->WTCR & ~((1ul << 3) | (1ul << 5) | (1ul << 2))) | (1ul << 0));  
 
 
 	 
@@ -13433,27 +13283,37 @@ void TMR1_IRQHandler(void)
 	 
 	S_1s++;
 	S_10ms++;
+	enter_TMR1_IRQHandler_flag = 1;
+}
+
+void enter_TMR1_IRQHandler(void)
+{
+	int i;
+
+	static unsigned int S_Debounce10V5 = 0;
+	static unsigned char S_Debounce10V5_11V = False;
+	static unsigned char S_Flg_LowBattery = 0;
+	static unsigned char S_Flg_DirIsBrakeOf10V5_11V = 0;
+	static unsigned char S_Flag;
+
+	static unsigned int S_MiddleBrakeCnt = 0;
+
 	GetADCValue();
 
-	if(G_ID_Status == 0x00	)	
+	if (G_ID_Status == 0x00)
 		Buzzer_LED_Behaving(&G_BuzzerLED);
 
-	if(G_ID_Status == 0x00	)	
+	if (G_ID_Status == 0x00)
 	{
-
-
-
-
-		if(1)
-		
-
+		if (1) 
 		{
-			G_ID_Status = 0x01;	
-			(TMR_PWROff_3S . u32_Count = 0);		(TMR_PWROff_3S . u8_OnOFF= 0);
-			(TMR_PWROff_24S . u32_Count = 0);	(TMR_PWROff_24S . u8_OnOFF= 0);
-			
+			G_ID_Status = 0x01;
+			(TMR_PWROff_3S . u32_Count = 0);
+			(TMR_PWROff_3S . u8_OnOFF= 0);
+			(TMR_PWROff_24S . u32_Count = 0);
+			(TMR_PWROff_24S . u8_OnOFF= 0);
 
-			if(G_Voltage_Battery < 1750)
+			if (G_Voltage_Battery < 1750)
 			{
 
 
@@ -13462,102 +13322,69 @@ void TMR1_IRQHandler(void)
 				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
 				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
 
-			
-				Buzzer_LED_Behaving(&G_BuzzerLED);				
-
-
-
-				
-	
+				Buzzer_LED_Behaving(&G_BuzzerLED);
 			}
-			else if(1750 <= G_Voltage_Battery && G_Voltage_Battery < 1000)
-			{	
+			else if (1750 <= G_Voltage_Battery && G_Voltage_Battery < 1000)
+			{
 				printf("		## %d< V <%d\n\n", 1750, 1000);
 
-
-			
-				Buzzer_LED_Behaving(&G_BuzzerLED);		
-
+				Buzzer_LED_Behaving(&G_BuzzerLED);
 			}
 			else
 			{
-				printf("		## %d < V\n\n",1000);
+				printf("		## %d < V\n\n", 1000);
 				(TMR_PWROff_3S . u8_OnOFF= 1);
 				(TMR_PWROff_24S . u8_OnOFF= 1);
 
-		
 				Buzzer_LED_Behaving(&G_BuzzerLED);
+			}
+		}
+	}
 
-			}	
-		}					
-	}		
-
-
-#line 853 "Source\\PtsPta_ISR.c"
-	if(S_1s == 200  )
+	if (S_1s == 200) 
 	{
 		S_1s = 0;
 
-		if(G_ID_Status == 0x00)
-		{			
+		if (G_ID_Status == 0x00)
+		{
 			printf("ID_NG\n");
 			G_BuzzerLED = eBehaving_ConnectButIDNotPass;
-
 		}
 		else
 		{
 
+			if (StartButton == 0) 
+			{
+				
+				
+				printf("%d, %d, %d, [%d/%d, %d, ], {%d/%d, %d}, %d, %d, [%d, %d", G_Direction, G_ScrewRPM, G_PwmCMR
 
+					   ,
+					   G_Current, gu32MaxCurrent, G_Voltage_Battery
 
+					   ,
+					   G_NTC_PCB, G_NTC_Motor, G_PCBStatus
 
-	
-	
-	
+					   ,
+					   (((TMR_PWROff_24S . u32_Count) * 20) / 1000000), G_StallCnt
 
+					   ,
+					   G_Flg_ButtonUp, G_StartInAdc);
 
+				
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-#line 987 "Source\\PtsPta_ISR.c"
-
-
+				printf("\n\n");
 			}
-		
+		}
 	}
 	
 
-
-
-	if(G_ID_Status == 0x00 )
-	{	
-	
-	
-
+	if (G_ID_Status == 0x00)
+	{
 	}
 	else
 	{
-	
+
 
 		CheckDirection();
 
@@ -13565,561 +13392,455 @@ void TMR1_IRQHandler(void)
 
 
 
-		if(        G_ScrewRPM == 0            &&  TMR_ReStart300ms.u8_OnOFF == 1 && ((((TMR_ReStart300ms . u32_Count)*20)/1000 ) > 400) &&  (StartButton == 0) )
+		if (G_ScrewRPM == 0 && TMR_ReStart300ms.u8_OnOFF == 1 && ((((TMR_ReStart300ms . u32_Count) * 20) / 1000) > 400) && (StartButton == 0)  )
 
 		{
-
-			G_ReStar = 1; 
-		}
-		
-		if(TMR_ReStart300ms.u8_OnOFF == 1 && ((((TMR_ReStart300ms . u32_Count)*20)/1000 ) > 80)  )
-		{
-			((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));	
 			
-			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0);	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0);	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0);
-
+			G_ReStar = 1;
 		}
 
+		if (TMR_ReStart300ms.u8_OnOFF == 1 && ((((TMR_ReStart300ms . u32_Count) * 20) / 1000) > 80))
+		{
+			((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));
+			((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));
+			((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));
+
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0);
+		}
 
 
 
 
-		if(StartButton == 1  )			
+		if (StartButton == 1)
 
 		{
 			
-				S_Flag = 1;
-				(TMR_PWROff_24S . u32_Count = 0);
-				(TMR_PWROff_3S . u32_Count = 0);
-				if((G_Voltage_Battery < 1750) && (G_ScrewRPM == 0))
+			S_Flag = 1;
+			(TMR_PWROff_24S . u32_Count = 0);
+			(TMR_PWROff_3S . u32_Count = 0);
+			if ((G_Voltage_Battery < 1750) && (G_ScrewRPM == 0))
+			{
+				S_Debounce10V5++;
+			}
+			else
+				S_Debounce10V5 = 0;
+
+			if (G_Voltage_Battery < 1000 && ((TMR_MotorRuning_1Min . u32_Count) * 20 < 200))
+			{
+				S_Debounce10V5_11V = 1;
+			}
+
+			if (G_Voltage_Battery < 1000 && G_ScrewRPM == 0 && G_Direction == 1 && S_Flg_DirIsBrakeOf10V5_11V == 0 && G_3STimeOut == False)
+			{
+				printf("123\n");
+				S_Flg_DirIsBrakeOf10V5_11V = 1;
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0);
+				TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+				CLK_SysTickLongDelay((50*1000));
+				TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+				CLK_SysTickLongDelay((50*1000));
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
+			}
+
+			if ((S_Debounce10V5 >= 60)   && (S_Flg_LowBattery == 0))
+			{
+				G_Flg_ButtonUp = 0;
+				S_Flg_LowBattery = 1;
+				printf("low battery\n");
+				printf("%d%d%d\n", ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00001000UL) ? (1) : (0)), ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00000400UL) ? (1) : (0)), ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00000100UL) ? (1) : (0)));
+				printf("%d%d%d\n", (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))), (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))), (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))));
+				G_BuzzerLED = eBehaving_OutOfBattery;
+			}
+
+
+
+			else if (G_Direction != 1 && G_Voltage_Battery > 1750 && S_Debounce10V5 == 0 && G_ReStar == 1 && G_ScrewRPM == 0 && G_StartInAdc > 270)
+
+
+			{
+				if ((G_Flg_ButtonDown & 0x01) == 0)
 				{
-				       S_Debounce10V5++;				
-				}
-				else
-					S_Debounce10V5=0;				
-				
-
-
-				if(G_Voltage_Battery < 1000 && ((TMR_MotorRuning_1Min . u32_Count)*20 < 200))
-				{
-					S_Debounce10V5_11V = 1;	
-				}
-
-
-					
-				if(G_Voltage_Battery < 1000 && G_ScrewRPM == 0  && G_Direction == 1 && S_Flg_DirIsBrakeOf10V5_11V == 0 && G_3STimeOut == False)
-				{		printf("123\n");			
-					S_Flg_DirIsBrakeOf10V5_11V = 1;
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0);
-					TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 
-					CLK_SysTickLongDelay((50*1000));
-					TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 			
-					CLK_SysTickLongDelay((50*1000));
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);					
-				}		
-			
-			
-				if((S_Debounce10V5 >= 60)   && (S_Flg_LowBattery == 0))
-				{
-					G_Flg_ButtonUp = 0;
-					S_Flg_LowBattery = 1;
-					printf("low battery\n");
-							printf("%d%d%d\n",((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00001000UL)	?(1):(0)), ((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00000400UL)	?(1):(0)) ,((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & 0x00000100UL)	?(1):(0)) );
-							printf("%d%d%d\n",(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))),(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))),(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))));    
-					G_BuzzerLED = eBehaving_OutOfBattery;
-				}		
-
-
-
-				else if(G_Direction != 1 && G_Voltage_Battery > 1750 && S_Debounce10V5 == 0 && G_ReStar == 1  && G_ScrewRPM == 0 && G_StartInAdc > 270 )
-
-				
-				{
-					if( (G_Flg_ButtonDown & 0x01) == 0)
+					if (G_PCBStatus == ePCBStatus_Normal && G_MotorStatus == eMotorStatus_Normal && G_BatteryStatus == eBatteryStatus_Normal) 
 					{
-						if(G_PCBStatus == ePCBStatus_Normal && G_MotorStatus == eMotorStatus_Normal && G_BatteryStatus == eBatteryStatus_Normal ) 
+
+						(TMR_ReStart300ms . u8_OnOFF= 0);
+						(TMR_ReStart300ms . u32_Count = 0);
+						G_Flg_ButtonDown = 1;
+						G_Flg_ButtonUp = 0;
+
+						S_MaxADC = 261;
+						S_MinADC = 260;
+
+						G_3STimeOut = False;
+
+						gu32MaxCurrent = G_Current = 0;
+
+						printf("\n");
+
+						printf("Dn=");
+						if (G_Status_Item == eFastMode)
+							printf("F:%d\n", G_Direction);
+						else if (G_Status_Item == eSlowMode)
+							printf("*S\n");
+						else if (G_Status_Item == eIDError)
+							printf("** ID Error **\n");
+
+						printf("HS=%d\n", ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))));
+
+						printf("V=%d\n", G_Voltage_Battery);
+
+						printf("\n");
+
+						G_BuzzerLED = eBehaving_OFF;
+						G_StallCnt = 0;
+
+						if (G_Status_Item == eSlowMode && G_Voltage_Battery > 1000)
+							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 0);
+
+
+
+
+
+
+						TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000)));
+						TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+
+						((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));
+						((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));
+						((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));
+
+						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);
+						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1);
+						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);
+
+						CLK_SysTickLongDelay((20*1000));
+						TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000)));
+						TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+
+						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0);
+						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0);
+						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0);
+
+						CLK_SysTickLongDelay((20*1000));
+
+						if ((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((7)<<2)))) == 1)
+						{
+							printf("Speed HI\n");
+							gu8StartSpeed = 1;
+						}
+						else
 						{
 
-							(TMR_ReStart300ms . u8_OnOFF= 0); (TMR_ReStart300ms . u32_Count = 0);
-							G_Flg_ButtonDown = 1; 	
-							G_Flg_ButtonUp = 0;
+							printf("Speed LO\n");
+							gu8StartSpeed = 0;
+						}
 
+						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((3)<<2)))) = 1);
+						MotorStart(1, G_Direction);
+						((void)0);
+						(TMR_ID_OK . u8_OnOFF= 1); 
+						G_StartupDirectin = G_Direction;
 
-							
-							
+						(TMR_PWROff_3S . u32_Count = 0);
+						(TMR_PWROff_3S . u8_OnOFF= 0);
+						(TMR_PWROff_24S . u32_Count = 0);
+						(TMR_PWROff_24S . u8_OnOFF= 0);
+						(TMR_Stop_10S . u32_Count = 0);
+						(TMR_Stop_10S . u8_OnOFF= 0);
+						(TMR_MotorRuning_1Min . u8_OnOFF= 1);
 
-
-											S_MaxADC = 261;
-											S_MinADC = 260;
-
-											
-											G_3STimeOut = False;
-
-											gu32MaxCurrent = G_Current = 0;
-
-
-											
-											printf("\n");
-
-											printf("Dn=");	
-											if(G_Status_Item == eFastMode)
-												printf("F:%d\n",G_Direction);
-											else if(G_Status_Item == eSlowMode)	
-												printf("*S\n");
-											else  if(G_Status_Item == eIDError)	
-											printf("** ID Error **\n");
-
-											printf("HS=%d\n",((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))));
-
-											printf("V=%d\n",G_Voltage_Battery);
-
-											
-											printf("\n");	
-
-											G_BuzzerLED = eBehaving_OFF;
-											G_StallCnt = 0;
-
-											
-											if(G_Status_Item == eSlowMode && G_Voltage_Battery > 1000 )
-												((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 0);
-										
-
-
-
-
-
-
-										TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000))); 
-										TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 
-
-											((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));	
-											((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));	
-											((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));
-						
-											((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 1);
-											((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 1);
-											((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 1);
-									
-										CLK_SysTickLongDelay((20*1000));
-										TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000))); 			
-										TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 	
-
-											((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0);
-											((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0);
-											((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0);
-											
-										CLK_SysTickLongDelay((20*1000));
-
-
-
-#line 1170 "Source\\PtsPta_ISR.c"
-
-				
-
-				
-				
-
-					if((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((7)<<2)))) == 1 )
-					{
-						printf("Speed HI\n");
-						gu8StartSpeed = 1;
-						
-						
-					
-
-
-
-
-
-
- 
-						
+						NVIC_EnableIRQ(GPIO_P0P1_IRQn);
 					}
-					else
-					{
-
-						printf("Speed LO\n");
-						gu8StartSpeed = 0;
-						
-						
-					
-
-
-
-
-
-
- 
-					}
-
-
-
-#line 1237 "Source\\PtsPta_ISR.c"
-
-
-
-											((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((3)<<2)))) = 1);
-											MotorStart(1,G_Direction);
-											(TMR_ID_OK . u8_OnOFF= 1);
-											G_StartupDirectin = G_Direction;	
-
-											(TMR_PWROff_3S . u32_Count = 0);			(TMR_PWROff_3S . u8_OnOFF= 0);
-											(TMR_PWROff_24S . u32_Count = 0);		(TMR_PWROff_24S . u8_OnOFF= 0);
-											(TMR_Stop_10S . u32_Count = 0);			(TMR_Stop_10S . u8_OnOFF= 0);
-											(TMR_MotorRuning_1Min . u8_OnOFF= 1);
-
-											NVIC_EnableIRQ(GPIO_P0P1_IRQn);	
-											
-											 
-											
-											 
-										}
-									
-									
-									
-									
-					
-
-
-
-	
-					}
-
 				}
+			}
 
-				else if(G_Direction == 1 && ((G_Flg_ButtonUp == 1 && G_Flg_ButtonDown == 0)||(G_IsFirstBtnDwn == False&&G_Flg_ButtonUp == 0 && G_Flg_ButtonDown == 0)))
-				{
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((3)<<2)))) = 1);
-					printf("Brake\n");
-					G_Flg_ButtonUp = 0;		G_Flg_ButtonDown = 1; 	
-					
-					WDT_Close(); 	TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000))); 	TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 				
-
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0); 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);		CLK_SysTickLongDelay((500*1000));					
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);	CLK_SysTickLongDelay((100*1000));
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);						CLK_SysTickLongDelay((200*1000));
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);					
-					
-					WDT_Init(); 		TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000))); 	TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 	
-				}
-				
-			if(G_Flg_ButtonDown == 1 &&  S_Debounce10V5_11V == 1 && G_3STimeOut == False && G_Direction != 1  && G_PCBStatus == ePCBStatus_Normal && G_MotorStatus == eMotorStatus_Normal && G_BatteryStatus == eBatteryStatus_Normal)
+			else if (G_Direction == 1 && ((G_Flg_ButtonUp == 1 && G_Flg_ButtonDown == 0) || (G_IsFirstBtnDwn == False && G_Flg_ButtonUp == 0 && G_Flg_ButtonDown == 0)))
 			{
-		
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((3)<<2)))) = 1);
+				printf("Brake\n");
+				G_Flg_ButtonUp = 0;
+				G_Flg_ButtonDown = 1;
+
+				WDT_Close();
+				TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000)));
+				TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+				CLK_SysTickLongDelay((500*1000));
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+				CLK_SysTickLongDelay((100*1000));
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+				CLK_SysTickLongDelay((200*1000));
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+
+				WDT_Init();
+				TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000)));
+				TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+			}
+
+			if (G_Flg_ButtonDown == 1 && S_Debounce10V5_11V == 1 && G_3STimeOut == False && G_Direction != 1 && G_PCBStatus == ePCBStatus_Normal && G_MotorStatus == eMotorStatus_Normal && G_BatteryStatus == eBatteryStatus_Normal)
+			{
+
 				G_BuzzerLED = eBehaving_LowBattery;
 			}
 		}
 
-
-
-		else if(StartButton == 0 && S_Flag == 1 )
+		else if (StartButton == 0 && S_Flag == 1)
 
 		{
 
-			if((G_Flg_ButtonUp & 0x01) == 0)
-			{		
+			if ((G_Flg_ButtonUp & 0x01) == 0)
+			{
 
-				printf("\nUp\n");				
+				((void)0);
+				printf("\nUp\n");
 				StartCMR = 110;
 				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((3)<<2)))) = 0);
-				
 
-				if(G_Flg_ButtonDown == 1 &&  S_Debounce10V5_11V == 1 && G_3STimeOut == False && G_Direction != 1  && G_PCBStatus == ePCBStatus_Normal && G_MotorStatus == eMotorStatus_Normal && G_BatteryStatus == eBatteryStatus_Normal)
+				if (G_Flg_ButtonDown == 1 && S_Debounce10V5_11V == 1 && G_3STimeOut == False && G_Direction != 1 && G_PCBStatus == ePCBStatus_Normal && G_MotorStatus == eMotorStatus_Normal && G_BatteryStatus == eBatteryStatus_Normal)
 				{
-		
-					G_BuzzerLED = eBehaving_Idle_0s5;
-					Buzzer_LED_Behaving(&G_BuzzerLED); 
 
+					G_BuzzerLED = eBehaving_Idle_0s5;
+					Buzzer_LED_Behaving(&G_BuzzerLED);  
 				}
 
-
-
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0);
+				G_BrakeCurrent = 0;
+				
 				
 
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0); ((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0); ((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0);
-				G_BrakeCurrent = 0;
-			
-			
-		
-			
-				G_PwmCMR= 100;
+				G_PwmCMR = 100;
 
-	
 				(TMR_ReStart300ms . u8_OnOFF= 1);
 
 				G_ReStar = 0;
 
 
-
-
-
-
 				G_StallCnt = 0;
-				
+
 				(TMR_MotorStall . u8_OnOFF= 0);
 				(TMR_MotorStall . u32_Count = 0);
 
 				(TMR_MotorRuning_1Min . u8_OnOFF= 0);
 				(TMR_MotorRuning_1Min . u32_Count = 0);
-				
+
 				G_ScrewLock = 0;
 				S_Debounce10V5 = 0;
-				S_Debounce10V5_11V= 0;
+				S_Debounce10V5_11V = 0;
 				S_Flg_LowBattery = 0;
-				G_Flg_ButtonUp = 1; 
+				G_Flg_ButtonUp = 1;
 				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 1);
 
-		   		if(G_PCBStatus == ePCBStatus_Normal && G_MotorStatus == eMotorStatus_Normal && G_BatteryStatus == eBatteryStatus_Normal) 
-		   		{
+				if (G_PCBStatus == ePCBStatus_Normal && G_MotorStatus == eMotorStatus_Normal && G_BatteryStatus == eBatteryStatus_Normal)
+				{
 					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1); 
-		   		}
-				
-				G_IsFirstBtnDwn = True;
+				}
 
+				G_IsFirstBtnDwn = True;
 
 				(TMR_MotorTempOverHeat_3S . u32_Count = 0);
 				(TMR_MotorTempOverHeat_3S . u8_OnOFF= 0);
 
-				
-#line 1393 "Source\\PtsPta_ISR.c"
-				
-				if( G_Status_Item == eFastMode || G_Voltage_Battery  < 1750)
+				if (G_Status_Item == eFastMode || G_Voltage_Battery < 1750)
 				{
 
-					(TMR_PWROff_3S . u32_Count = 0);		(TMR_PWROff_3S . u8_OnOFF= 0);
-					(TMR_PWROff_24S . u32_Count = 0);	(TMR_PWROff_24S . u8_OnOFF= 0);
+					(TMR_PWROff_3S . u32_Count = 0);
+					(TMR_PWROff_3S . u8_OnOFF= 0);
+					(TMR_PWROff_24S . u32_Count = 0);
+					(TMR_PWROff_24S . u8_OnOFF= 0);
 					(TMR_PWROff_3S . u8_OnOFF= 1);
-					(TMR_PWROff_24S . u8_OnOFF= 1);
-					
+					(TMR_PWROff_24S . u8_OnOFF= 1); 
+
 					G_Flg_ButtonDown = 0;
-					LED_Flicker_B(0);		
-				}	
+					LED_Flicker_B(0);
+				}
 
-
-				
-				if(G_ClutchBrakFlow != eClutchBrake_Scuess && G_PCBStatus == ePCBStatus_Normal && G_MotorStatus == eMotorStatus_Normal && G_BatteryStatus == eBatteryStatus_Normal && (TMR_MotorRuning_1Min . u32_Count) < (3000*1000))
+				if (G_ClutchBrakFlow != eClutchBrake_Scuess && G_PCBStatus == ePCBStatus_Normal && G_MotorStatus == eMotorStatus_Normal && G_BatteryStatus == eBatteryStatus_Normal && (TMR_MotorRuning_1Min . u32_Count) < (3000*1000))
 				{
-					
 
-					if(G_Direction == 1 )
-					{	
+					if (G_Direction == 1)
+					{
 
-						if(mu8DoubleCount == 0)
+						if (mu8DoubleCount == 0)
 						{
-							printf("11=%d\n",(((TMR_Double_Enalbe . u32_Count)*20)/1000) );
-							
+							printf("11=%d\n", (((TMR_Double_Enalbe . u32_Count) * 20) / 1000));
+
 							(TMR_Double_Enalbe . u32_Count = 0);
 							(TMR_Double_Enalbe . u8_OnOFF= 1);
 							mu8DoubleCount++;
-
 						}
-						else if(mu8DoubleCount == 1 && ((((TMR_Double_Enalbe . u32_Count)*20)/1000) < 500) )
+						else if (mu8DoubleCount == 1 && ((((TMR_Double_Enalbe . u32_Count) * 20) / 1000) < 500))
 						{
-							printf("22=%d\n",(((TMR_Double_Enalbe . u32_Count)*20)/1000) );
-						
+							printf("22=%d\n", (((TMR_Double_Enalbe . u32_Count) * 20) / 1000));
+							
 							mu8DoubleCount = 0;
 						}
-
 					}
 					else
 					{
-						if(gu8BrakeStop == 0)
+						if (gu8BrakeStop == 0)
 						{
-					
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0);			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-			 				WDT_Close();
-							TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 					
-							CLK_SysTickLongDelay((300*1000));				
-							CLK_SysTickLongDelay((300*1000));				
-							CLK_SysTickLongDelay((21*1000));					
-							TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 			
-							WDT_Init();						
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);					
+
+							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0);
+							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+							WDT_Close();
+							TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+							CLK_SysTickLongDelay((300*1000));
+							CLK_SysTickLongDelay((300*1000));
+							CLK_SysTickLongDelay((21*1000));
+							TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+							WDT_Init();
+							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
+							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
 							G_ScrewRPM = 0;
 							G_MotorRPM = 0;
-						}	
-					}					
+						}
+					}
 				}
 
-
-			
-				
-
-
-
-
-		
-
-
-				
 				(TMR_MotorRuning_1Min . u32_Count = 0);
 				(TMR_MotorRuning_1Min . u8_OnOFF= 0);
-				if( G_Status_Item == eSlowMode)
+				if (G_Status_Item == eSlowMode)
 				{
 					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-					if(G_Voltage_Battery > 1000)
+					if (G_Voltage_Battery > 1000)
 						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 0);
 					G_Flg_ButtonDown = 0;
 
-					(TMR_PWROff_3S . u32_Count = 0);		(TMR_PWROff_3S . u8_OnOFF= 0);
-					(TMR_PWROff_24S . u32_Count = 0);		(TMR_PWROff_24S . u8_OnOFF= 0);
-					(TMR_PWROff_3S . u8_OnOFF= 1);	
+					(TMR_PWROff_3S . u32_Count = 0);
+					(TMR_PWROff_3S . u8_OnOFF= 0);
+					(TMR_PWROff_24S . u32_Count = 0);
+					(TMR_PWROff_24S . u8_OnOFF= 0);
+					(TMR_PWROff_3S . u8_OnOFF= 1);
 					(TMR_PWROff_24S . u8_OnOFF= 1);
-					LED_Flicker_B(0);		
+					LED_Flicker_B(0);
 				}
-				
-				if(G_MotorStatus == eMotorStatus_Stop ||G_MotorStatus == eMotorStatus_OverCurrent||G_MotorStatus == eMotorStatus_Stall)
+
+				if (G_MotorStatus == eMotorStatus_Stop || G_MotorStatus == eMotorStatus_OverCurrent || G_MotorStatus == eMotorStatus_Stall)
 				{
-					(TMR_Stop_10S . u32_Count = 0);		(TMR_Stop_10S . u8_OnOFF= 0);
+					(TMR_Stop_10S . u32_Count = 0);
+					(TMR_Stop_10S . u8_OnOFF= 0);
 					(TMR_Stop_10S . u8_OnOFF= 1);
 				}
-				
+
 				G_ClutchBrakFlow = eClutchBrake_None;
 				gu8BrakeStop = 0;
 			}
-
-			
-			
-
-
-
-
-
 		}
-
 
 		
 		 
 		
 
-			if((G_Direction == 1 ) && ((((TMR_Double_Enalbe . u32_Count)*20)/1000) > 500) && mu8DoubleCount == 1)
-			{
-				printf("Reset Double\n");
-				(TMR_Double_Enalbe . u32_Count = 0);
-				(TMR_Double_Enalbe . u8_OnOFF= 0);	
-				mu8DoubleCount = 0;
-			}
-		
+		if ((G_Direction == 1&& ((((TMR_Double_Enalbe . u32_Count) * 20) / 1000) > 500) && mu8DoubleCount == 1))
+		{
+			printf("Reset Double\n");
+			(TMR_Double_Enalbe . u32_Count = 0);
+			(TMR_Double_Enalbe . u8_OnOFF= 0);
+			mu8DoubleCount = 0;
+		}
 
 
-		
-		if(G_StartupDirectin != G_Direction)
-			S_MiddleBrakeCnt ++;
+
+		if (G_StartupDirectin != G_Direction)
+			S_MiddleBrakeCnt++;
 		else
 			S_MiddleBrakeCnt = 0;
 
 		 
-        	if(G_StartupDirectin != G_Direction && G_ScrewRPM != 0 && S_MiddleBrakeCnt >= 2) 
-        	{
+		if (G_StartupDirectin != G_Direction && G_ScrewRPM != 0 && S_MiddleBrakeCnt >= 2)
+		{
 			printf("*Error*\n");
 			G_ScrewRPM = 0;
 			G_MotorRPM = 0;
 			Motor(0, G_Direction);
 			(TMR_MotorStall . u8_OnOFF= 0);
-			(TMR_MotorStall . u32_Count = 0);			
+			(TMR_MotorStall . u32_Count = 0);
 		}
 
 
-
-
-
-
-
-
-
-
-
-
-
-
- 
 		Buzzer_LED_Behaving(&G_BuzzerLED);
-	
-
-
-
 
 		PCB_Temperature_Check();
 		Motor_Temperature_Check();
-		OverCurrent_Check();		
- 
+		
+		
 
-
-
-		if((TMR_ID_OK . u32_Count) == ( 50*1000)) 
+		if ((TMR_ID_OK . u32_Count) == ( 50*1000)) 
 		{
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
 			(TMR_ID_OK . u8_OnOFF= 0);
 			(TMR_ID_OK . u32_Count = 0);
-
 		}
 
-		if(((TMR_PWROff_24S . u32_Count) > (1200*1000)) && G_ID_Status  != 0x00)
+		if (((TMR_PWROff_24S . u32_Count) > (1200*1000)) && G_ID_Status != 0x00) 
 		{
-			 	printf("                                ** 24s  Power off **\n");
+			printf("                                ** 24s  Power off **\n");
 
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0);
 
-				TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 	CLK_SysTickLongDelay((50*1000));
-				
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((7)<<2)))) = 0);
+			TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+			CLK_SysTickLongDelay((50*1000));
+
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((7)<<2)))) = 0);
 		}
 
-		if(((TMR_Stop_10S . u32_Count) >= ( 500*1000)) && G_ID_Status  != 0x00)
+		if (((TMR_Stop_10S . u32_Count) >= ( 500*1000)) && G_ID_Status != 0x00) 
 		{
 
-		
+			
 
 			G_MotorStatus = eMotorStatus_Normal;
-
 		}
 
-		
-
-		if(((TMR_PWROff_3S . u32_Count) > ( 150*1000)) && G_ID_Status != 0x00)
+		if (((TMR_PWROff_3S . u32_Count) > ( 150*1000)) && G_ID_Status != 0x00) 
 		{
-		 	printf("                 ** 3s LED OFF and Buzzer OFF **\n");
+			printf("                 ** 3s LED OFF and Buzzer OFF **\n");
 
+			if (G_Direction == 1)
+				;
+			else
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((3)<<2)))) = 0);
 
-
-
-
-
-
-			if(G_Direction == 1);
-			else	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((3)<<2)))) = 0);
-			
-			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 1);	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);				
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
 
 			G_ScrewRPM = 0;
 			G_MotorRPM = 0;
 			G_BuzzerLED = eBehaving_OFF;
 			G_3STimeOut = True;
-			(TMR_PWROff_3S . u32_Count = 0); (TMR_PWROff_3S . u8_OnOFF= 0);		
+			(TMR_PWROff_3S . u32_Count = 0);
+			(TMR_PWROff_3S . u8_OnOFF= 0);
 		}
-
-		
-
-
-	}	
-
-
-
-
+	}
 }
 
 
+uint32_t tim2_g_u32Tick=0;
+uint32_t tim2_g_u32Tick_222=0;
+void TMR2_IRQHandler(void)
+{
+    
+    TIMER_ClearIntFlag(((TIMER_T *) ((( uint32_t)0x40100000) + 0x10000)));
+    ((void)0);
 
-
-
-
-
-
-
+   
+    tim2_g_u32Tick++;
+	tim2_g_u32Tick_222++;
+}
 
 
 
@@ -14134,152 +13855,38 @@ void TMR1_IRQHandler(void)
 void GPIOP2P3P4_IRQHandler(void)
 {
 
-    	if(((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)))->ISRC & (0x00000008)))
-    	{
-       	 ((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)))->ISRC = (0x00000008));
-       	 printf("P3.3 INT occurred.\n");
-    	}
-    	else
-    	{
-        	((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080))->ISRC = ((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080))->ISRC;
-        	((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0))->ISRC = ((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0))->ISRC;
-        	((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0100))->ISRC = ((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0100))->ISRC;
-        	printf("Un-expected interrupts.\n");
-    	}
-
-
+	if (((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)))->ISRC & (0x00000008)))
+	{
+		((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)))->ISRC = (0x00000008));
+		printf("P3.3 INT occurred.\n");
+	}
+	else
+	{
+		((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080))->ISRC = ((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080))->ISRC;
+		((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0))->ISRC = ((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0))->ISRC;
+		((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0100))->ISRC = ((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0100))->ISRC;
+		printf("Un-expected interrupts.\n");
+	}
 }
 
-
  
  
  
-#line 1672 "Source\\PtsPta_ISR.c"
+#line 1110 "Source\\PtsPta_ISR.c"
 uint8_t g_u8DebounceFlag = 0;
 extern uint32_t gpio_debunce_10ms;
 
-
-
-
-
+volatile uint8_t g_clutch_done_event = 0;
 void EINT0_IRQHandler(void)
 {
-	static unsigned char S_DownKey,S_UPKey;
+	static unsigned char S_DownKey, S_UPKey;
 
-	if(((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)))->ISRC & (0x00000004)) && StartButton == 1)
+	if (((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)))->ISRC & (0x00000004)))
 	{
-		NVIC_DisableIRQ(TMR0_IRQn);
-		NVIC_DisableIRQ(TMR1_IRQn);
-	
-	
-	    	((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)))->ISRC = (0x00000004));
-
-	
-
-		if((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((2)<<2)))) == 1 && G_ClutchBrakFlow == eClutchBrake_None)
-		{
-    	
-
+		((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)))->ISRC = (0x00000004));
 		
 		
-					S_DownKey = G_Flg_ButtonDown;
-					S_UPKey = G_Flg_ButtonUp;
-		
-			G_ClutchBrakFlow = eClutchBrake_Hi;
-		}
-
-
-
-		if((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((2)<<2)))) == 0  && G_ClutchBrakFlow == eClutchBrake_Hi )
-		{	
-			G_ClutchBrakFlow = eClutchBrake_Low;
-			printf("  L\n");
-		
-
-			Motor(0, G_Direction);
-			(TMR_ReStart300ms . u8_OnOFF= 1);
-			G_ReStar = 0;
-			
-		
-
-		
-
-			G_BrakeCurrent = G_Current;
-		
-			G_Count++;
-
-
-			if(G_BuzzerLED != eBehaving_LowBattery)	
-				G_BuzzerLED = eBehaving_OFF;
-
-			G_ClutchBrakFlow=eClutchBrake_Scuess;
-
-			
-
-			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 1);					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
-			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);
-
-			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-
-			
-			TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 
-			CLK_SysTickLongDelay((270*1000));
-			TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 						
-		
-
-
-
-		
-
-
-		
-		
-
-
-			if( G_Status_Item == eSlowMode && G_Voltage_Battery > 1000)
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 0);
-				
-
-			(TMR_MotorStall . u8_OnOFF= 0);
-			(TMR_MotorStall . u32_Count = 0);
-
-
-
-
-			G_ScrewRPM = 0;
-			G_MotorRPM = 0;
-			G_ClutchBrakFlow = eClutchBrake_Scuess;
-
-
-			G_Flg_ButtonDown = S_DownKey;
-			G_Flg_ButtonUp = S_UPKey;
-
-
-
-		NVIC_EnableIRQ(TMR0_IRQn);
-		NVIC_EnableIRQ(TMR1_IRQn);
-
-
-	
-
-		}
-
-
-
-
+		if (StartButton == 1)
+			g_clutch_done_event = 1;
 	}
-
-	
-
-
-	
 }
-
-
-
-
-
-
-
-
-

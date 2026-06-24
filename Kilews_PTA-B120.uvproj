@@ -10,7 +10,7 @@
       <TargetName>PTA-B120</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
-      <pCCUsed>5060960::V5.06 update 7 (build 960)::.\ARMCC</pCCUsed>
+      <pCCUsed>5060750::V5.06 update 6 (build 750)::.\ARMCC</pCCUsed>
       <uAC6>0</uAC6>
       <TargetOption>
         <TargetCommonOption>
@@ -47,7 +47,7 @@
             <InvalidFlash>1</InvalidFlash>
           </TargetStatus>
           <OutputDirectory>.\Output\</OutputDirectory>
-          <OutputName>PTA-X120_M051</OutputName>
+          <OutputName>PTA-X120_M051_firmware</OutputName>
           <CreateExecutable>1</CreateExecutable>
           <CreateLib>0</CreateLib>
           <CreateHexFile>1</CreateHexFile>
@@ -79,7 +79,7 @@
           </BeforeMake>
           <AfterMake>
             <RunUserProg1>1</RunUserProg1>
-            <RunUserProg2>1</RunUserProg2>
+            <RunUserProg2>0</RunUserProg2>
             <UserProg1Name>fromelf --bin ".\Output\@L.axf" --output ".\Output\@L.bin"</UserProg1Name>
             <UserProg2Name>.\hello.bat</UserProg2Name>
             <UserProg1Dos16Mode>0</UserProg1Dos16Mode>
@@ -149,7 +149,7 @@
             <RestoreSysVw>1</RestoreSysVw>
           </Target>
           <RunDebugAfterBuild>0</RunDebugAfterBuild>
-          <TargetSelection>19</TargetSelection>
+          <TargetSelection>7</TargetSelection>
           <SimDlls>
             <CpuDll></CpuDll>
             <CpuDllArguments></CpuDllArguments>
@@ -163,7 +163,7 @@
             <PeripheralDll></PeripheralDll>
             <PeripheralDllArguments></PeripheralDllArguments>
             <InitializationFile></InitializationFile>
-            <Driver>Bin\Nu_Link.dll</Driver>
+            <Driver>NULink\Nu_Link.dll</Driver>
           </TargetDlls>
         </DebugOption>
         <Utilities>
@@ -173,10 +173,10 @@
             <RunIndependent>0</RunIndependent>
             <UpdateFlashBeforeDebugging>1</UpdateFlashBeforeDebugging>
             <Capability>1</Capability>
-            <DriverSelection>4107</DriverSelection>
+            <DriverSelection>4102</DriverSelection>
           </Flash1>
           <bUseTDR>0</bUseTDR>
-          <Flash2>Bin\Nu_Link.dll</Flash2>
+          <Flash2>NULink\Nu_Link.dll</Flash2>
           <Flash3>"" ()</Flash3>
           <Flash4></Flash4>
           <pFcarmOut></pFcarmOut>
@@ -377,9 +377,9 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>POLES2_SLOTS6,ScrewType=_PTA_X120,IDByPass=FALSE,ClutchBrakeWithBuzzer=TRUE</Define>
+              <Define>POLES2_SLOTS6,ScrewType=_PTA_X120,IDByPass=TRUE,ClutchBrakeWithBuzzer=TRUE</Define>
               <Undefine></Undefine>
-              <IncludePath>.\Include</IncludePath>
+              <IncludePath>.\Include;.</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -542,6 +542,16 @@
               <FileName>pid.c</FileName>
               <FileType>1</FileType>
               <FilePath>.\Source\pid.c</FilePath>
+            </File>
+            <File>
+              <FileName>version.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\version.h</FilePath>
+            </File>
+            <File>
+              <FileName>MotorLog.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\Source\MotorLog.c</FilePath>
             </File>
           </Files>
         </Group>
@@ -1082,6 +1092,16 @@
               <FileName>pid.c</FileName>
               <FileType>1</FileType>
               <FilePath>.\Source\pid.c</FilePath>
+            </File>
+            <File>
+              <FileName>version.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\version.h</FilePath>
+            </File>
+            <File>
+              <FileName>MotorLog.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\Source\MotorLog.c</FilePath>
             </File>
           </Files>
         </Group>

@@ -21,8 +21,8 @@ typedef uint8_t  u8;
 
 #if ( ScrewType == _PTA_X120 )	
 
-#define FWVer			101
-#define SVN				"20250516"  //jacob modify 20250516
+#define FWVer			100
+#define SVN				"20260512"  //jacob modify 20260325
 //#define IDCHECK			1
 //#define MODEL			PTA_150	
 //#define MODEL			PTA_80	
@@ -96,12 +96,12 @@ typedef uint8_t  u8;
 #define _CCWRPM_Value		9999
 #define _RPM_Torlance		3
 
-#define   OVER_CURRENT_PROTECT  	                  	1400	
-#define   OVER_CURRENT_PROTECT_DELAY  	            				(3600/5)  /*600ms 保護住, 因為TMR1為5ms*/
+#define   OVER_CURRENT_PROTECT  	                  	2060	
+#define   OVER_CURRENT_PROTECT_DELAY  	            				(600/5)  /*120ms 保護住, 因為TMR1為5ms*/
 #define   OVER_CURRENT_OVERLOAD                  		2300/* 約 74A		實際用示波器 電流勾表量測 約為 35A */
-#define   OVER_CURRENT_OVERLOAD_DELAY             				(240/5)  /*100ms 保護住, 因為TMR1為5ms*/
+#define   OVER_CURRENT_OVERLOAD_DELAY             				(400/5)  /*100ms 保護住, 因為TMR1為5ms*/
 #define   OVER_CURRENT_SHORT_MAX		             	3800/* 約 122A	實際用示波器 電流勾表量測 約為 60A */
-#define   OVER_CURRENT_SHORT_MAX_DELAY	      					(96/5)    /*30ms 保護住, 因為TMR1為5ms*/
+#define   OVER_CURRENT_SHORT_MAX_DELAY	      					(160/5)    /*30ms 保護住, 因為TMR1為5ms*/
 
 
 

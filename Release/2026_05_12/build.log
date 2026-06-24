@@ -1,0 +1,30 @@
+[10:32:35] [STAGE] Start build project
+[10:32:35] [BUILD] Start build
+[10:32:35] [BUILD] Build finished
+[10:32:35] [BUILD] Wait 10 seconds for HEX/MAP
+[10:32:45] [STAGE] Locate HEX/MAP files
+[10:32:45] [HEX] C:/Users/Jacob/Music/20260508-最新公司資料/X120/20260512_1031_X120_V100A_STD__修正修改程式日期_Jacob_Release\Output\PTA-X120_M051_firmware.hex
+[10:32:45] [MAP] C:/Users/Jacob/Music/20260508-最新公司資料/X120/20260512_1031_X120_V100A_STD__修正修改程式日期_Jacob_Release\Output\PTA-X120_M051_firmware.map
+[10:32:45] [STAGE] Read version header
+[10:32:45] [VERSION] X120 V100A
+[10:32:45] [STAGE] Rename HEX and calculate checksum
+[10:32:45] [CHECKSUM] 2751
+[10:32:45] [RELEASE] 20260512_1032_X120_V100A_STD_2751_修正修改程式日期.hex
+[10:32:45] [STAGE] Analyze HEX/MAP usage
+[10:32:45] [MAP] Flash Used = 17160
+[10:32:45] [MAP] SRAM Used  = 1600
+[10:32:45] [MCU] Parse memory from uvprojx
+[10:32:45] [MCU] MCU        = (Generic) M051 Series
+[10:32:45] [MCU] Flash size = 65536
+[10:32:45] [MCU] SRAM size  = 4096
+[10:32:45] [MCU] MCU = (Generic) M051 Series
+[10:32:45] [FLASH] Used 17160/65536 (26.18%) Free 48376
+[10:32:45] [SRAM] Used 1600/4096 (39.06%) Free 2496
+[10:32:45] [STAGE] Generate release template
+[10:32:45] [STAGE] Open release note editor
+[10:32:45] [RELEASE] Open Editor
+[10:33:11] [RELEASE] Releasenote saved
+[10:33:11] [STAGE] Editor closed
+[10:33:11] [STAGE] Start firmware flashing
+[10:33:11] [FLASH] Start
+[10:33:12] [STAGE] Flash process finished

@@ -1,0 +1,736 @@
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-06
+    Checksum : A9CC
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 17544 / 65536
+    Flash Free : 47992
+    Flash Usage : 26.77 %
+    
+    SRAM Used : 1224 / 4096
+    SRAM Free : 2872
+    SRAM Usage : 29.88 %
+    
+    Binary Size : 17544 bytes
+    
+    Build Time : 2026-03-06 15:38
+    HEX File : 20260306_1538_X120_V100A_STD_A9CC_release.hex
+    
+    Release Summary
+    - 修正log資訊
+    - TIMER ISR程式優化
+    - ID:Yes改成ID:No
+    - Improve Motor Algorithm
+    Change Log
+    001 Fix log資訊
+    002 Improve TIMER ISR程式
+    003 Improve ID:Yes改成ID:No
+    004 Improve Motor Algorithm
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-23
+    Checksum : F763
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20256 / 65536
+    Flash Free : 45280
+    Flash Usage : 30.91 %
+    
+    SRAM Used : 3552 / 4096
+    SRAM Free : 544
+    SRAM Usage : 86.72 %
+    
+    Binary Size : 20256 bytes
+    
+    Build Time : 2026-03-23 13:51
+    HEX File : 20260323_1351_X120_V100A_STD_F763_正反轉鎖付和堵轉測試ok.hex
+    
+    Release Summary
+    - 修正鎖付相關演算法
+    
+    Change Log
+    001 修正退鎖跳脫機制
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-24
+    Checksum : FBD3
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20256 / 65536
+    Flash Free : 45280
+    Flash Usage : 30.91 %
+    
+    SRAM Used : 3552 / 4096
+    SRAM Free : 544
+    SRAM Usage : 86.72 %
+    
+    Binary Size : 20256 bytes
+    
+    Build Time : 2026-03-24 11:22
+    HEX File : 20260324_1122_X120_V100A_STD_FBD3_修正堵轉保護.hex
+    
+    Release Summary
+    - 修正堵轉保護功能
+    
+    Change Log
+    001 修正堵轉保護
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-24
+    Checksum : 42A1
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20256 / 65536
+    Flash Free : 45280
+    Flash Usage : 30.91 %
+    
+    SRAM Used : 3552 / 4096
+    SRAM Free : 544
+    SRAM Usage : 86.72 %
+    
+    Binary Size : 20256 bytes
+    
+    Build Time : 2026-03-24 14:20
+    HEX File : 20260324_1420_X120_V100A_STD_42A1_修正低速檔低電量17p5反轉追速問題.hex
+    
+    Release Summary
+    - 修正低電量17.5速檔正反轉追速問題及低速檔pid目標轉速
+    
+    Change Log
+    001 修正低電量17.5速檔正反轉追速問題及低速檔pid目標轉速
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-24
+    Checksum : 4F0D
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20304 / 65536
+    Flash Free : 45232
+    Flash Usage : 30.98 %
+    
+    SRAM Used : 3552 / 4096
+    SRAM Free : 544
+    SRAM Usage : 86.72 %
+    
+    Binary Size : 20304 bytes
+    
+    Build Time : 2026-03-24 18:33
+    HEX File : 20260324_1833_X120_V100A_STD_4F0D_修正低速檔低電量判斷追轉的邊界閥值指定值問題.hex
+    
+    Release Summary
+    - 修正追轉判斷閥值邊界指定條件有誤差問題
+    
+    Change Log
+    001 修正追轉判斷閥值邊界指定條件有誤差問題
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-25
+    Checksum : 4A8B
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20296 / 65536
+    Flash Free : 45240
+    Flash Usage : 30.97 %
+    
+    SRAM Used : 3552 / 4096
+    SRAM Free : 544
+    SRAM Usage : 86.72 %
+    
+    Binary Size : 20296 bytes
+    
+    Build Time : 2026-03-25 11:33
+    HEX File : 20260325_1134_X120_V100A_STD_4A8B_修正最高轉速pid和log紀錄日期.hex
+    
+    Release Summary
+    - 修正高速檔最高轉速pid和log紀錄日期
+    
+    Change Log
+    001 修正高速檔最高轉速pid和log紀錄日期
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-26
+    Checksum : 5098
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20268 / 65536
+    Flash Free : 45268
+    Flash Usage : 30.93 %
+    
+    SRAM Used : 3488 / 4096
+    SRAM Free : 608
+    SRAM Usage : 85.16 %
+    
+    Binary Size : 20268 bytes
+    
+    Build Time : 2026-03-26 11:05
+    HEX File : 20260326_1106_X120_V100A_STD_5098_修正休眠起來按鍵沒馬上回應問題.hex
+    
+    Release Summary
+    - 修正進休眠後再啟動，按鍵失效問題
+    
+    Change Log
+    001 修正進休眠後再啟動，按鍵失效問題
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-26
+    Checksum : 5098
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20268 / 65536
+    Flash Free : 45268
+    Flash Usage : 30.93 %
+    
+    SRAM Used : 3488 / 4096
+    SRAM Free : 608
+    SRAM Usage : 85.16 %
+    
+    Binary Size : 20268 bytes
+    
+    Build Time : 2026-03-26 11:12
+    HEX File : 20260326_1112_X120_V100A_STD_5098_修正休眠起來按鍵沒馬上回應問題.hex
+    
+    Release Summary
+    - 修正進休眠後再啟動，按鍵失效問題
+    
+    Change Log
+    001 修正進休眠後再啟動，按鍵失效問題
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-26
+    Checksum : 4A46
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20288 / 65536
+    Flash Free : 45248
+    Flash Usage : 30.96 %
+    
+    SRAM Used : 3496 / 4096
+    SRAM Free : 600
+    SRAM Usage : 85.35 %
+    
+    Binary Size : 20288 bytes
+    
+    Build Time : 2026-03-26 16:25
+    HEX File : 20260326_1625_X120_V100A_STD_4A46_調整開機馬達啟動鍵判斷閥值.hex
+    
+    Release Summary
+    - 調整x120開機啟動鍵判斷閥值
+    
+    Change Log
+    001 調整x120開機啟動鍵判斷閥值
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-27
+    Checksum : 5454
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20308 / 65536
+    Flash Free : 45228
+    Flash Usage : 30.99 %
+    
+    SRAM Used : 3496 / 4096
+    SRAM Free : 600
+    SRAM Usage : 85.35 %
+    
+    Binary Size : 20308 bytes
+    
+    Build Time : 2026-03-27 10:53
+    HEX File : 20260327_1054_X120_V100A_STD_5454_調整起子啟動判斷adc飄移問題.hex
+    
+    Release Summary
+    - 修正起子啟動判斷adc飄移問題
+    
+    Change Log
+    001 修正起子啟動判斷adc飄移問題
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-27
+    Checksum : 5454
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20308 / 65536
+    Flash Free : 45228
+    Flash Usage : 30.99 %
+    
+    SRAM Used : 3496 / 4096
+    SRAM Free : 600
+    SRAM Usage : 85.35 %
+    
+    Binary Size : 20308 bytes
+    
+    Build Time : 2026-03-27 11:50
+    HEX File : 20260327_1150_X120_V100A_STD_5454_調整起子啟動判斷adc飄移問題.hex
+    
+    Release Summary
+    - 調整起子啟動判斷adc飄移問題
+    - 去除多餘的代碼
+    
+    Change Log
+    001 - 調整起子啟動判斷adc飄移問題
+    002 - 去除多餘的代碼
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-03-27
+    Checksum : 5775
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20324 / 65536
+    Flash Free : 45212
+    Flash Usage : 31.01 %
+    
+    SRAM Used : 3496 / 4096
+    SRAM Free : 600
+    SRAM Usage : 85.35 %
+    
+    Binary Size : 20324 bytes
+    
+    Build Time : 2026-03-27 16:07
+    HEX File : 20260327_1607_X120_V100A_STD_5775_調整起子啟動判斷adc飄移問題.hex
+    
+    Release Summary
+    - 修正起子啟動adc閥值
+    
+    Change Log
+    001 修正起子啟動adc閥值
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-04-02
+    Checksum : 3290
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20228 / 65536
+    Flash Free : 45308
+    Flash Usage : 30.87 %
+    
+    SRAM Used : 3496 / 4096
+    SRAM Free : 600
+    SRAM Usage : 85.35 %
+    
+    Binary Size : 20228 bytes
+    
+    Build Time : 2026-04-02 10:28
+    HEX File : 20260402_1028_X120_V100A_STD_3290_拿掉開機啟動防呆.hex
+    
+    Release Summary
+    - 拿掉開機啟動防呆
+    
+    Change Log
+    001 拿掉開機啟動防呆
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-04-07
+    Checksum : 31D4
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20232 / 65536
+    Flash Free : 45304
+    Flash Usage : 30.87 %
+    
+    SRAM Used : 3512 / 4096
+    SRAM Free : 584
+    SRAM Usage : 85.74 %
+    
+    Binary Size : 20232 bytes
+    
+    Build Time : 2026-04-07 18:13
+    HEX File : 20260407_1814_X120_V100A_STD_31D4_修正低電壓保護功能及高速檔低電壓加速問題.hex
+    
+    Release Summary
+    - 修正低電壓保護功能及高速檔低電壓加速問題
+    
+    Change Log
+    001 修正低電壓保護功能及高速檔低電壓加速問題
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-04-10
+    Checksum : 376E
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20216 / 65536
+    Flash Free : 45320
+    Flash Usage : 30.85 %
+    
+    SRAM Used : 3512 / 4096
+    SRAM Free : 584
+    SRAM Usage : 85.74 %
+    
+    Binary Size : 20216 bytes
+    
+    Build Time : 2026-04-10 17:42
+    HEX File : 20260410_1742_X120_V100A_STD_376E_拿掉多餘的log.hex
+    
+    Release Summary
+    - 拿掉多餘的log
+    
+    Change Log
+    001 拿掉多餘的log
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-04-13
+    Checksum : FC88
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20788 / 65536
+    Flash Free : 44748
+    Flash Usage : 31.72 %
+    
+    SRAM Used : 3512 / 4096
+    SRAM Free : 584
+    SRAM Usage : 85.74 %
+    
+    Binary Size : 20788 bytes
+    
+    Build Time : 2026-04-13 14:54
+    HEX File : 20260413_1454_X120_V100A_STD_FC88_做了不同電池電壓pid電壓補償.hex
+    
+    Release Summary
+    - 做了不同電池電壓的pid電壓補償
+    
+    Change Log
+    001 做了不同電池電壓的pid電壓補償
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-04-16
+    Checksum : 8E58
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20788 / 65536
+    Flash Free : 44748
+    Flash Usage : 31.72 %
+    
+    SRAM Used : 3512 / 4096
+    SRAM Free : 584
+    SRAM Usage : 85.74 %
+    
+    Binary Size : 20788 bytes
+    
+    Build Time : 2026-04-16 10:06
+    HEX File : 20260416_1007_X120_V100A_STD_8E58_低電壓追轉修正.hex
+    
+    Release Summary
+    - 低電壓的追轉修正
+    
+    Change Log
+    001 低電壓的追轉修正
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-04-17
+    Checksum : 2FF3
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20788 / 65536
+    Flash Free : 44748
+    Flash Usage : 31.72 %
+    
+    SRAM Used : 3512 / 4096
+    SRAM Free : 584
+    SRAM Usage : 85.74 %
+    
+    Binary Size : 20788 bytes
+    
+    Build Time : 2026-04-17 09:51
+    HEX File : 20260417_0951_X120_V100A_STD_2FF3_低電壓高轉速追轉修正.hex
+    
+    Release Summary
+    - 修正低電壓高轉速追轉修正
+    
+    Change Log
+    001 修正低電壓高轉速追轉修正
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-04-17
+    Checksum : 5DA8
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20788 / 65536
+    Flash Free : 44748
+    Flash Usage : 31.72 %
+    
+    SRAM Used : 3512 / 4096
+    SRAM Free : 584
+    SRAM Usage : 85.74 %
+    
+    Binary Size : 20788 bytes
+    
+    Build Time : 2026-04-17 10:22
+    HEX File : 20260417_1022_X120_V100A_STD_5DA8_低電壓高轉速追轉修正再調高閥值.hex
+    
+    Release Summary
+    - 低電壓高轉速追轉修正再調高閥值
+    
+    Change Log
+    001 低電壓高轉速追轉修正再調高閥值
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-04-17
+    Checksum : 5CB8
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20816 / 65536
+    Flash Free : 44720
+    Flash Usage : 31.76 %
+    
+    SRAM Used : 3512 / 4096
+    SRAM Free : 584
+    SRAM Usage : 85.74 %
+    
+    Binary Size : 20816 bytes
+    
+    Build Time : 2026-04-17 11:04
+    HEX File : 20260417_1105_X120_V100A_STD_5CB8_因斷電再上電開機按鍵按下adc抖動問題造成判斷加速.hex
+    
+    Release Summary
+    - 修正因斷電再上電開機按鍵按下adc抖動問題造成判斷加速
+    
+    Change Log
+     001 修正因斷電再上電開機按鍵按下adc抖動問題造成判斷加速
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-04-27
+    Checksum : 82A4
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 20916 / 65536
+    Flash Free : 44620
+    Flash Usage : 31.92 %
+    
+    SRAM Used : 3512 / 4096
+    SRAM Free : 584
+    SRAM Usage : 85.74 %
+    
+    Binary Size : 20916 bytes
+    
+    Build Time : 2026-04-27 11:43
+    HEX File : 20260427_1143_X120_V100A_STD_82A4_針對加速部分代碼優化.hex
+    
+    Release Summary
+    - 針對加速部分代碼優化
+    
+    Change Log
+    001 針對加速部分代碼優化
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-07
+    Checksum : 4171
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 17228 / 65536
+    Flash Free : 48308
+    Flash Usage : 26.29 %
+    
+    SRAM Used : 1600 / 4096
+    SRAM Free : 2496
+    SRAM Usage : 39.06 %
+    
+    Binary Size : 17228 bytes
+    
+    Build Time : 2026-05-07 08:41
+    HEX File : 20260507_0841_X120_V100A_STD_4171_針對CMK做整體馬達轉速演算程式架構修正.hex
+    
+    Release Summary
+    - 針對CMK做整體馬達轉速演算程式架構修正
+    
+    Change Log
+    001 針對CMK做整體馬達轉速演算程式架構修正
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-11
+    Checksum : 2756
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 17160 / 65536
+    Flash Free : 48376
+    Flash Usage : 26.18 %
+    
+    SRAM Used : 1600 / 4096
+    SRAM Free : 2496
+    SRAM Usage : 39.06 %
+    
+    Binary Size : 17160 bytes
+    
+    Build Time : 2026-05-11 13:34
+    HEX File : 20260511_1335_X120_V100A_STD_2756_關閉不必要log.hex
+    
+    Release Summary
+    - 關閉不必要log
+    
+    Change Log
+    001 關閉不必要log
+
+---------------------------------
+Product Model : X120
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-12
+    Checksum : 2751
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 17160 / 65536
+    Flash Free : 48376
+    Flash Usage : 26.18 %
+    
+    SRAM Used : 1600 / 4096
+    SRAM Free : 2496
+    SRAM Usage : 39.06 %
+    
+    Binary Size : 17160 bytes
+    
+    Build Time : 2026-05-12 10:32
+    HEX File : 20260512_1032_X120_V100A_STD_2751_修正修改程式日期.hex
+    
+    Release Summary
+    - 修正修改程式日期
+    
+    Change Log
+    001 修正修改程式日期
+
+---------------------------------
+Product Model : X120
+Firmware Version : V100A
+Project Spec : STD
+
+Release Date : 2026-06-24
+Checksum : DAC5
+
+MCU : (Generic) M051 Series
+
+Flash Used : 16868 / 65536
+Flash Free : 48668
+Flash Usage : 25.74 %
+
+SRAM Used : 1472 / 4096
+SRAM Free : 2624
+SRAM Usage : 35.94 %
+
+Binary Size : 16868 bytes
+
+Build Time : 2026-06-24 14:42
+HEX File : 20260624_1443_X120_V100A_STD_DAC5_修正過流機制.hex
+
+Project Folder :
+C:/Users/Jacob/Music/20-X120\20260624_1443_X120_V100A_STD_DAC5_修正過流機制
+
+Release HEX Path :
+C:/Users/Jacob/Music/20-X120\20260624_1443_X120_V100A_STD_DAC5_修正過流機制\Release\2026_06_24\20260624_1443_X120_V100A_STD_DAC5_修正過流機制.hex
+
+Release Summary
+- 修正過流機制
+
+Change Log
+001 修正過流機制

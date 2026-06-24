@@ -10,7 +10,7 @@
 
 
  
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
  
  
  
@@ -49,7 +49,7 @@
 
 
 
-#line 47 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 47 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
   
@@ -121,13 +121,13 @@ typedef struct __FILE FILE;
 
  
 
-#line 136 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 136 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 extern FILE __stdin, __stdout, __stderr;
 extern FILE *__aeabi_stdin, *__aeabi_stdout, *__aeabi_stderr;
 
-#line 166 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 166 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
     
 
     
@@ -903,7 +903,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
 
-#line 1021 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1021 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 
@@ -1131,7 +1131,7 @@ typedef enum IRQn
 
 #line 114 ".\\Include\\core_cm0.h"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
  
  
 
@@ -1150,7 +1150,7 @@ typedef enum IRQn
 
 
      
-#line 27 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 27 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
      
 
 
@@ -1163,7 +1163,7 @@ typedef enum IRQn
 
 
 
-#line 46 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 46 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -1327,7 +1327,7 @@ typedef unsigned     long long uintmax_t;
      
 
      
-#line 216 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 216 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1346,7 +1346,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 241 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 241 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1379,7 +1379,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 305 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 305 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -11578,7 +11578,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 #line 14 "Source\\PtsPta_Init.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
  
  
  
@@ -11609,7 +11609,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 
-#line 38 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 38 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
   
@@ -11617,7 +11617,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
     typedef unsigned int size_t;    
-#line 54 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 54 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -11751,7 +11751,7 @@ extern __declspec(__nothrow) size_t strxfrm(char * __restrict  , const char * __
  
 
 
-#line 193 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 193 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __attribute__((__nonnull__(1)));
 
    
@@ -11762,7 +11762,7 @@ extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __att
 
  
 
-#line 209 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 209 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11780,7 +11780,7 @@ extern __declspec(__nothrow) size_t strcspn(const char *  , const char *  ) __at
 
  
 
-#line 232 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 232 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11790,7 +11790,7 @@ extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __att
 
  
 
-#line 247 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 247 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strrchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11808,7 +11808,7 @@ extern __declspec(__nothrow) size_t strspn(const char *  , const char *  ) __att
 
  
 
-#line 270 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 270 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strstr(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11994,7 +11994,7 @@ extern __declspec(__nothrow) void _membitmovewb(void *  , const void *  , int  ,
 
 
 
-#line 502 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 502 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -12678,14 +12678,251 @@ extern Bool     	G_3STimeOut;
 
 
 #line 17 "Source\\PtsPta_Init.c"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\time.h"
+ 
+ 
+ 
+ 
 
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+#line 41 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\time.h"
+
+
+  
+
+
+
+    typedef unsigned int size_t;    
+#line 57 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\time.h"
+
+
+
+
+    
+ 
+#line 73 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\time.h"
+
+
+
+
+
+typedef unsigned int clock_t;     
+typedef unsigned int time_t;      
+
+#pragma push
+#pragma anon_unions
+
+struct tm {
+    int tm_sec;   
+ 
+    int tm_min;    
+    int tm_hour;   
+    int tm_mday;   
+    int tm_mon;    
+    int tm_year;   
+    int tm_wday;   
+    int tm_yday;   
+    int tm_isdst;  
+    union {        
+        struct {
+            int __extra_1, __extra_2;
+        };
+        struct {
+            long __extra_1_long, __extra_2_long;
+        };
+        struct {
+            char *__extra_1_cptr, *__extra_2_cptr;
+        };
+        struct {
+            void *__extra_1_vptr, *__extra_2_vptr;
+        };
+    };
+};
+
+#pragma pop
+
+   
+
+
+
+ 
+
+extern __declspec(__nothrow) clock_t clock(void);
+   
+
+
+
+
+
+ 
+extern __declspec(__nothrow) double difftime(time_t  , time_t  );
+   
+
+
+ 
+extern __declspec(__nothrow) time_t mktime(struct tm *  ) __attribute__((__nonnull__(1)));
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+extern __declspec(__nothrow) time_t time(time_t *  );
+   
+
+
+
+
+
+
+ 
+
+extern __declspec(__nothrow) char *asctime(const struct tm *  ) __attribute__((__nonnull__(1)));
+extern __declspec(__nothrow) char *_asctime_r(const struct tm *  ,
+                                char * __restrict  ) __attribute__((__nonnull__(1,2)));
+
+extern __declspec(__nothrow) char *asctime_r(const struct tm *  ,
+                               char * __restrict  ) __attribute__((__nonnull__(1,2)));
+
+   
+
+
+
+ 
+extern __declspec(__nothrow) char *ctime(const time_t *  ) __attribute__((__nonnull__(1)));
+   
+
+
+
+
+ 
+extern __declspec(__nothrow) struct tm *gmtime(const time_t *  ) __attribute__((__nonnull__(1)));
+   
+
+
+
+ 
+extern __declspec(__nothrow) struct tm *localtime(const time_t *  ) __attribute__((__nonnull__(1)));
+extern __declspec(__nothrow) struct tm *_localtime_r(const time_t * __restrict  ,
+                                       struct tm * __restrict  ) __attribute__((__nonnull__(1,2)));
+
+extern __declspec(__nothrow) struct tm *localtime_r(const time_t * __restrict  ,
+                                      struct tm * __restrict  ) __attribute__((__nonnull__(1,2)));
+
+   
+
+
+
+ 
+extern __declspec(__nothrow) size_t strftime(char * __restrict  , size_t  ,
+                       const char * __restrict  ,
+                       const struct tm * __restrict  ) __attribute__((__nonnull__(1,3,4)));
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+#line 280 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\time.h"
+
+
+
+ 
+
+#line 18 "Source\\PtsPta_Init.c"
 void Variable_Init(void)
 {
 	u32 u32temp;
 	
-	G_ID_Status = 0x01;
+	G_ID_Status = 0x01; 
 	G_PwmCMR = 100;
-
+	
 	G_ClutchBrakFlow = eClutchBrake_None;
 	G_IsFirstBtnDwn = False;
 
@@ -12694,7 +12931,7 @@ void Variable_Init(void)
 	G_Direction = 1;
 
 	G_3STimeOut = False;
-	G_BuzzerLED = eBehaving_OFF;	
+	G_BuzzerLED = eBehaving_OFF;
 	(TMR_PWROff_24S . u32_Count = 0);
 	(TMR_PWROff_3S . u32_Count = 0);
 	(TMR_Stop_10S . u32_Count = 0);
@@ -12702,7 +12939,7 @@ void Variable_Init(void)
 	(TMR_ReStart300ms . u8_OnOFF= 0);
 	(TMR_Double_Enalbe . u32_Count = 0);
 	(TMR_Double_Enalbe . u8_OnOFF= 0);
-	
+
 	G_ScrewLock = 0;
 	G_ReStar = 1;
 	G_Flg_ButtonUp = 0;
@@ -12712,322 +12949,271 @@ void Variable_Init(void)
 	G_BatteryStatus = eBatteryStatus_Normal;
 	G_Speed = eSpeed_Middle;
 	u32temp = 880+15;
-	gu32FastRpmQuarter= u32temp / 4;
+	gu32FastRpmQuarter = u32temp / 4;
 	u32temp = 570;
-	gu32SlowRpmQuarter= u32temp / 4;
+	gu32SlowRpmQuarter = u32temp / 4;
 	u32temp = 570;
-	gu32SlowRpmHalf= u32temp / 2;
-
-
+	gu32SlowRpmHalf = u32temp / 2;
 }
 void GPIO_Init(void)
 {
 
-     
-    ((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0040)))->OFFD |= ((0xFF)<<16));
+	 
+	((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0040)))->OFFD |= ((0xFF)<<16));
 
-     
-    ((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P1_MFP &= ~(  0x00000101UL	|	0x00000202UL		|	0x00000404UL		|  	0x00001010UL  	| 	0x00000808UL 	| 	0x00004040UL );
-    ((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P1_MFP |=      0x00000001UL	| 	0x00000002UL 	|	0x00000004UL	|	0x00000010UL 	|	0x00000008UL	|	0x00000040UL ;
+	 
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P1_MFP &= ~(0x00000101UL | 0x00000202UL | 0x00000404UL | 0x00001010UL | 0x00000808UL | 0x00004040UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P1_MFP |= 0x00000001UL | 0x00000002UL | 0x00000004UL | 0x00000010UL | 0x00000008UL | 0x00000040UL;
 
-
-
-
-
-
+	
 	 
 
 
 
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP &= ~(0x00000202UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP |= (0x00000002UL  );
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000002, 0x3UL);
 
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP &= ~( 0x00000202UL);
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP |= ( 0x00000002UL );
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000002, 	0x3UL);
-
-
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP &= ~( 0x00000101UL);
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP |= ( 0x00000000UL);
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000001, 	0x1UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP &= ~(0x00000101UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP |= (0x00000000UL);
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000001, 0x1UL);
 	(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((0)<<2)))) = 1;
 
-
 	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP &= ~(0x00004040UL | 0x00008080UL);
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP |= ( 0x00000000UL | 0x00000000UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP |= (0x00000000UL | 0x00000000UL);
 
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080)), 0x00000040, 	0x0UL);
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080)), 0x00000080, 	0x0UL);
-
-
-
-
-
-
-
-
-
-
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080)), 0x00000040, 0x0UL);
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080)), 0x00000080, 0x0UL);
 
 	
-#line 126 "Source\\PtsPta_Init.c"
+	
+	
+	
+	
 
+#line 111 "Source\\PtsPta_Init.c"
 
 	
 
-
-
-     
-    ((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP &= ~(0x00001010UL | 0x00002020UL);
-    ((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP |= 0x00001000UL | 0x00002000UL;
 	
-   GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000010, 	0x2UL);
-   GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000020, 	0x2UL);
+	 
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP &= ~(0x00001010UL | 0x00002020UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP |= 0x00001000UL | 0x00002000UL;
 
-
-
-
-
- 				  
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000010, 0x2UL);
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000020, 0x2UL);
+	
 	
 
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP &= ~(  0x01000101UL	|	0x02000202UL		|	0x00000404UL);
-    	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP |=      0x00000000UL| 	0x00000000UL	|	0x00000000UL;
 
+
+ 
+	
+
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP &= ~(0x01000101UL | 0x02000202UL | 0x00000404UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP |= 0x00000000UL | 0x00000000UL | 0x00000000UL;
 
 	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000001, 0x0UL);
-    	GPIO_EnableInt(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0, 0x00010001UL);   	
+	GPIO_EnableInt(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0, 0x00010001UL);
 
 	
 	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000002, 0x0UL);
-    	GPIO_EnableInt(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 1, 0x00010001UL);   	
+	GPIO_EnableInt(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 1, 0x00010001UL);
 
 	
 	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000004, 0x0UL);
-    	GPIO_EnableInt(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 2, 0x00010001UL);
- 
+	GPIO_EnableInt(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 2, 0x00010001UL);
+	
 
-		
-   	(((GPIO_DBNCECON_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0180))->DBNCECON = ((1ul << 5) | (0x00000000UL) | (0x00000008UL)));
-	((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->DBEN |= (0x00000002));	
+	(((GPIO_DBNCECON_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0180))->DBNCECON = ((1ul << 5) | (0x00000000UL) | (0x00000008UL)));
+	((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->DBEN |= (0x00000002));
 	((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->DBEN |= (0x00000002));
 	((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )))->DBEN |= (0x00000004));
 
+	NVIC_EnableIRQ(GPIO_P0P1_IRQn);
 
-    	NVIC_EnableIRQ(GPIO_P0P1_IRQn);
-
-
-
+	
+	
 
  
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-   
-
+	
+	
 	
 
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP &= ~(  0x00000202UL	|	0x00000808UL		|	0x00002020UL);
-    	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP |=      0x00000000UL| 	0x00000000UL	|	0x00000000UL;
-
-	 
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080)), 0x00000002, 	0x1UL); 
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080)), 0x00000008, 	0x1UL);
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080)), 0x00000020, 	0x1UL);  
 	
+	
+
+	
+	
+
+	
+	
+	
+
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP &= ~(0x00000202UL | 0x00000808UL | 0x00002020UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP |= 0x00000000UL | 0x00000000UL | 0x00000000UL;
+
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080)), 0x00000002, 0x1UL); 
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080)), 0x00000008, 0x1UL); 
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0080)), 0x00000020, 0x1UL); 
+
 	(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0;
 	(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0;
 	(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0;
+	
+	
 
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP &= ~(0x00000808UL | 0x00001010UL | 0x00002020UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP |= 0x00000000UL | 0x00000000UL | 0x00000000UL;
 
-
-
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP &= ~(  0x00000808UL	|	0x00001010UL		|	0x00002020UL);
-    	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP |=      0x00000000UL	| 	0x00000000UL	|	0x00000000UL;
-
-
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P4_MFP &= ~(  0x00000202UL);
-    	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P4_MFP |=      0x00000000UL;
-
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P4_MFP &= ~(0x00000202UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P4_MFP |= 0x00000000UL;
 
 	
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000008, 	0x1UL);
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000008, 0x1UL);
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-	
-	
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000010, 	0x1UL);
-	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);	
-
 
 	
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000020, 	0x1UL);
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000010, 0x1UL);
+	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);
 
+	
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000020, 0x1UL);
+	
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+
 	
-	
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0100)), 0x00000002, 	0x1UL);
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0100)), 0x00000002, 0x1UL);
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 1);
 
-
-
-#line 251 "Source\\PtsPta_Init.c"
-
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP &= ~(  0x00000808UL	|	0x00004040UL		|	0x00008080UL);
-    	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP |=      0x00000000UL	| 	0x00000000UL	|	0x00000000UL;
-
 	
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000008, 	0x1UL); 	
+
+#line 220 "Source\\PtsPta_Init.c"
+
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP &= ~(0x00000808UL | 0x00004040UL | 0x00008080UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP |= 0x00000000UL | 0x00000000UL | 0x00000000UL;
+
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000008, 0x1UL); 
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((3)<<2)))) = 0);
-#line 268 "Source\\PtsPta_Init.c"
+#line 236 "Source\\PtsPta_Init.c"
+
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000040, 0x0UL); 
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000080, 0x0UL); 
+
+
+
 	
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000040, 	0x0UL);	
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000080, 	0x0UL);	
-
-
-
-
-
-
 
 	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP &= ~(0x00000404UL);
-    	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP |= (0x00000004UL );
-		
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000004, 	0x0UL);	
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P3_MFP |= (0x00000004UL);
 
-   	GPIO_EnableInt(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 2, 0x00010001UL);
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 0x00000004, 0x0UL); 
 
-   	NVIC_EnableIRQ(EINT0_IRQn);
+	GPIO_EnableInt(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)), 2, 0x00010001UL);
+	
+	NVIC_EnableIRQ(EINT0_IRQn);
+	
 
+	 
+	
+	(((GPIO_DBNCECON_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0180))->DBNCECON = ((1ul << 5) | (0x00000000UL) | (0x00000008UL)));
 
-    	 
+	((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)))->DBEN |= (0x00000004));
 
-   	(((GPIO_DBNCECON_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0180))->DBNCECON = ((1ul << 5) | (0x00000000UL) | (0x00000008UL)));
-
- 	((((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x00C0)))->DBEN |= (0x00000004));
-
-		
-
-
+	
+	
 
 	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP &= ~(0x00004040UL);
-    	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP |= (0x00000000UL);
-		
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000040, 	0x1UL);	
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP |= (0x00000000UL);
+
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000040, 0x1UL);
 	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
 
-
-
+	
+	
 
 	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP &= ~(0x00008080UL);
-    	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP |= (0x00000000UL);
+	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P0_MFP |= (0x00000000UL);
 
+	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000080, 0x1UL);
 
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) )), 0x00000080, 	0x1UL);	
-
-
-		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((7)<<2)))) = 1); 	
-
-
-
+	
+	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((7)<<2)))) = 1);
+	
 	
 }
 
 void I2C_Init(void)
 {
 
-    CLK_EnableModuleClock(((1UL<<30) |(0x0<<25) |(0x0<<10) |8));
+	CLK_EnableModuleClock(((1UL<<30) |(0x0<<25) |(0x0<<10) |8));
 
-    CLK_SetModuleClock(((1UL<<30) |(0x0<<25) |(0x0<<10) |8), 0x03000000UL, (((1)-1) << 8));	
+	CLK_SetModuleClock(((1UL<<30) |(0x0<<25) |(0x0<<10) |8), 0x03000000UL, (((1)-1) << 8));
 
-    SYS_ResetModule(((0x4<<24) | 8 ));
+	SYS_ResetModule(((0x4<<24) | 8 ));
 }
-
 
 void ADC_Init(void)
 {
 
-    CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |( 2<<20)|(0x0<<18)|(0xFF<<10) |(16<<5)|28));
+	CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |( 2<<20)|(0x0<<18)|(0xFF<<10) |(16<<5)|28));
 
-     
+	 
+	
 
+	 
+	CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |( 2<<20)|(0x0<<18)|(0xFF<<10) |(16<<5)|28), 0x0000000CUL, (((7)-1) << 16));
 
-     
-    CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |( 2<<20)|(0x0<<18)|(0xFF<<10) |(16<<5)|28), 0x0000000CUL, (((7)-1) << 16));
-
-
-
-	ADC_Open(((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)), (0UL<<10), (3UL<<2), 0x00000001|0x00000002|0x00000004|0x00000008|0x00000010|0x00000020|0x00000040);
+	ADC_Open(((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)), (0UL<<10), (3UL<<2), 0x00000001 | 0x00000002 | 0x00000004 | 0x00000008 | 0x00000010 | 0x00000020 | 0x00000040);
 
 	 
 	((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADCR |= (1ul << 0));
-
-
 }
-
-
-
 
 void UART0_Init(void)
 {
-     
-     
-     
-
-     
-    CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(24<<20)|(0x0<<18)|(0x0F<<10) |( 8<<5)|16));
-
-     
-    CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(24<<20)|(0x0<<18)|(0x0F<<10) |( 8<<5)|16), 0x01000000UL, (((1)-1) << 8));
-
-	
-     
-    SYS_ResetModule(((0x4<<24) | 16 ));
-
-     
-    UART_Open(((UART_T *) ((( uint32_t)0x40000000) + 0x50000)), 921600);
 	 
+	 
+	 
+
+	 
+	CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(24<<20)|(0x0<<18)|(0x0F<<10) |( 8<<5)|16));
+
+	 
+	CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(24<<20)|(0x0<<18)|(0x0F<<10) |( 8<<5)|16), 0x01000000UL, (((1)-1) << 8));
+
+	 
+	SYS_ResetModule(((0x4<<24) | 16 ));
+
+	 
+	UART_Open(((UART_T *) ((( uint32_t)0x40000000) + 0x50000)), 921600);
+	
 }
 
 void PWM_Init(void)
 {
-  
-    	CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(28<<20) |(0x0<<10) |20));
-    	CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(30<<20) |(0x0<<10) |21));
-    	CLK_EnableModuleClock(((1UL<<30)|(0x3<<28)|(0x3<<25) |( 4<<20) |(0x0<<10) |22));
-    
-
-     
-    	CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(28<<20) |(0x0<<10) |20), 0x30000000UL, 0);	
-    	CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(30<<20) |(0x0<<10) |21), 0xC0000000UL, 0);
-     	CLK_SetModuleClock(((1UL<<30)|(0x3<<28)|(0x3<<25) |( 4<<20) |(0x0<<10) |22),  0x00000030UL, 0);
-
-
-
-             
-           
-           
-           
-
-
+	 
+	CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(28<<20) |(0x0<<10) |20));
+	CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(30<<20) |(0x0<<10) |21));
+	CLK_EnableModuleClock(((1UL<<30)|(0x3<<28)|(0x3<<25) |( 4<<20) |(0x0<<10) |22));
 	
 
+	 
+	CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(28<<20) |(0x0<<10) |20), 0x30000000UL, 0);
+	CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |(30<<20) |(0x0<<10) |21), 0xC0000000UL, 0);
+	CLK_SetModuleClock(((1UL<<30)|(0x3<<28)|(0x3<<25) |( 4<<20) |(0x0<<10) |22), 0x00000030UL, 0);
 
-     
-    	SYS_ResetModule(((0x4<<24) | 20 ));
-    	SYS_ResetModule(((0x4<<24) | 21 ));
+	 
+	
+	
+	
 
-	PWM_EnableOutput(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000)), 0x01 | 0x04 );
+	 
+	SYS_ResetModule(((0x4<<24) | 20 ));
+	SYS_ResetModule(((0x4<<24) | 21 ));
+
+	PWM_EnableOutput(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000)), 0x01 | 0x04);
 	PWM_EnableOutput(((PWM_T *) ((( uint32_t)0x40100000) + 0x40000)), 0x01);
 
 
@@ -13035,90 +13221,108 @@ void PWM_Init(void)
 
 
 
-		PWM_ConfigOutputChannel(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000)), 0x0, 5000, G_PwmCMR);
-		PWM_ConfigOutputChannel(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000)), 0x2, 5000, G_PwmCMR);	
-		PWM_ConfigOutputChannel(((PWM_T *) ((( uint32_t)0x40100000) + 0x40000)), 0x0, 5000, G_PwmCMR);
+	PWM_ConfigOutputChannel(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000)), 0x0, 5000, G_PwmCMR);
+	PWM_ConfigOutputChannel(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000)), 0x2, 5000, G_PwmCMR);
+	PWM_ConfigOutputChannel(((PWM_T *) ((( uint32_t)0x40100000) + 0x40000)), 0x0, 5000, G_PwmCMR);
 
-	PWM_Start(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000)),  0x04);
-	PWM_Start(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000)),  0x01);
-	PWM_Start(((PWM_T *) ((( uint32_t)0x40100000) + 0x40000)),  0x01);
+	PWM_Start(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000)), 0x04);
+	PWM_Start(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000)), 0x01);
+	PWM_Start(((PWM_T *) ((( uint32_t)0x40100000) + 0x40000)), 0x01);
 
+	
+	
+	
 
-
-
-
-	printf("PMWCMR = %d / %d\n",(((((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CNR0) *100)/100), 100);
+	printf("PMWCMR = %d / %d\n", (((((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CNR0) *100)/100), 100);
 
 	gu32MAXPWM = (((((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CNR0) *100)/100);
-	gu32MINPWM =  100;
+	gu32MINPWM = 100;
 
-	printf("gu32MAXPWM = %d\n",gu32MAXPWM);
-	printf("gu32MINPWM = %d\n",gu32MINPWM);
-	
+	printf("gu32MAXPWM = %d\n", gu32MAXPWM);
+	printf("gu32MINPWM = %d\n", gu32MINPWM);
 }
 
 void WDT_Init(void)
 {
-    SYS_UnlockReg();
+	SYS_UnlockReg();
 
-    CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |( 0<<20) |(0x0<<10) |0 ));
-    CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |( 0<<20) |(0x0<<10) |0 ), 0x00000003UL, 0);
+	CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |( 0<<20) |(0x0<<10) |0 ));
+	CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |( 0<<20) |(0x0<<10) |0 ), 0x00000003UL, 0);
+
+	 
+	WDT_Open((4UL << 8), (3UL << 0), 1, 0);
+
+	 
+	WDT_EnableInt();
+
+	 
+	NVIC_EnableIRQ(WDT_IRQn);
+
 	
-
-     
-    WDT_Open((4UL << 8), (3UL << 0), 1,0);
-
-
-     
-    WDT_EnableInt();
-
-     
-    NVIC_EnableIRQ(WDT_IRQn);
-	
-
-
 }
-
 
 
 void TIMER_Init(void)
 {
 
+	 
+	CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x7<<25) |( 8<<20) |(0x0<<10) |2));
+	CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x7<<25) |(12<<20) |(0x0<<10) |3));
+
+	 
+	CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x7<<25) |( 8<<20) |(0x0<<10) |2), 0x00000700UL, 0);
+	CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x7<<25) |(12<<20) |(0x0<<10) |3), 0x00007000UL, 0);
+
+	
+	((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000))->TCSR = (1UL << 27) | 3; 
+	((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000))->TCMPR = 111;
+	TIMER_EnableInt(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000)));
+	NVIC_EnableIRQ(TMR0_IRQn);
+
+	TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000)));
+
+	
+	((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))->TCSR = (1UL << 27) | (255<<0);
+	((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))->TCMPR = 86 * 5;
+	TIMER_EnableInt(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+	NVIC_EnableIRQ(TMR1_IRQn);
+	TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+}
+void TIMER2_Init_1ms(void);
+void TIMER2_Init_1ms(void)
+{
+    
+    
+    
+    CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x7<<25) |(16<<20) |(0x0<<10) |4));
 
     
-    CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x7<<25) |( 8<<20) |(0x0<<10) |2));    
-    CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x7<<25) |(12<<20) |(0x0<<10) |3)); 
-		
-     
-    CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x7<<25) |( 8<<20) |(0x0<<10) |2), 0x00000700UL, 0);
-    CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x7<<25) |(12<<20) |(0x0<<10) |3), 0x00007000UL, 0);
+    
+    
+    
+    CLK_SetModuleClock(((1UL<<30)|(0x1<<28)|(0x7<<25) |(16<<20) |(0x0<<10) |4),
+                       0x00070000UL,
+                       0);
 
+    
+    
+    
+    
+        ((TIMER_T *) ((( uint32_t)0x40100000) + 0x10000))->TCSR = (1UL << 27) | 3;
 
+    ((TIMER_T *) ((( uint32_t)0x40100000) + 0x10000))->TCMPR = 5555;
+    
+    
+    
+    TIMER_EnableInt(((TIMER_T *) ((( uint32_t)0x40100000) + 0x10000)));
 
+    
+    
+    
+    NVIC_EnableIRQ(TMR2_IRQn);
 
-
-#line 485 "Source\\PtsPta_Init.c"
- 
-
-	((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000))->TCSR = (1UL << 27) |3;
-
-	((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000))->TCMPR  = 111 ;  		
-	TIMER_EnableInt(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000)));
-    	NVIC_EnableIRQ(TMR0_IRQn);
-    	TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10000)));
-
-
-
-
- 
-	((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))->TCSR = (1UL << 27) | (255<<0);
-	
-	((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))->TCMPR  =  86 * 5  ;  
-	TIMER_EnableInt(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
-    	NVIC_EnableIRQ(TMR1_IRQn);
-    	TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
-
-
-
-		
+    
+    
+    
+    TIMER_Start(((TIMER_T *) ((( uint32_t)0x40100000) + 0x10000)));
 }

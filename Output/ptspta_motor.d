@@ -1,8 +1,8 @@
 .\output\ptspta_motor.o: Source\PtsPta_Motor.c
-.\output\ptspta_motor.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\ptspta_motor.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 .\output\ptspta_motor.o: .\Include\M051Series.h
 .\output\ptspta_motor.o: .\Include\core_cm0.h
-.\output\ptspta_motor.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\ptspta_motor.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\ptspta_motor.o: .\Include\core_cmInstr.h
 .\output\ptspta_motor.o: .\Include\core_cmFunc.h
 .\output\ptspta_motor.o: .\Include\system_M051Series.h
@@ -17,7 +17,7 @@
 .\output\ptspta_motor.o: .\Include\timer.h
 .\output\ptspta_motor.o: .\Include\wdt.h
 .\output\ptspta_motor.o: .\Include\uart.h
-.\output\ptspta_motor.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\output\ptspta_motor.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\ptspta_motor.o: .\Include\PtsPta_Global.h
 .\output\ptspta_motor.o: .\Include\PtsPta_TypeDef.h
 .\output\ptspta_motor.o: .\Include\PtsPta_Motor.h

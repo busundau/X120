@@ -1,5 +1,5 @@
 #line 1 "Source\\PtsPta_main.c"
- 
+  
 
 
 
@@ -9,7 +9,7 @@
 
 
  
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
  
  
  
@@ -48,7 +48,7 @@
 
 
 
-#line 47 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 47 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
   
@@ -120,13 +120,13 @@ typedef struct __FILE FILE;
 
  
 
-#line 136 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 136 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 extern FILE __stdin, __stdout, __stderr;
 extern FILE *__aeabi_stdin, *__aeabi_stdout, *__aeabi_stderr;
 
-#line 166 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 166 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
     
 
     
@@ -902,7 +902,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
 
-#line 1021 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1021 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 
@@ -1130,7 +1130,7 @@ typedef enum IRQn
 
 #line 114 ".\\Include\\core_cm0.h"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
  
  
 
@@ -1149,7 +1149,7 @@ typedef enum IRQn
 
 
      
-#line 27 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 27 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
      
 
 
@@ -1162,7 +1162,7 @@ typedef enum IRQn
 
 
 
-#line 46 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 46 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -1326,7 +1326,7 @@ typedef unsigned     long long uintmax_t;
      
 
      
-#line 216 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 216 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1345,7 +1345,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 241 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 241 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1378,7 +1378,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 305 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 305 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -11577,7 +11577,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 #line 13 "Source\\PtsPta_main.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
  
  
  
@@ -11608,7 +11608,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 
-#line 38 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 38 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
   
@@ -11616,7 +11616,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
     typedef unsigned int size_t;    
-#line 54 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 54 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -11750,7 +11750,7 @@ extern __declspec(__nothrow) size_t strxfrm(char * __restrict  , const char * __
  
 
 
-#line 193 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 193 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __attribute__((__nonnull__(1)));
 
    
@@ -11761,7 +11761,7 @@ extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __att
 
  
 
-#line 209 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 209 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11779,7 +11779,7 @@ extern __declspec(__nothrow) size_t strcspn(const char *  , const char *  ) __at
 
  
 
-#line 232 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 232 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11789,7 +11789,7 @@ extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __att
 
  
 
-#line 247 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 247 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strrchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11807,7 +11807,7 @@ extern __declspec(__nothrow) size_t strspn(const char *  , const char *  ) __att
 
  
 
-#line 270 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 270 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strstr(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11993,7 +11993,7 @@ extern __declspec(__nothrow) void _membitmovewb(void *  , const void *  , int  ,
 
 
 
-#line 502 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 502 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -12883,7 +12883,31 @@ void detect_enter_boot_speed(uint16_t rpm, uint16_t current);
 extern unsigned char 	G_BatteryStatus;
 extern uint8_t			gu8StartSpeed;
 #line 24 "Source\\PtsPta_main.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+#line 1 ".\\Include\\MotorLog.h"
+
+
+
+#line 5 ".\\Include\\MotorLog.h"
+
+
+
+
+
+ 
+
+
+#line 23 ".\\Include\\MotorLog.h"
+
+
+
+
+ 
+#line 34 ".\\Include\\MotorLog.h"
+
+
+
+#line 25 "Source\\PtsPta_main.c"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
 
 
@@ -12931,9 +12955,9 @@ extern uint8_t			gu8StartSpeed;
 
 
 
-#line 61 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+#line 61 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
-#line 75 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+#line 75 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
 
 
@@ -12963,7 +12987,7 @@ extern uint8_t			gu8StartSpeed;
 
 
  
-#line 112 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+#line 112 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
 
 
@@ -13075,7 +13099,7 @@ __inline __declspec(__nothrow) __attribute__((__pcs__("aapcs"))) int __ARM_signb
 
 
 
-#line 230 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+#line 230 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
 
 
@@ -13086,12 +13110,12 @@ __inline __declspec(__nothrow) __attribute__((__pcs__("aapcs"))) int __ARM_signb
    
   typedef float float_t;
   typedef double double_t;
-#line 251 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+#line 251 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
 
 
 extern const int math_errhandling;
-#line 261 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+#line 261 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
 extern __declspec(__nothrow) double acos(double  );
     
@@ -13302,7 +13326,7 @@ extern __declspec(__nothrow) double expm1(double  );
 
 
 
-#line 479 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+#line 479 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
 
 extern __declspec(__nothrow) double hypot(double  , double  );
@@ -13608,17 +13632,15 @@ __declspec(__nothrow) long double rintl(long double );
 
 
 
-#line 875 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+#line 875 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
 
 
 
 
-#line 896 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+#line 896 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
-#line 1087 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
-
-
+#line 1087 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
 
 
@@ -13628,88 +13650,94 @@ __declspec(__nothrow) long double rintl(long double );
 
 
 
-#line 1317 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
+
+
+#line 1317 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\math.h"
 
 
 
 
 
  
-#line 25 "Source\\PtsPta_main.c"
 #line 26 "Source\\PtsPta_main.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdbool.h"
- 
-
-
-
-
-
-
- 
-
-
-
-
-
-#line 25 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdbool.h"
-
-
-
 #line 27 "Source\\PtsPta_main.c"
-#line 33 "Source\\PtsPta_main.c"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdbool.h"
+ 
+
+
+
+
+
+
+ 
+
+
+
+
+
+#line 25 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdbool.h"
+
+
+
+#line 28 "Source\\PtsPta_main.c"
+#line 1 ".\\version.h"
+
+
+
+
+
+
+
+
+
+
+
+#line 29 "Source\\PtsPta_main.c"
+#line 35 "Source\\PtsPta_main.c"
 extern void default_init(void);
 extern void motor_algorithm(void);
 extern void parm_init(void);
 extern void uvw_check_function(void);
-extern void Exponential_PWM_Ramp_CCW(void);
-extern void Exponential_PWM_Ramp_CW(void);
+
 extern int32_t SpdPIDCalc_HI(float NextPoint);
 extern int32_t SpdPIDCalc_LO(float NextPoint);
-extern void PID_ParamInit_HI_CCW(void);
-extern void PID_ParamInit_HI_CW(void);
-extern void PID_ParamInit_LO_CCW(void);
-extern void PID_ParamInit_LO_CW(void);
+
 extern void detect_enter_dis_speed(uint16_t rpm, uint16_t current);
 extern void detect_enter_boot_speed(uint16_t rpm, uint16_t current);
-uint8_t g_u8RecData[1024] = {0};
-volatile uint32_t t = 0;
-extern volatile uint32_t t2;
 
-volatile uint8_t g_FoolProof = 0; 
  
  
  
 
 void SYS_Init(void)
 {
-     
-     
-     
-     
-    CLK_EnableXtalRC((1ul << 2));
+	 
+	 
+	 
+	 
+	CLK_EnableXtalRC((1ul << 2));
 
-     
-    CLK_WaitClockReady((1ul << 4));
+	 
+	CLK_WaitClockReady((1ul << 4));
 
-     
-    CLK_SetHCLK(0x07UL, ((1)-1));
+	 
+	CLK_SetHCLK(0x07UL, ((1)-1));
 
-     
-  
+	 
+	
 
-     
- 
+	 
+	
 
-     
-    CLK_SetCoreClock(50000000);
+	 
+	CLK_SetCoreClock(50000000);
 
-  
-    CLK_WaitClockReady((1ul << 2) |  (1ul << 4));
+	 
+	CLK_WaitClockReady((1ul << 2) | (1ul << 4));
 
-
-     
-     
-     
+	 
+	 
+	 
 }
 
  
@@ -13760,123 +13788,106 @@ void SYS_Init(void)
 
 
 
-extern int count_3;
-extern int count_4;
-volatile uint32_t g_u32comRbytes = 0;
-volatile uint32_t g_u32comRhead = 0;
-volatile uint32_t g_u32comRtail = 0;
-volatile int32_t g_bWait = 1;
-void InitSystem(void)
-{
-	
 
-	
-	if (StartButton == 1)
-	{
-		g_FoolProof = 1; 
-	}
-}
-uint8_t copy_StartButton = 1;
+
+
+
+
 extern unsigned char T_1ms, T_1ms222;
-extern uint8_t getextra20data_flag;
-extern void OverCurrent_Handler(void);
 extern unsigned char S_10ms;
 
+extern uint8_t stall_flag;
+extern volatile uint8_t g_clutch_done_event;
+extern volatile uint8_t stall_LED_flag;
+extern uint8_t enter_TMR1_IRQHandler_flag;
 
 
 
-
- 
-void Switch_P13_To_ADC(void);
-void Switch_P13_To_GPIO(void);
-void Switch_P13_To_ADC(void)
+typedef enum
 {
+	BTN_WAIT_RELEASE, 
+	BTN_IDLE,		  
+	BTN_PRESSED		  
+} btn_state_t;
+btn_state_t btn_state = BTN_WAIT_RELEASE;
+uint8_t start_flag = 0;
 
-	 
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P1_MFP &= ~(0x00000101UL | 0x00000202UL | 0x00000404UL |
-					 0x00000808UL | 0x00001010UL | 0x00004040UL);
-
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P1_MFP |= (0x00000001UL | 0x00000002UL | 0x00000004UL |
-					0x00000008UL | 0x00000010UL | 0x00000040UL);
-
-	 
-	CLK_EnableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |( 2<<20)|(0x0<<18)|(0xFF<<10) |(16<<5)|28));
-	ADC_Open(((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)), (0UL<<10), (0UL<<2),
-			 0x00000001 | 0x00000002 | 0x00000004 | 0x00000008 | 0x00000010 | 0x00000040);
-	((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADCR |= (1ul << 0));
-
-	
-}
-
-void Switch_P13_To_GPIO(void)
+void button_process(uint16_t adc_value)
 {
-	 
-	((((ADC_T *) ((( uint32_t)0x40000000) + 0xE0000)))->ADCR &= ~(1ul << 0));
-	CLK_DisableModuleClock(((1UL<<30)|(0x1<<28)|(0x3<<25) |( 2<<20)|(0x0<<18)|(0xFF<<10) |(16<<5)|28));
+	uint8_t is_pressed = (adc_value > 300);
 
-	 
-	((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P1_MFP &= ~(0x00000101UL | 0x00000202UL | 0x00000404UL |
-					 0x00000808UL | 0x00001010UL | 0x00004040UL);
+	switch (btn_state)
+	{
+	case BTN_WAIT_RELEASE:
+		
+		if (!is_pressed)
+		{
+			btn_state = BTN_IDLE;
+		}
+		break;
 
-	 
-	GPIO_SetMode(((GPIO_T *) (((( uint32_t)0x50000000) + 0x4000) + 0x0040)), 0x00000001 | 0x00000002 | 0x00000004 | 0x00000008 | 0x00000010 | 0x00000040, 0x1UL);
+	case BTN_IDLE:
+		if (is_pressed)
+		{
+			btn_state = BTN_PRESSED;
+			start_flag = 1; 
+		}
+		break;
 
-	 
-	(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(1))) + ((6)<<2)))) = 0; 
-	CLK_SysTickDelay(100000);
-
-	
+	case BTN_PRESSED:
+		if (!is_pressed)
+		{
+			btn_state = BTN_IDLE;
+		}
+		break;
+	}
 }
-extern unsigned int Temp_var[3][50];
-extern unsigned int HI_CW_var[3][50];
-extern unsigned int HI_CCW_var[3][50];
-extern unsigned int LO_CW_var[3][50];
-extern unsigned int LO_CCW_var[3][50];
+uint8_t adc_warmup_done = 0;
+uint8_t adc_warmup_cnt = 0;
+extern void TIMER2_Init_1ms(void);
+extern uint32_t tim2_g_u32Tick;
 int main(void)
 {
 
 	int i;
 	int set_flag = 0;
-
+	static unsigned char S_DownKey, S_UPKey;
 	uint8_t u8InChar = 0xff;
 
 	unsigned int L_Ver;
+	int ver;
+	int stable_count = 0;
+	unsigned int  prev = 0, curr;
+	 
+	SYS_UnlockReg();
 
-    	 
-    	SYS_UnlockReg();
+	 
+	SYS_Init();
 
-    	 
-    	SYS_Init();
-
-    	 
-    	SYS_LockReg();
-
+	 
+	SYS_LockReg();
 
 	Variable_Init();
 
-    	GPIO_Init();	
+	GPIO_Init();
 
 	 
 	UART0_Init();
-	PID_ParamInit_LO_CW();
-	PID_ParamInit_LO_CCW();
-	PID_ParamInit_HI_CW();
-	PID_ParamInit_HI_CCW();
 	PWM_Init();
 	I2C_Init();
 	ADC_Init();
-	
-	L_Ver = 101;
 
- printf("\n\nCPU  %d Hz\n", SystemCoreClock);
-    	printf("*****************\n");
-		
+	L_Ver = 100;
 
+	printf("\n\nCPU  %d Hz\n", SystemCoreClock);
+	printf("*****************\n");
 
 
 
 
-	printf("** PTA-X120 ");	
+
+
+	printf("** PTA-X120 ");
 
 
 
@@ -13887,18 +13898,16 @@ int main(void)
 
 
 
-#line 272 "Source\\PtsPta_main.c"
-	printf("VWU\n");			
+#line 248 "Source\\PtsPta_main.c"
+	printf("VWU\n");
 
 
 
 
 
+	printf("** ID:No, ");
 
 
-
-
-	printf("** ID:Yes,");
 
 
 
@@ -13907,26 +13916,117 @@ int main(void)
 
 
 
-
-
-
-
-	if(L_Ver%100 <10 )
-		printf("** F/W = V%d.0%dA \n", L_Ver/100,L_Ver%100); 
-	else	
-		printf("** F/W = V%d.%dA \n", L_Ver/100,L_Ver%100);  
-
-	printf("** Max Duty = %d%% \n", ((((((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CNR0) *100)/100) *100)/(((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CNR0));
 	
-	printf("** SVN = %s   \n", "20250516");	
-    	printf("*****************\n");		
+	
+	
+	
+	ver = atoi("100A"); 
+
+	printf("** F/W = V%d.%02dA\n", ver / 100, ver % 100);
+	printf("** Max Duty = %d%% \n", ((((((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CNR0) *100)/100) * 100) / (((PWM_T *) ((( uint32_t)0x40000000) + 0x40000))->CNR0));
+
+	printf("** SVN = %s   \n", "20260512");
+	printf("*****************\n");
+
+	printf("1/4 = %d, %d\n", gu32FastRpmQuarter, gu32SlowRpmQuarter);
 
 
-	printf("1/4 = %d, %d\n", gu32FastRpmQuarter , gu32SlowRpmQuarter);
 
 
 
-	GetADCValue();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ CLK_SysTickLongDelay((10*1000));   
+
+for(i = 0; i < 20; i++)
+{
+    GetADCValue();
+}
+
+
+while(stable_count < 5)
+{
+	 GetADCValue();
+    curr = G_StartInAdc;
+
+    if(abs(curr - prev) < 5)
+        stable_count++;
+    else
+        stable_count = 0;
+
+    prev = curr;
+	}
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+	
+
+	
+
+
+
+
+
+
 
 
 
@@ -13957,124 +14057,141 @@ int main(void)
 
  
 
+	printf("Hall Sensor= %d \n", ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))));
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 	
-
-	printf("Hall Sensor= %d \n",((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((2)<<2))))) ?(0):( 1 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((1)<<2))))) ?(0):( 2 )) + (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((0)<<2))))) ?(0):( 4 ))));
-			
-             
+	 
 	NVIC_EnableIRQ((IRQn_Type)(PWMA_IRQn));
 	NVIC_EnableIRQ((IRQn_Type)(PWMB_IRQn));
 
-
-	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0);
-	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0);
-	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0);
+	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000404UL))|0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((2)<<2)))) = 0));
+	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((3)<<2)))) = 0);
+	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00001010UL)) | 0x00000000UL),((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((4)<<2)))) = 0));
+	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((5)<<2)))) = 0);
+	((((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP = (((GCR_T *) ((( uint32_t)0x50000000) + 0x00000))->P2_MFP & (~0x00000101UL)) | 0x00000000UL),( (*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((0)<<2)))) = 0));
+	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(2))) + ((1)<<2)))) = 0);
 
 	TIMER_Init();
-
-	
+	((void)0);
+  TIMER2_Init_1ms();
 	CheckDirection();
+
+
+
+	NVIC_SetPriority(WDT_IRQn, 0);
+
+	NVIC_SetPriority(EINT0_IRQn, 1);
 	
-
-
-
-	NVIC_SetPriority(WDT_IRQn, 		0);
-
-	NVIC_SetPriority(EINT0_IRQn, 		1);	
-
 
 	NVIC_SetPriority(GPIO_P0P1_IRQn, 1);
 
-
-  	NVIC_SetPriority(TMR0_IRQn, 		0);
-
-  	NVIC_SetPriority(TMR1_IRQn, 		3);	
-
-
-
-
-#line 423 "Source\\PtsPta_main.c"
 	
+	NVIC_SetPriority(TMR0_IRQn, 0);
 
+	NVIC_SetPriority(TMR1_IRQn, 3);
 
-	printf("Battery =%d\n",G_Voltage_Battery);
+#line 445 "Source\\PtsPta_main.c"
+
+	printf("Battery =%d\n", G_Voltage_Battery);
 
 	WDT_Init();
 
-	
-	
-	
-	copy_StartButton = 1;
-	g_FoolProof = 1; 
-	
 
-	for (;;)
-	{
-		
-		if (g_FoolProof)
-		{
-			if (copy_StartButton == 0)
-			{
-				
-				g_FoolProof = 0;
-			}
-			
-		}
-		
-		if (g_FoolProof == 1)
-			continue;
 
-		
+		 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 
  
 
-		if (StartButton == 1)
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+	for (;;)
+	{
+
+		if (stall_LED_flag == 1)
 		{
+
 			
-			
-			
+			G_BuzzerLED = eBehaving_CurrentOver;
+			G_MotorStatus = eMotorStatus_OverCurrent;
+			Buzzer_LED_Behaving(&G_BuzzerLED);
+			(TMR_Stop_10S . u32_Count = 0);
+			(TMR_Stop_10S . u8_OnOFF= 0);
+			(TMR_Stop_10S . u8_OnOFF= 1);
+			stall_LED_flag = 0;
+		}
+
+		
+		if (enter_TMR1_IRQHandler_flag == 1)
+		{
+			enter_TMR1_IRQHandler();
+			enter_TMR1_IRQHandler_flag = 0;
+		}
+
+		if (StartButton == 1 && stall_flag == 0)
+		{
+
 			if (gu8StartSpeed == 1)
 			{
 				motor_algorithm_HI();
@@ -14084,39 +14201,100 @@ int main(void)
 				motor_algorithm_LO();
 			}
 			
-		}
-		else
-		{
-			
+		
 
-			default_init();
-		}
-
-#line 524 "Source\\PtsPta_main.c"
 
 
 
 
 
  
-#line 581 "Source\\PtsPta_main.c"
+		
+		}
+		else
+		{
+			default_init();
+		
+		}
 
-     	}
+		if (g_clutch_done_event == 1)
+		{
+
+			
+
+			if ((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((2)<<2)))) == 1 && G_ClutchBrakFlow == eClutchBrake_None)
+			{
+				
+
+				
+				
+				S_DownKey = G_Flg_ButtonDown;
+				S_UPKey = G_Flg_ButtonUp;
+
+				G_ClutchBrakFlow = eClutchBrake_Hi;
+			}
+
+			if ((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((2)<<2)))) == 0 && G_ClutchBrakFlow == eClutchBrake_Hi)
+			{
+				((void)0);
+				G_ClutchBrakFlow = eClutchBrake_Low;
+				 printf("  L\n");
+				
+
+				Motor(0, G_Direction);
+				(TMR_ReStart300ms . u8_OnOFF= 1);
+				G_ReStar = 0;
+
+				
+
+				
+
+				G_BrakeCurrent = G_Current;
+
+				G_Count++;
+
+				if (G_BuzzerLED != eBehaving_LowBattery)
+					G_BuzzerLED = eBehaving_OFF;
+
+				G_ClutchBrakFlow = eClutchBrake_Scuess;
+
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 1);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);
+
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+
+
+				TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+				CLK_SysTickLongDelay((270*1000));
+				TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+				
+
+				
+
+				
+				
+
+				if (G_Status_Item == eSlowMode && G_Voltage_Battery > 1000)
+					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(4))) + ((1)<<2)))) = 0);
+
+				(TMR_MotorStall . u8_OnOFF= 0);
+				(TMR_MotorStall . u32_Count = 0);
+
+				G_ScrewRPM = 0;
+				G_MotorRPM = 0;
+				G_ClutchBrakFlow = eClutchBrake_Scuess;
+
+				G_Flg_ButtonDown = S_DownKey;
+				G_Flg_ButtonUp = S_UPKey;
+
+				
+				
+
+				
+			}
+		}
+	}
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
  

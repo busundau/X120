@@ -10,7 +10,7 @@
 
 
  
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
  
  
  
@@ -49,7 +49,7 @@
 
 
 
-#line 47 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 47 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
   
@@ -121,13 +121,13 @@ typedef struct __FILE FILE;
 
  
 
-#line 136 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 136 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 extern FILE __stdin, __stdout, __stderr;
 extern FILE *__aeabi_stdin, *__aeabi_stdout, *__aeabi_stderr;
 
-#line 166 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 166 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
     
 
     
@@ -903,7 +903,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
 
-#line 1021 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1021 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 
@@ -1131,7 +1131,7 @@ typedef enum IRQn
 
 #line 114 ".\\Include\\core_cm0.h"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
  
  
 
@@ -1150,7 +1150,7 @@ typedef enum IRQn
 
 
      
-#line 27 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 27 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
      
 
 
@@ -1163,7 +1163,7 @@ typedef enum IRQn
 
 
 
-#line 46 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 46 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -1327,7 +1327,7 @@ typedef unsigned     long long uintmax_t;
      
 
      
-#line 216 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 216 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1346,7 +1346,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 241 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 241 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1379,7 +1379,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 305 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 305 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -11578,7 +11578,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 #line 14 "Source\\PtsPta_InputOutput.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
  
  
  
@@ -11609,7 +11609,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 
-#line 38 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 38 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
   
@@ -11617,7 +11617,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
     typedef unsigned int size_t;    
-#line 54 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 54 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -11751,7 +11751,7 @@ extern __declspec(__nothrow) size_t strxfrm(char * __restrict  , const char * __
  
 
 
-#line 193 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 193 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __attribute__((__nonnull__(1)));
 
    
@@ -11762,7 +11762,7 @@ extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __att
 
  
 
-#line 209 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 209 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11780,7 +11780,7 @@ extern __declspec(__nothrow) size_t strcspn(const char *  , const char *  ) __at
 
  
 
-#line 232 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 232 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11790,7 +11790,7 @@ extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __att
 
  
 
-#line 247 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 247 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strrchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11808,7 +11808,7 @@ extern __declspec(__nothrow) size_t strspn(const char *  , const char *  ) __att
 
  
 
-#line 270 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 270 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strstr(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11994,7 +11994,7 @@ extern __declspec(__nothrow) void _membitmovewb(void *  , const void *  , int  ,
 
 
 
-#line 502 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 502 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -12715,311 +12715,298 @@ void WDT_Init(void);
 
 #line 19 "Source\\PtsPta_InputOutput.c"
 
+#line 68 "Source\\PtsPta_InputOutput.c"
 
-#line 69 "Source\\PtsPta_InputOutput.c"
 
-
-static u8 		mu8BuzCycle;
-void Buzzer_LED_Behaving( unsigned char  * Mode )
+static u8 mu8BuzCycle;
+void Buzzer_LED_Behaving(unsigned char *Mode)
 {
 	static unsigned int S_Count = 0;
-	static unsigned char S_BeforeMode=0;
-	static unsigned char S_KeepFlg=0;
+	static unsigned char S_BeforeMode = 0;
+	static unsigned char S_KeepFlg = 0;
 
+	if (S_BeforeMode != G_BuzzerLED)
+		S_Count = 0;
 
-	if(S_BeforeMode != G_BuzzerLED)
-		S_Count= 0;
-
-	switch( *Mode)
+	switch (*Mode)
 	{
 
-		case eBehaving_Idle_0s5:
-					S_Count++;
-				
-					if(S_Count < 100) 
-					{
+	case eBehaving_Idle_0s5:
+		S_Count++;
+		
+		if (S_Count < 100) 
+		{
+		}
+		else
+		{
+			S_Count = 0;
+			*Mode = eBehaving_LowBattery;
+		}
+
+		break;
+
+	case eBehaving_Idle_1S:
+		S_Count++;
+		
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		if (S_Count > 200)
+		{
+			(TMR_PWROff_3S . u8_OnOFF= 1);
+			(TMR_PWROff_24S . u8_OnOFF= 1);
+			if (G_Voltage_Battery > 1800)
+			{
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+				*Mode = eBehaving_BeOnce;
+				S_Count = 0;
+			}
+			else if (1730 <= G_Voltage_Battery && G_Voltage_Battery < 1800)
+			{
+
+				*Mode = eBehaving_LowBattery;
+			}
+			else
+			{
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+				*Mode = eBehaving_BeOnce_OutofBattery;
+				S_Count = 0;
+			}
+		}
+
+		break;
+
+	case eBehaving_BeOnce_OutofBattery:
+		S_Count++;
+		
+		if (S_Count < 40)
+		{
+		}
+		else if (40 <= S_Count && S_Count <= 80)
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+		else if (S_Count > 80)
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+
+		break;
+	case eBehaving_BeOnce:
+		S_Count++;
+		
+		if (S_Count > 40)
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+
+			*Mode = eBehaving_OFF;
+		}
+
+		break;
+
+	case eBehaving_ConnectButIDNotPass:
+		
+
+		S_Count++;
+
+		
+		
+
+		
 
 
 
-					}
-					else
-					{
-						S_Count = 0;
-						* Mode  = eBehaving_LowBattery;
-					}
 
 
-			break;
-	
-		case eBehaving_Idle_1S:
-					S_Count++;
-				
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-					if(S_Count > 200)
-					{
-						(TMR_PWROff_3S . u8_OnOFF= 1);
-						(TMR_PWROff_24S . u8_OnOFF= 1);
-						if( G_Voltage_Battery > 1800)
-						{
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);								
-							* Mode  = eBehaving_BeOnce;
-							S_Count = 0;
-						}	
-						else if(1730 <= G_Voltage_Battery && G_Voltage_Battery < 1800)
-						{
-							
-							* Mode  = eBehaving_LowBattery;
-						}
-						else
-						{
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);						
-							* Mode  = eBehaving_BeOnce_OutofBattery;
-							S_Count = 0;
 
-						}	
-					}	
-					
+
+
+
+
+
+
+
+ 
+
+		if (S_Count < (260 / 5))
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+		else if (S_Count >= (260 / 5) && S_Count < (620 / 5))
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+		else if (S_Count >= (620 / 5) && S_Count < (880 / 5))
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+		else if (S_Count >= (880 / 5) && S_Count < (1230 / 5))
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+
+		if (S_Count >= (1230 / 5))
+			S_Count = 1;
+
+		if (S_Count == (1000 / 5))
+		{
+			mu8BuzCycle++;
+			printf("		mu8BuzCycle = %d\n", mu8BuzCycle);
+
+			if (mu8BuzCycle >= 60)
+			{
+				printf("                                ** 60s  ID Error Power off **\n");
+				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((7)<<2)))) = 0);
+			}
+		}
+
+		break;
+	case eBehaving_MotorStall:
+	case eBehaving_CurrentOver:
+
+		
+
+
+
+
+ 
+
+		S_Count++;
+		if (S_Count < 16)
+		{
 			
-			break;
-
-		case eBehaving_BeOnce_OutofBattery:
-					S_Count++;
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+		else if (S_Count >= 16 && S_Count < 32)
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+		else if (S_Count >= 32 && S_Count < 48)
+		{
 			
-				if( S_Count < 40)
-				{
-				
-				}
-				else if( 40 <= S_Count  && S_Count <= 80)
-				{
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-				}
-				else if(S_Count > 80)
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+		else if (S_Count >= 48 && S_Count < 64)
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+		else if (S_Count >= 64 && S_Count < 80)
+		{
+			
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+
+		if (S_Count >= 80)
+			*Mode = eBehaving_OFF;
+
+		break;
+
+	case eBehaving_PCBTemp_70_80:
+	case eBehaving_MotorTemp_90_100:
+
+		S_Count++;
+
+		if (S_Count < 100)
+		{
+
+
+
+
+			if (StartButton == 1 || S_KeepFlg == 1)
+
+			{
+				S_KeepFlg = 1;
+				if (((TMR_PWROff_24S . u32_Count) * 20) < 5000000)
 				{
 					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);	
-					
+					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);
 				}
+			}
+		}
+		else if (S_Count >= 100 && S_Count < 200)
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);
+		}
 
+		if (S_Count > 200)
+			S_Count = 0;
 
-			break;
-		case eBehaving_BeOnce:
-				S_Count++;
-			
-				if(S_Count > 40)
-				{
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-					
-					* Mode  = eBehaving_OFF;
-				}
-					
+		break;
 
-			
-			break;
-			
-		case eBehaving_ConnectButIDNotPass:
+		
+		
+		
+		
+		
+		
 		
 
-			
-				S_Count++;
-				
-				
-				
-					
-			
+		
 
+#line 379 "Source\\PtsPta_InputOutput.c"
+	case eBehaving_BatteryNTCErr:
+	case eBehaving_TempOverHeat:
 
-
-
-
-
-
-
+		
 
 
 
 
 
  
-				
 
-				
-
-				if(S_Count < (260/5))
-				{
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);							
-				}
-				else if(S_Count >= (260/5) && S_Count < (620/5))
-				{
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-				}
-				else if(S_Count >= (620/5) && S_Count < (880/5))
-				{
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);	((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-				}
-				else if(S_Count >= (880/5) && S_Count < (1230/5))
-				{
-					((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-				}
-				
-				if(S_Count >= (1230/5))	S_Count = 1;
-
-				if(S_Count == (1000/5))
-				{
-					mu8BuzCycle++;		printf("		mu8BuzCycle = %d\n",mu8BuzCycle);	
-
-					if(mu8BuzCycle >= 60)	
-					{
-						printf("                                ** 60s  ID Error Power off **\n");
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((7)<<2)))) = 0);
-					}
-				}
-
-				
+		S_Count++;
+		if (S_Count < (50 / 5))
+		{
 			
-			break;	
-		case eBehaving_MotorStall:
-		case eBehaving_CurrentOver:	
-
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+		else if (S_Count >= (50 / 5) && S_Count < (100 / 5))
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+		else if (S_Count >= (100 / 5) && S_Count < (150 / 5))
+		{
 			
-
-
-
-
-                                                                                          
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+		else if (S_Count >= (150 / 5) && S_Count < (200 / 5))
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+		else if (S_Count >= (200 / 5) && S_Count < (250 / 5))
+		{
 			
-						S_Count++;
-						if(S_Count < 16)
-						{
-						
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-						}
-						else if(S_Count >= 16 && S_Count < 32)
-						{
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-						}
-						else if(S_Count >= 32 && S_Count < 48)
-						{
-						
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-						}
-						else if(S_Count >= 48 && S_Count < 64)
-						{
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-						}
-						else if(S_Count >= 64 && S_Count < 80)
-						{
-						
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-						}
-						
-						if(S_Count >= 80)
-							* Mode  = eBehaving_OFF;
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+		else if (S_Count >= (250 / 5) && S_Count < (400 / 5))
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
 
-			
-			break;
+		if (S_Count >= (400 / 5))
+			S_Count = 0;
 
-		case eBehaving_PCBTemp_70_80:
-		case eBehaving_MotorTemp_90_100:		
-
-				S_Count++;
-
-				
-				if(S_Count < 100 )
-				{
-						
-
-
-
-						if(StartButton == 1 || S_KeepFlg == 1)			
-
-						{
-							S_KeepFlg = 1;
-							if(((TMR_PWROff_24S . u32_Count)*20) <5000000)
-							{
-								((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
-								((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);
-							}	
-						}
-				}
-				else if(S_Count >= 100 && S_Count < 200)
-				{
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);							
-					
-				}
 		
-				if(S_Count > 200)
-					S_Count = 0;				
-			
-			break;
-	
-	
-	
-	
-	
-	
-	
-	
 
-	
+		break;
 
-#line 391 "Source\\PtsPta_InputOutput.c"
-		case eBehaving_BatteryNTCErr:
-		case eBehaving_TempOverHeat:
+	case eBehaving_LowBattery:
 		
-				
-
-
-
-
-
-                                                                                          
-			
-						S_Count++;
-						if(S_Count < (50/5))
-						{
-							
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-						}
-						else if(S_Count >= (50/5) && S_Count < (100/5))
-						{
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-						}
-						else if(S_Count >= (100/5)&& S_Count < (150/5))
-						{
-							
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-						}
-						else if(S_Count >= (150/5) && S_Count < (200/5))
-						{
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-						}
-						else if(S_Count >= (200/5) && S_Count < (250/5))
-						{
-							
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-						}
-						else if(S_Count >= (250/5) && S_Count <(400/5))
-						{
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-									((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-						}
-						
-						if(S_Count >= (400/5)) S_Count = 0;
-							
-						
-						
-
-						
-				break;
-		
-		case eBehaving_LowBattery:
-				
 
 
 
@@ -13029,116 +13016,107 @@ void Buzzer_LED_Behaving( unsigned char  * Mode )
 
 		
 
-						S_Count++;
-						if(S_Count < 54 )
-						{	
+		S_Count++;
+		if (S_Count < 54)
+		{
 
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-						}						
-						else	 
-						{
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
-							((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);					
-						}
-						
-						if(S_Count > 103)
-							S_Count = 0;
-				break;	
-				
-		case eBehaving_OutOfBattery:
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+		else 
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
 
+		if (S_Count > 103)
+			S_Count = 0;
+		break;
 
-				
+	case eBehaving_OutOfBattery:
 
 
-
-
-
- 			
-						S_Count++;
-
-					if(S_Count < 20)
-					{
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-					}
-					else if(S_Count >20 &&  S_Count < 102)
-					{
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-					}
-					else if(S_Count >102 &&  S_Count < 122)
-					{
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-					}
-					else if(S_Count >122 &&  S_Count < 204)
-					{
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-					}
-					else if(S_Count >204 &&  S_Count < 328)
-					{
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-					}
-					else if(S_Count >328 &&  S_Count < 410)
-					{
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
-						((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-					}
-					
-					if(S_Count > 410)
-						S_Count = 0;
-
-			break;
-			
-		case eBehaving_OFF:
 		
-		default:
-		
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);	
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);
-				
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);	
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);	
-				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);	
-				S_Count = 0;
-				break;
-			
+
+
+
+
+
+ 
+		S_Count++;
+
+		if (S_Count < 20) 
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+		else if (S_Count > 20 && S_Count < 102) 
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+		else if (S_Count > 102 && S_Count < 122) 
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+		else if (S_Count > 122 && S_Count < 204) 
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+		else if (S_Count > 204 && S_Count < 328) 
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
+		}
+		else if (S_Count > 328 && S_Count < 410) 
+		{
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 0);
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		}
+
+		if (S_Count > 410)
+			S_Count = 0;
+
+		break;
+
+	case eBehaving_OFF:
 	
+	default:
+		
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);
+		
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((5)<<2)))) = 1);
+		S_Count = 0;
+		break;
 	}
 
-  
 	S_BeforeMode = G_BuzzerLED;
-	
 }
 
-#line 675 "Source\\PtsPta_InputOutput.c"
+#line 658 "Source\\PtsPta_InputOutput.c"
 
+#line 668 "Source\\PtsPta_InputOutput.c"
+static u8 mu8DirBeforeStus;
 
-
-#line 688 "Source\\PtsPta_InputOutput.c"
-static u8	mu8DirBeforeStus;
-extern unsigned int  HI_CW_var[3][50] ;
-extern unsigned int HI_CCW_var[3][50] ;
-extern unsigned int LO_CW_var[3][50] ;
-extern unsigned int LO_CCW_var[3][50] ;
 void CheckDirection(void)
 {
 
-	if(G_ScrewRPM == 0)
+	if (G_ScrewRPM == 0)
 	{
 
-		if((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((6)<<2)))) )?(1):(0)) == 0 && (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((7)<<2)))) )?(1):(0)) == 1  )
+		if ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((6)<<2)))) )?(1):(0)) == 0 && (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((7)<<2)))) )?(1):(0)) == 1)
 		{
-		
+			
 			G_Direction = 0;
 			if (mu8DirBeforeStus == 1)
 				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((3)<<2)))) = 0);
-		
+			
 		}
 		else if ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((6)<<2)))) )?(1):(0)) == 1 && (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((7)<<2)))) )?(1):(0)) == 1)
 		{
@@ -13154,104 +13132,89 @@ void CheckDirection(void)
 				((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((3)<<2)))) = 0);
 			
 		}
-		mu8DirBeforeStus =  G_Direction;
+		mu8DirBeforeStus = G_Direction;
 	}
 	else
 	{
-		if( G_Direction == 0 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((6)<<2)))) )?(1):(0)) != 0 || (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((7)<<2)))) )?(1):(0)) != 1  ))
-		{	
+		if (G_Direction == 0 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((6)<<2)))) )?(1):(0)) != 0 || (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((7)<<2)))) )?(1):(0)) != 1))
+		{
 			gu8BrakeStop = 1;
-			Motor(0,G_Direction);			
+			Motor(0, G_Direction);
 			WDT_Close();
-			TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 			
+			TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-			CLK_SysTickLongDelay((53*1000));				
+			CLK_SysTickLongDelay((53*1000));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0);
-			CLK_SysTickLongDelay((200*1000));		
-			CLK_SysTickLongDelay((261*1000));		
+			CLK_SysTickLongDelay((200*1000));
+			CLK_SysTickLongDelay((261*1000));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-			CLK_SysTickLongDelay((109*1000));		
+			CLK_SysTickLongDelay((109*1000));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
 			CLK_SysTickLongDelay((50*1000));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
-			CLK_SysTickLongDelay((105*1000));		
+			CLK_SysTickLongDelay((105*1000));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-			TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 			
-			WDT_Init();						
+			TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+			WDT_Init();
 		}
-		else if(G_Direction == 2 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((6)<<2)))) )?(1):(0)) != 0 || (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((7)<<2)))) )?(1):(0)) != 0  ))
-		{			
+		else if (G_Direction == 2 && ((((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((6)<<2)))) )?(1):(0)) != 0 || (((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((7)<<2)))) )?(1):(0)) != 0))
+		{
 			gu8BrakeStop = 1;
-			Motor(0,G_Direction);			
+			Motor(0, G_Direction);
 			WDT_Close();
-			TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 			
+			TIMER_Stop(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-			CLK_SysTickLongDelay((53*1000));				
+			CLK_SysTickLongDelay((53*1000));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0);
-			CLK_SysTickLongDelay((200*1000));		
-			CLK_SysTickLongDelay((261*1000));		
+			CLK_SysTickLongDelay((200*1000));
+			CLK_SysTickLongDelay((261*1000));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-			CLK_SysTickLongDelay((109*1000));		
+			CLK_SysTickLongDelay((109*1000));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
-			CLK_SysTickLongDelay((50*1000));	
+			CLK_SysTickLongDelay((50*1000));
 			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
-			CLK_SysTickLongDelay((105*1000));		
-			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);	
-			TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020))); 			
-			WDT_Init();								
+			CLK_SysTickLongDelay((105*1000));
+			((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
+			TIMER_Start(((TIMER_T *) ((( uint32_t)0x40000000) + 0x10020)));
+			WDT_Init();
 		}
-
 	}
 
 
 
 }
-
-
-
-
-
-
-
-
 
 
 
 
 void LED_InterlaceFlicker(void)
 {  
-   static unsigned int S_Count = 0;
+	static unsigned int S_Count = 0;
 
-
-
-      S_Count++;
 	
-      	if(S_Count >=1 &&  S_Count <= 100)
-      	{
+
+	S_Count++;
+
+	if (S_Count >= 1 && S_Count <= 100)
+	{
 		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 0);
 		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 1);
 		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 0);
 	}
-	else if(S_Count >=100 &&  S_Count <= 200)
+	else if (S_Count >= 100 && S_Count <= 200)
 	{
 		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((4)<<2)))) = 1);
 		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((3)<<2)))) = 0);
 		((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(0))) + ((6)<<2)))) = 1);
-		if(S_Count >= 200)
+		if (S_Count >= 200)
 			S_Count = 0;
 	}
-		
-
-	
-
 }
 
 void vOscillation_P30(void)
 {
-	if((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((0)<<2)))) == 0) 	(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((0)<<2))))=1;
-	else			(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((0)<<2))))=0;
-
+	if ((*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((0)<<2)))) == 0)
+		(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((0)<<2)))) = 1;
+	else
+		(*((volatile uint32_t *)(((((( uint32_t)0x50000000) + 0x4000) + 0x0200)+(0x20*(3))) + ((0)<<2)))) = 0;
 }
-
-
-

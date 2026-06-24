@@ -309,9 +309,9 @@ ARM Macro Assembler    Page 5
               00000000 
 Command Line: --16 --debug --xref --diag_suppress=9931 --cpu=Cortex-M0 --apcs=i
 nterwork --depend=.\output\startup_m051series.d -o.\output\startup_m051series.o
- -IC:\Keil_v5\ARM\RV31\INC -IC:\Keil_v5\ARM\CMSIS\Include --predefine="__MICROL
-IB SETA 1" --predefine="__UVISION_VERSION SETA 538" --list=.\output\startup_m05
-1series.lst CMSIS\startup_M051Series.s
+ -IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC --predefine="__MICROLIB SE
+TA 1" --predefine="__UVISION_VERSION SETA 543" --list=.\output\startup_m051seri
+es.lst CMSIS\startup_M051Series.s
 
 
 

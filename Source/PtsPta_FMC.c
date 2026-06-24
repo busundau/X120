@@ -33,43 +33,34 @@ unsigned int FlashData[512];
 void EraseFlash(unsigned int u32StartAddr) // 1 page = 512 byte 0x1f000~ 0x1f1ff
 {
 	SYS_UnlockReg();
- 	//FMC_Open();
-    	FMC->ISPCON |=  FMC_ISPCON_ISPEN_Msk;
-      FMC_Erase(u32StartAddr);
-    	SYS_LockReg();
+	// FMC_Open();
+	FMC->ISPCON |= FMC_ISPCON_ISPEN_Msk;
+	FMC_Erase(u32StartAddr);
+	SYS_LockReg();
 }
-
-
 
 unsigned int ReadFlashData(unsigned int u32StartAddr)
 {
 	unsigned int u32RData;
 	SYS_UnlockReg();
- 	//FMC_Open();
-    	FMC->ISPCON |=  FMC_ISPCON_ISPEN_Msk;
-      u32RData = FMC_Read(u32StartAddr);
-    	SYS_LockReg();
+	// FMC_Open();
+	FMC->ISPCON |= FMC_ISPCON_ISPEN_Msk;
+	u32RData = FMC_Read(u32StartAddr);
+	SYS_LockReg();
 	return u32RData;
 }
 
-void SaveData2Flash(unsigned int  u32Addr, unsigned int u32Data)
+void SaveData2Flash(unsigned int u32Addr, unsigned int u32Data)
 {
 
-	
-
-      EraseFlash(u32Addr);
+	EraseFlash(u32Addr);
 
 	SYS_UnlockReg();
- 	//FMC_Open();
-    	FMC->ISPCON |=  FMC_ISPCON_ISPEN_Msk;
+	// FMC_Open();
+	FMC->ISPCON |= FMC_ISPCON_ISPEN_Msk;
 
- //      FMC_Erase(u32Addr);
-       FMC_Write(u32Addr, u32Data);
+	//      FMC_Erase(u32Addr);
+	FMC_Write(u32Addr, u32Data);
 
-    	SYS_LockReg();
-
+	SYS_LockReg();
 }
-
-
-
-

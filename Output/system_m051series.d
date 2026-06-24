@@ -1,6 +1,6 @@
 .\output\system_m051series.o: CMSIS\system_M051Series.c
-.\output\system_m051series.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
-.\output\system_m051series.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\system_m051series.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\system_m051series.o: C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\system_m051series.o: .\Include\M051Series.h
 .\output\system_m051series.o: .\Include\core_cm0.h
 .\output\system_m051series.o: .\Include\core_cmInstr.h

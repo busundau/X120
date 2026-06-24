@@ -1,0 +1,34 @@
+[14:42:57] [STAGE] Start build project
+[14:42:57] [BUILD] Start build
+[14:43:01] [BUILD] Return code = 1
+[14:43:01] [BUILD] Build finished
+[14:43:01] [BUILD] Wait 10 seconds for HEX/MAP
+[14:43:11] [STAGE] Locate HEX/MAP files
+[14:43:11] [HEX] C:/Users/Jacob/Music/20-X120/20260624_1442_X120_V100A_STD_release_修正過流機制_Jacob_Release\Output\PTA-X120_M051_firmware.hex
+[14:43:11] [MAP] C:/Users/Jacob/Music/20-X120/20260624_1442_X120_V100A_STD_release_修正過流機制_Jacob_Release\Output\PTA-X120_M051_firmware.map
+[14:43:11] [VERSION] X120 V100A
+[14:43:11] [CHECKSUM] DAC5
+[14:43:11] [RELEASE] 20260624_1443_X120_V100A_STD_DAC5_修正過流機制.hex
+[14:43:11] [RELEASE] HEX copied to: C:/Users/Jacob/Music/20-X120/20260624_1442_X120_V100A_STD_release_修正過流機制_Jacob_Release\Release\2026_06_24\20260624_1443_X120_V100A_STD_DAC5_修正過流機制.hex
+[14:43:11] [PATH] project_folder    = C:/Users/Jacob/Music/20-X120\20260624_1443_X120_V100A_STD_DAC5_修正過流機制
+[14:43:11] [PATH] project_file      = C:/Users/Jacob/Music/20-X120\20260624_1443_X120_V100A_STD_DAC5_修正過流機制\Kilews_PTA-B120.uvproj
+[14:43:11] [PATH] output_dir        = C:/Users/Jacob/Music/20-X120\20260624_1443_X120_V100A_STD_DAC5_修正過流機制\Output
+[14:43:11] [PATH] release_root      = C:/Users/Jacob/Music/20-X120\20260624_1443_X120_V100A_STD_DAC5_修正過流機制\Release
+[14:43:11] [PATH] release_dir       = C:/Users/Jacob/Music/20-X120\20260624_1443_X120_V100A_STD_DAC5_修正過流機制\Release\2026_06_24
+[14:43:11] [PATH] release_note_file = C:/Users/Jacob/Music/20-X120\20260624_1443_X120_V100A_STD_DAC5_修正過流機制\Release\releasenote.txt
+[14:43:11] [PATH] new_hex_path      = C:/Users/Jacob/Music/20-X120\20260624_1443_X120_V100A_STD_DAC5_修正過流機制\Release\2026_06_24\20260624_1443_X120_V100A_STD_DAC5_修正過流機制.hex
+[14:43:11] [MAP] Flash Used = 16868
+[14:43:11] [MAP] SRAM Used  = 1472
+[14:43:11] [MCU] Parse memory from uvprojx
+[14:43:11] [MCU] MCU        = (Generic) M051 Series
+[14:43:11] [MCU] Flash size = 65536
+[14:43:11] [MCU] SRAM size  = 4096
+[14:43:11] [MCU] MCU = (Generic) M051 Series
+[14:43:11] [FLASH] Used 16868/65536 (25.74%) Free 48668
+[14:43:11] [SRAM] Used 1472/4096 (35.94%) Free 2624
+[14:43:11] [RELEASE] Generate simple release info
+[14:43:11] [RELEASE] Simple release info saved : C:/Users/Jacob/Music/20-X120\20260624_1443_X120_V100A_STD_DAC5_修正過流機制\Release\2026_06_24\release_info.txt
+[14:43:11] [RELEASE] Open Editor
+[14:43:28] [RELEASE] Releasenote saved
+[14:43:28] [FLASH] Start
+[14:43:29] [STAGE] Flash process finished

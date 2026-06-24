@@ -1,5 +1,5 @@
 #line 1 "Source\\pid.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
  
  
  
@@ -38,7 +38,7 @@
 
 
 
-#line 47 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 47 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
   
@@ -110,13 +110,13 @@ typedef struct __FILE FILE;
 
  
 
-#line 136 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 136 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 extern FILE __stdin, __stdout, __stderr;
 extern FILE *__aeabi_stdin, *__aeabi_stdout, *__aeabi_stderr;
 
-#line 166 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 166 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
     
 
     
@@ -892,7 +892,7 @@ extern __declspec(__nothrow) void __use_no_semihosting(void);
 
 
 
-#line 1021 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
+#line 1021 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdio.h"
 
 
 
@@ -1120,7 +1120,7 @@ typedef enum IRQn
 
 #line 114 ".\\Include\\core_cm0.h"
 
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
  
  
 
@@ -1139,7 +1139,7 @@ typedef enum IRQn
 
 
      
-#line 27 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 27 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
      
 
 
@@ -1152,7 +1152,7 @@ typedef enum IRQn
 
 
 
-#line 46 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 46 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -1316,7 +1316,7 @@ typedef unsigned     long long uintmax_t;
      
 
      
-#line 216 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 216 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1335,7 +1335,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 241 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 241 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
      
 
@@ -1368,7 +1368,7 @@ typedef unsigned     long long uintmax_t;
 
 
 
-#line 305 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
+#line 305 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdint.h"
 
 
 
@@ -11567,7 +11567,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 #line 3 "Source\\pid.c"
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
  
  
  
@@ -11598,7 +11598,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
 
-#line 38 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 38 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
   
@@ -11606,7 +11606,7 @@ uint32_t UART_Write(UART_T* uart, uint8_t *pu8TxBuf, uint32_t u32WriteBytes);
 
 
     typedef unsigned int size_t;    
-#line 54 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 54 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -11740,7 +11740,7 @@ extern __declspec(__nothrow) size_t strxfrm(char * __restrict  , const char * __
  
 
 
-#line 193 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 193 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __attribute__((__nonnull__(1)));
 
    
@@ -11751,7 +11751,7 @@ extern __declspec(__nothrow) void *memchr(const void *  , int  , size_t  ) __att
 
  
 
-#line 209 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 209 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11769,7 +11769,7 @@ extern __declspec(__nothrow) size_t strcspn(const char *  , const char *  ) __at
 
  
 
-#line 232 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 232 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11779,7 +11779,7 @@ extern __declspec(__nothrow) char *strpbrk(const char *  , const char *  ) __att
 
  
 
-#line 247 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 247 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strrchr(const char *  , int  ) __attribute__((__nonnull__(1)));
 
    
@@ -11797,7 +11797,7 @@ extern __declspec(__nothrow) size_t strspn(const char *  , const char *  ) __att
 
  
 
-#line 270 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 270 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 extern __declspec(__nothrow) char *strstr(const char *  , const char *  ) __attribute__((__nonnull__(1,2)));
 
    
@@ -11983,7 +11983,7 @@ extern __declspec(__nothrow) void _membitmovewb(void *  , const void *  , int  ,
 
 
 
-#line 502 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
+#line 502 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\string.h"
 
 
 
@@ -12689,159 +12689,8 @@ void detect_enter_boot_speed(uint16_t rpm, uint16_t current);
 extern unsigned char 	G_BatteryStatus;
 extern uint8_t			gu8StartSpeed;
 #line 7 "Source\\pid.c"
-
-uint8_t CW_HI_BootSpeed_Flag = 0;
-uint8_t CW_LO_BootSpeed_Flag = 0;
-uint8_t CCW_LO_BootSpeed_Flag = 0;
-uint8_t CCW_HI_BootSpeed_Flag = 0;
-int32_t SpdPIDCalc_HI(float NextPoint);
-int32_t SpdPIDCalc_LO(float NextPoint);
-
-extern unsigned char  T_1ms222;
-void Motor_Control_cw_Task();
-void Motor_Control_ccw_Task();
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-typedef struct {
-    int32_t SetPoint_q16;   
-    int32_t Kp_q16;
-    int32_t Ki_q16;
-    int32_t Kd_q16;
-
-    int32_t LastError_q16;
-    int32_t PrevError_q16;
-} PID_Q16;
-float k = 0;
-
-extern unsigned int G_Current;
-uint8_t enter_boot_speed_mode = 0;
-
-PID_Q16 sPID_LO_CW, sPID_LO_CCW, sPID_HI_CW, sPID_HI_CCW;
-
-uint16_t prev_rpm_cw = 0;
-uint16_t prev_current_cw = 0;
-uint16_t prev_pwm_cw = 0;
-uint16_t prev_rpm_ccw = 0;
-uint16_t prev_current_ccw = 0;
-uint16_t rpm_now = 0, rpm_prev = 0;
-uint16_t current_now = 0, current_prev = 0;
-
-extern unsigned long int LO_count_300ms;
-signed int jump_pwm = 0;
-extern unsigned long int HI_count_300ms;
-signed int jump_pwm222 = 0;
-unsigned int bat = 0;
-extern unsigned int L_TargetCount;
-float iError_HI_CW = 0, iError_HI_CCW = 0, iError_LO_CW = 0, iError_LO_CCW = 0, iIncpid_HI_CW = 0, iIncpid_HI_CCW = 0, iIncpid_LO_CW = 0, iIncpid_LO_CCW = 0;
-extern unsigned int G_StallCnt;
-extern unsigned char errorflag;
-
-extern int Enter_HI_Loop;
-extern int Enter_LO_Loop;
-int temppwm = 0, temppwm222 = 0;
-int LO_Loop = 0;
-
-unsigned long int HI_count_300ms;
-unsigned long int LO_count_300ms;
-
-extern unsigned int G_StallCnt;
-extern unsigned char errorflag;
-
-int Enter_HI_Loop = 0;
-int Enter_LO_Loop = 0;
-int HI_Loop = 0;
-extern int temppwm, temppwm222;
-extern int LO_Loop;
-extern int HI_Loop;
-unsigned long int HI_count_300ms;
-unsigned long int LO_count_300ms;
-
-
-
-
-uint32_t oc_timestamp = 0;
-
-void delayms(uint32_t ms)
-{
-    CLK_SysTickDelay(ms * 1000);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-float rpm_buf[1] = {0};
-float cur_buf[1] = {0};
-
-float rpm_avg = 0, cur_avg = 0;
-float rpm_prev_avg = 0, cur_prev_avg = 0;
-
-
-
-
-float moving_average(float *buf, uint8_t *idx, uint8_t size, float new_val)
-{
-    uint8_t i;
-    float sum;
-    buf[*idx] = new_val;
-    (*idx)++;
-    if (*idx >= size)
-        *idx = 0;
-
-    sum = 0;
-    for (i = 0; i < size; i++)
-        sum += buf[i];
-
-    return sum / size;
-}
-#line 1 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdbool.h"
+#line 8 "Source\\pid.c"
+#line 1 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdbool.h"
  
 
 
@@ -12855,16 +12704,17 @@ float moving_average(float *buf, uint8_t *idx, uint8_t size, float new_val)
 
 
 
-#line 25 "C:\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdbool.h"
+#line 25 "C:\\Users\\Jacob\\AppData\\Local\\Keil_v5\\ARM\\ARMCC\\Bin\\..\\include\\stdbool.h"
 
 
 
-#line 160 "Source\\pid.c"
+#line 9 "Source\\pid.c"
+
 
 float current_buf[3] = {0};
 uint8_t idx = 0;
 float avg_current = 0;
-
+extern uint32_t tim2_g_u32Tick_222;
 void UpdateCurrent(float current_sample)
 {
     int i;
@@ -12877,922 +12727,261 @@ void UpdateCurrent(float current_sample)
     avg_current = sum / 3;
 }
 
+typedef struct {
+    float kp;
+    float ki;
+    float kd;
+    float integral;
+    float prev_error;
+    int32_t out_min;
+    int32_t out_max;
+} PID_t;
 
-float speed_buf[3] = {0};
-uint8_t speed_idx = 0;
-float avg_speed = 0;
-
-
-float speed_buf2[3] = {0};
-uint8_t speed_idx2 = 0;
-float avg_speed2 = 0;
-
-void UpdateSpeed_CW(float speed_sample)
+float PID_Update(PID_t *pid, float target_rpm, float actual_rpm, float dt_sec)
 {
-    float sum = 0;
-    int i;
-    speed_buf[speed_idx] = speed_sample;
-    speed_idx = (speed_idx + 1) % 3;
+	float error;
+	 float derivative;
+	float output;
+     error = target_rpm - actual_rpm;
 
-    sum = 0;
-    for (i = 0; i < 3; i++)
-        sum += speed_buf[i];
-    avg_speed = sum / 3;
+    
+    pid->integral += error * dt_sec;
+
+    
+     derivative = (error - pid->prev_error) / dt_sec;
+
+    
+     output =
+        pid->kp * error +
+        pid->ki * pid->integral +
+        pid->kd * derivative;
+
+    
+    if(output > pid->out_max)
+    {
+        output = pid->out_max;
+        pid->integral -= error * dt_sec;
+    }
+    else if(output < pid->out_min)
+    {
+        output = pid->out_min;
+        pid->integral -= error * dt_sec;
+    }
+
+    pid->prev_error = error;
+
+    return output;   
 }
 
-void UpdateSpeed_CCW(float speed_sample)
-{
-    float sum = 0;
-    int i;
-    speed_buf2[speed_idx2] = speed_sample;
-    speed_idx2 = (speed_idx2 + 1) % 3;
-
-    sum = 0;
-    for (i = 0; i < 3; i++)
-        sum += speed_buf2[i];
-    avg_speed2 = sum / 3;
-}
+static const PID_t motor_pid_Hi_Default = {
+    0.232f,     
+    0.011f,    
+    0.0f,     
+    0,        
+    0,        
+    0,        
+    2210      
+};
 
 
-#line 215 "Source\\pid.c"
-#line 216 "Source\\pid.c"
-#line 217 "Source\\pid.c"
+PID_t motor_pid_Hi = {
+    0.232f,     
+    0.011f,    
+    0.0f,     
+    0,        
+    0,        
+    0,        
+    2210      
+};
+static const PID_t motor_pid_Lo_Default = {
+    0.0034f,     
+    0.0018f,    
+    0.0f,     
+    0,        
+    0,        
+    0,        
+    2210      
+};
+PID_t motor_pid_Lo = {
+    0.0034f,     
+    0.0018f,    
+    0.0f,     
+    0,        
+    0,        
+    0,        
+    2210      
+};
+
+uint16_t aaa_ccw_even[200]={0};
+
+
 
 uint32_t varcount = 0;
-unsigned int Temp_var[3][200] = {1};
 
-
-
-
-
-
-
-
-
-
-
-
-
- 
-void PID_ParamInit_LO_CW(void)   
+extern unsigned int G_Current;
+extern unsigned int L_TargetCount;
+extern unsigned int G_StallCnt;
+extern unsigned char errorflag;
+void delayms(uint32_t ms)
 {
-    
-    sPID_LO_CW.LastError_q16 = 0;
-    sPID_LO_CW.PrevError_q16 = 0;
-
-    
-    sPID_LO_CW.Kp_q16 = ((int32_t)((0.080f) * 65536.0f));
-    sPID_LO_CW.Ki_q16 = ((int32_t)((0.05f) * 65536.0f));
-    sPID_LO_CW.Kd_q16 = ((int32_t)((0.0f) * 65536.0f));
-
-    
-    sPID_LO_CW.SetPoint_q16 = ((int32_t)((590.0f) * 65536.0f));
+    CLK_SysTickDelay(ms * 1000);
 }
 
 
 
-
-
-
-
-
-
-
-
- 
-void PID_ParamInit_LO_CCW(void)   
-{
-    
-    sPID_LO_CCW.LastError_q16 = 0;
-    sPID_LO_CCW.PrevError_q16 = 0;
-
-    
-    sPID_LO_CCW.Kp_q16 = ((int32_t)((0.080f) * 65536.0f));
-    sPID_LO_CCW.Ki_q16 = ((int32_t)((0.05f) * 65536.0f));
-    sPID_LO_CCW.Kd_q16 = ((int32_t)((0.0f) * 65536.0f));
-
-    
-    sPID_LO_CCW.SetPoint_q16 = ((int32_t)((590.0f) * 65536.0f));
-}
-
-
-
-
-
-
-
-
-
-
-
- 
-void PID_ParamInit_HI_CW(void)   
-{
-    
-    sPID_HI_CW.LastError_q16 = 0;
-    sPID_HI_CW.PrevError_q16 = 0;
-
-    
-    sPID_HI_CW.Kp_q16 = ((int32_t)((0.15f) * 65536.0f));
-    sPID_HI_CW.Ki_q16 = ((int32_t)((0.040f) * 65536.0f));
-    sPID_HI_CW.Kd_q16 = ((int32_t)((0.00f) * 65536.0f));
-
-    
-    sPID_HI_CW.SetPoint_q16 = ((int32_t)((910.0f) * 65536.0f));
-}
-
-
-
-
-
-
-
-
-
-
-
- 
-
-void PID_ParamInit_HI_CCW(void)   
-{
-    
-    sPID_HI_CCW.LastError_q16 = 0;
-    sPID_HI_CCW.PrevError_q16 = 0;
-
-    
-    sPID_HI_CCW.Kp_q16 = ((int32_t)((0.15f) * 65536.0f));
-    sPID_HI_CCW.Ki_q16 = ((int32_t)((0.040f) * 65536.0f));
-    sPID_HI_CCW.Kd_q16 = ((int32_t)((0.00f) * 65536.0f));   
-
-    
-    sPID_HI_CCW.SetPoint_q16 = ((int32_t)((910.0f) * 65536.0f));
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-int32_t SpdPIDCalc_LO_CW_Q16(int32_t NextPoint_q16)
-{
-    int32_t error_q16;
-    int64_t incpid_q32;
-
-    
-    error_q16 = sPID_LO_CW.SetPoint_q16 - NextPoint_q16;
-
-    
-    if (error_q16 < (30 << 16) && error_q16 > -(30 << 16))
-        error_q16 = 0;
-
-    
-    incpid_q32 =
-        (int64_t)sPID_LO_CW.Kp_q16 * error_q16
-      - (int64_t)sPID_LO_CW.Ki_q16 * sPID_LO_CW.LastError_q16
-      + (int64_t)sPID_LO_CW.Kd_q16 * sPID_LO_CW.PrevError_q16;
-
-    
-    incpid_q32 >>= 16;
-
-    
-    sPID_LO_CW.PrevError_q16 = sPID_LO_CW.LastError_q16;
-    sPID_LO_CW.LastError_q16 = error_q16;
-
-    
-    return (int32_t)(incpid_q32>>16);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-int32_t SpdPIDCalc_LO_CCW_Q16(int32_t NextPoint_q16)
-{
-    int32_t error_q16;
-    int64_t incpid_q32;
-
-    
-    error_q16 = sPID_LO_CCW.SetPoint_q16 - NextPoint_q16;
-
-    
-    if (error_q16 < (30 << 16) && error_q16 > -(30 << 16))
-        error_q16 = 0;
-
-    
-    incpid_q32 =
-        (int64_t)sPID_LO_CCW.Kp_q16 * error_q16
-      - (int64_t)sPID_LO_CCW.Ki_q16 * sPID_LO_CCW.LastError_q16
-      + (int64_t)sPID_LO_CCW.Kd_q16 * sPID_LO_CCW.PrevError_q16;
-
-    
-    incpid_q32 >>= 16;
-
-    
-    sPID_LO_CCW.PrevError_q16 = sPID_LO_CCW.LastError_q16;
-    sPID_LO_CCW.LastError_q16 = error_q16;
-
-    
-     return (int32_t)(incpid_q32>>16);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-int32_t SpdPIDCalc_HI_CW_Q16(int32_t NextPoint_q16)
-{
-    int32_t error_q16;
-    int64_t incpid_q32;
-
-    
-    error_q16 = sPID_HI_CW.SetPoint_q16 - NextPoint_q16;
-
-    
-    if (error_q16 < (30 << 16) && error_q16 > -(30 << 16))
-        error_q16 = 0;
-
-    
-    incpid_q32 =
-        (int64_t)sPID_HI_CW.Kp_q16 * error_q16
-      - (int64_t)sPID_HI_CW.Ki_q16 * sPID_HI_CW.LastError_q16
-      + (int64_t)sPID_HI_CW.Kd_q16 * sPID_HI_CW.PrevError_q16;
-
-    
-    incpid_q32 >>= 16;
-
-    
-    sPID_HI_CW.PrevError_q16 = sPID_HI_CW.LastError_q16;
-    sPID_HI_CW.LastError_q16 = error_q16;
-   
-    
-    return (int32_t)(incpid_q32>>16);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-int32_t SpdPIDCalc_HI_CCW_Q16(int32_t NextPoint_q16)
-{
-    int32_t error_q16;
-    int64_t incpid_q32;
-
-    
-    error_q16 = sPID_HI_CCW.SetPoint_q16 - NextPoint_q16;
-
-    
-    if (error_q16 < (30 << 16) && error_q16 > -(30 << 16))
-        error_q16 = 0;
-
-    
-    incpid_q32 =
-        (int64_t)sPID_HI_CCW.Kp_q16 * error_q16
-      - (int64_t)sPID_HI_CCW.Ki_q16 * sPID_HI_CCW.LastError_q16
-      + (int64_t)sPID_HI_CCW.Kd_q16 * sPID_HI_CCW.PrevError_q16;
-
-    
-    incpid_q32 >>= 16;
-
-    
-    sPID_HI_CCW.PrevError_q16 = sPID_HI_CCW.LastError_q16;
-    sPID_HI_CCW.LastError_q16 = error_q16;
-
-    
-    return (int32_t)(incpid_q32>>16);
-}
-extern uint8_t stall_flag;
-
-void detect_enter_boot_speed_CW_HI(uint16_t rpm, uint16_t current) 
-{
-
-    _Bool rpm_drop;
-    uint8_t i;
-   
-
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-   
-
-
-
-
-
-
- 
-
-      if ((varcount > 5) && (((int)prev_rpm_cw - (int)G_ScrewRPM) > 22)) 
-       {
-           CW_HI_BootSpeed_Flag = 1; 
-       }
-       else      if (G_Current>600) 
-       {
-           CW_HI_BootSpeed_Flag = 1; 
-       }else
-       {
-
-       }
-    varcount++;
-
-   
-
-        if (CW_HI_BootSpeed_Flag == 1) 
-        {
-
-            G_PwmCMR = 2210;
-
-            
-        }
-     
-
-        else
-        {
-        }
-    
-
-    prev_rpm_cw = rpm;
-    prev_current_cw = G_Current;
-    prev_pwm_cw = G_PwmCMR;
-}
-
-void detect_enter_boot_speed_CW_LO(uint16_t rpm, uint16_t current) 
-{
-
-    _Bool rpm_drop;
-    uint8_t i;
-   
-
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
- if ((varcount > 5) && (((int)prev_rpm_cw - (int)G_ScrewRPM) > 16)) 
-       {
-           CW_LO_BootSpeed_Flag = 1; 
-       }
-       
-	else if(G_Current>300)
-	{
-		CW_LO_BootSpeed_Flag=1;
-	}else
-    {}
-   
-
-
-
-
-
-
- 
-    varcount++;
-
-  
-
-        if (CW_LO_BootSpeed_Flag == 1) 
-        {
-
-            G_PwmCMR = 2210;
-            
-        }
-        
-
-        else
-        {
-        }
-    
-
-    prev_rpm_cw = rpm;
-    prev_current_cw = G_Current;
-    prev_pwm_cw = G_PwmCMR;
-}
-
-void detect_enter_boot_speed_CCW_HI(uint16_t rpm, uint16_t current) 
-{
-
-   
-   
-    
-   
-       
-
-
-
-
-
-
- 
- varcount++;
- 
-          if (G_Current>700) 
-       {
-           CCW_HI_BootSpeed_Flag = 1;
-       }
-             
-   
-
-   
-        if (CCW_HI_BootSpeed_Flag == 1) 
-        {
-
-            enter_boot_speed_mode = 1;
-            G_PwmCMR = 2210;
-        }
-    
-
-    prev_rpm_ccw = rpm;
-    prev_current_ccw = current;
-}
-void detect_enter_boot_speed_CCW_LO(uint16_t rpm, uint16_t current) 
-{
-
-   
-  
-   
-
-
-
-
-
-
- 
-		 varcount++;
-    if(G_Current>350)
-	{
-		CCW_LO_BootSpeed_Flag=1;
-	}
-  
-        if (CCW_LO_BootSpeed_Flag == 1) 
-        {
-
-            enter_boot_speed_mode = 1;
-					 G_PwmCMR = 2210;
-        }
-    
-
-    prev_rpm_ccw = rpm;
-    prev_current_ccw = current;
-}
-
-
-extern uint32_t t3, t4;
-void Exponential_PWM_Ramp_CCW(void) 
-{
-
-    (((WDT_T *) ((( uint32_t)0x40000000) + 0x4000))->WTCR = (((WDT_T *) ((( uint32_t)0x40000000) + 0x4000))->WTCR & ~((1ul << 3) | (1ul << 5) | (1ul << 2))) | (1ul << 0));
-   
-
-    
-   
-
-        
-        G_PwmCMR = 2210;
-   
-
-}
-
-extern uint32_t oc_timestamp;
-
-void default_init(void) 
-{
-    int i, i2;
-    
-    
-    
-
-
-
-
-
-
-
-
-
-   
-
-    CW_HI_BootSpeed_Flag = 0;
-    CW_LO_BootSpeed_Flag = 0;
-    CCW_LO_BootSpeed_Flag = 0;
-    CCW_HI_BootSpeed_Flag = 0;
-    varcount = 0;
-
-    Enter_HI_Loop = 0;
-    HI_Loop = 0;
-
-    HI_count_300ms = 0;
-    jump_pwm = 0;
-
-    Enter_LO_Loop = 0;
-    LO_Loop = 0;
-    LO_count_300ms = 0;
-    jump_pwm222 = 0;
-    bat = G_Voltage_Battery;
-    L_TargetCount = 42;
-
-    rpm_now = 0, rpm_prev = 0;
-    current_now = 0, current_prev = 0;
-
-    
-
-
-
- 
-		
-		sPID_HI_CW.SetPoint_q16 = ((int32_t)((910.0f) * 65536.0f));
-	  sPID_HI_CCW.SetPoint_q16 = ((int32_t)((910.0f) * 65536.0f)); 
-		sPID_LO_CW.SetPoint_q16 = ((int32_t)((590.0f) * 65536.0f));
-	  sPID_LO_CCW.SetPoint_q16 = ((int32_t)((590.0f) * 65536.0f)); 
-			 
-    prev_rpm_cw = 0;
-    prev_current_cw = 0;
-    prev_rpm_ccw = 0;
-    prev_current_ccw = 0;
-
-    enter_boot_speed_mode = 0;
-
-    
-   
-   
-
-    G_StallCnt = 0;
-
-    oc_timestamp = 0;
-    G_PwmCMR = 0;
-
-    PID_ParamInit_HI_CCW();
-    PID_ParamInit_HI_CW();
-    PID_ParamInit_LO_CCW();
-    PID_ParamInit_LO_CW();
-    
-
-
-
-
-
- 
-    
-    
-    G_ScrewRPM = 0;
-    varcount = 0;
-    prev_pwm_cw = 0;
-    parm_init();
-		
-	
-}
-
-void uvw_check_function(void) 
-{
-
-    if (gu8StartSpeed == 1)
-    {
-        if (G_StallCnt > 10 && G_MotorStatus == eMotorStatus_Normal && HI_count_300ms < 20)
-        {
-            errorflag = eBehaving_Uvw_Error; 
-            G_BuzzerLED = errorflag;
-            Buzzer_LED_Behaving(&G_BuzzerLED);
-        }
-    }
-    else
-    {
-        if (G_StallCnt > 10 && G_MotorStatus == eMotorStatus_Normal && LO_count_300ms < 20)
-        {
-            errorflag = eBehaving_Uvw_Error; 
-            G_BuzzerLED = errorflag;
-            Buzzer_LED_Behaving(&G_BuzzerLED);
-        }
-    }
-}
-
-void parm_init(void) 
-{
-
-    if (gu8StartSpeed == 1)
-    {
-
-        if (Enter_HI_Loop == 0) 
-        {
-
-            
-            enter_boot_speed_mode = 0;
-          
-
-            sPID_HI_CW.PrevError_q16 = 0;
-            sPID_HI_CW.LastError_q16 = 0;
-            sPID_HI_CW.Kp_q16 = ((int32_t)((0.15f) * 65536.0f));
-            sPID_HI_CW.Ki_q16 = ((int32_t)((0.040f) * 65536.0f));
-            iError_HI_CW = 0;
-            iIncpid_HI_CW = 0;
-            sPID_HI_CCW.PrevError_q16 = 0;
-            sPID_HI_CCW.LastError_q16 = 0;
-            sPID_HI_CCW.Kp_q16 = ((int32_t)((0.15f) * 65536.0f));
-            sPID_HI_CCW.Ki_q16 = ((int32_t)((0.040f) * 65536.0f));
-            iError_HI_CCW = 0;
-            iIncpid_HI_CCW = 0;
-            HI_count_300ms = 0;
-
-            T_1ms222 = 0;
-
-        } 
-    }
-    else
-    {
-        if (Enter_LO_Loop == 0) 
-        {
-
-            
-            enter_boot_speed_mode = 0;
-        
-
-            sPID_LO_CW.PrevError_q16 = 0;
-            sPID_LO_CW.LastError_q16 = 0;
-            sPID_LO_CW.Kp_q16 = ((int32_t)((0.080f) * 65536.0f));
-            sPID_LO_CW.Ki_q16 = ((int32_t)((0.05f) * 65536.0f));
-            iError_LO_CW = 0;
-            iIncpid_LO_CW = 0;
-            sPID_LO_CCW.PrevError_q16 = 0;
-            sPID_LO_CCW.LastError_q16 = 0;
-            sPID_LO_CCW.Kp_q16 = ((int32_t)((0.080f) * 65536.0f));
-            sPID_LO_CCW.Ki_q16 = ((int32_t)((0.05f) * 65536.0f));
-            iError_LO_CCW = 0;
-            iIncpid_LO_CCW = 0;
-            sPID_LO_CW.SetPoint_q16 = ((int32_t)((590.0f) * 65536.0f));
-            LO_count_300ms = 0;
-
-            T_1ms222 = 0;
-        }
-    }
-}
-
-int32_t pwm_inc;      
-int32_t pwm_next;     
-unsigned int pwm_clamp_to_uint(int32_t val)
-{
-    if (val < (0)) return (0);
-    if (val > 2210) return 2210;
-    return (unsigned int)val;
-}
-void motor_algorithm_HI(void) 
-{
-
-    if (T_1ms222 >= 3)
-    {
-        T_1ms222 = 0;
-        HI_Loop++;
-        if (G_Direction == 0) 
-        {
-            if (HI_Loop == 1)
-            {
-                
- temppwm222 = G_PwmCMR;
-
- 
-temppwm = SpdPIDCalc_HI_CW_Q16(((int32_t)((G_ScrewRPM) * 65536.0f)));
-							
-							G_PwmCMR=pwm_clamp_to_uint(temppwm + temppwm222);
-					
-
-            }
-            else if (HI_Loop == 3)
-            {
-                
-                
-							 detect_enter_boot_speed_CW_HI(G_ScrewRPM, G_Current); 
-							if(CW_HI_BootSpeed_Flag==0)
-                {
-                  
-                   
-                   
-                     
-                }
-                
-                 else
-                
-                {}
-                             HI_Loop = 0;  
-            
-                
-                                                                      
-								
-                
-            }
-           
-
-
- 
-            else
-            {
-            }
-        }
-        else 
-        {
-            if (HI_Loop == 1)
-            {
-                              
-  temppwm222 = G_PwmCMR;
-
- 
-temppwm = SpdPIDCalc_HI_CCW_Q16(((int32_t)((G_ScrewRPM) * 65536.0f)));
-	G_PwmCMR=pwm_clamp_to_uint(temppwm + temppwm222);
-            }
-            else if (HI_Loop == 3)
-            {
-							 detect_enter_boot_speed_CCW_HI(G_ScrewRPM, G_Current); 
-                if (enter_boot_speed_mode == 0)
-                {
-                   
-                    
-                    HI_Loop = 0;
-                }
-                else
-                {
-                    
-                }
-                
-                
-            }
-           
-
-
- 
-            else
-            {
-            }
-        }
-    }
-}
-
+extern uint32_t tim2_g_u32Tick_222;
+extern uint32_t tim2_g_u32Tick;
 void motor_algorithm_LO(void) 
 {
 
-    if (T_1ms222 >= 3) 
+      if (tim2_g_u32Tick > 0)
     {
-        T_1ms222 = 0;
-        LO_Loop++;
+        tim2_g_u32Tick = 0;
+			tim2_g_u32Tick_222++;
+       
         if (G_Direction == 0) 
         {
-            if (LO_Loop == 1)
-            {
-                              
-  temppwm222 = G_PwmCMR;
-
- 
-temppwm = SpdPIDCalc_LO_CW_Q16(((int32_t)((G_ScrewRPM) * 65536.0f)));
-
- 	G_PwmCMR=pwm_clamp_to_uint(temppwm + temppwm222);
-
-            }
-            else if (LO_Loop == 3)
-            {
-							 detect_enter_boot_speed_CW_LO(G_ScrewRPM, G_Current); 
-               
-
-
-
-
-
-
-
-
-
-
- 
-                
-                
-                 LO_Loop = 0;
-            }
+          
+                    G_PwmCMR = PID_Update(&motor_pid_Lo,
+                           570,
+                           G_ScrewRPM,
+                           1.0f);   
+					 if(varcount<200)
+								{
+					      aaa_ccw_even[varcount]=G_ScrewRPM;
+								varcount++;
+								}
+          
            
-
-
-
-
- 
-            else
-            {
-            }
         }
         else 
         {
-            if (LO_Loop == 1) 
-            {
-                                             
-  temppwm222 = G_PwmCMR;
-
- 
-temppwm = SpdPIDCalc_LO_CCW_Q16(((int32_t)((G_ScrewRPM) * 65536.0f)));
- 	G_PwmCMR=pwm_clamp_to_uint(temppwm + temppwm222);
-
-            }
-            else if (LO_Loop == 3)
-            {
-							  detect_enter_boot_speed_CCW_LO(G_ScrewRPM, G_Current); 
-                if (enter_boot_speed_mode == 0)
-                {
-                  
-                                                                 
-                    LO_Loop = 0;
-                }
-                else
-                {
-                    
-                }
-
-                
-                
-
-               
-            }
-          
-
-
- 
-            else
-            {
-            }
+           
+              G_PwmCMR = PID_Update(&motor_pid_Lo,
+                           570,
+                           G_ScrewRPM,
+                           1.0f);   
+					if(varcount<200)
+								{
+					      aaa_ccw_even[varcount]=G_ScrewRPM;
+								varcount++;
+								}
+         
         }
     }
 }
+
+void motor_algorithm_HI(void) 
+{
+
+    if (tim2_g_u32Tick > 0)
+    {
+        tim2_g_u32Tick = 0;
+			tim2_g_u32Tick_222++;
+      
+        if (G_Direction == 0) 
+        {
+          
+								G_PwmCMR = PID_Update(&motor_pid_Hi,
+                           880,
+                           G_ScrewRPM,
+                           1.0f);   
+               
+					      if(varcount<200)
+								{
+					      aaa_ccw_even[varcount]=G_ScrewRPM;
+								varcount++;
+								}
+								
+          
+        }
+        else 
+        {
+         
+               	G_PwmCMR = PID_Update(&motor_pid_Hi,
+                           880,
+                           G_ScrewRPM,
+                           1.0f);   
+							  if(varcount<200)
+								{
+					      aaa_ccw_even[varcount]=G_ScrewRPM;
+								varcount++;
+							}
+          
+       }
+    }
+}
+
+void PID_Reset(PID_t *pid, const PID_t *default_pid)
+{
+    if ((pid == 0) || (default_pid == 0)) {
+        return;
+    }
+
+    *pid = *default_pid;
+}
+extern uint16_t aaa_ccw_even[200];
+extern uint32_t tim2_g_u32Tick;
+extern uint32_t tim2_g_u32Tick_222;
+extern uint8_t stall_flag;
+void default_init(void) 
+{
+    int i, i2;
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+		if (gu8StartSpeed == 1)
+			{
+	 PID_Reset(&motor_pid_Hi,&motor_pid_Hi_Default);
+			}else
+			{
+				PID_Reset(&motor_pid_Lo,&motor_pid_Lo_Default);
+			}
+    G_PwmCMR = 0;
+		 tim2_g_u32Tick_222=0;
+    L_TargetCount = 42;
+ 
+    G_StallCnt = 0;
+    G_PwmCMR = 0;
+    G_ScrewRPM = 0;
+    varcount = 0;
+    stall_flag = 0;
+ 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
